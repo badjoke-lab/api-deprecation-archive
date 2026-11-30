@@ -1,0 +1,116 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_removed",
+      "deprecation_stage": "removed",
+      "replacement": "OpenAI Responses API",
+      "replacement_type": "official",
+      "status": "removed",
+      "still_usable": "no"
+    },
+    "status": "removed"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [
+          "/v1/assistants",
+          "/v1/threads",
+          "/v1/runs"
+        ],
+        "affected_sdks": [
+          "OpenAI SDK"
+        ],
+        "affected_surface": [
+          "endpoint",
+          "sdk"
+        ],
+        "affected_versions": [
+          "v1",
+          "v2"
+        ],
+        "confidence": "high",
+        "date": "2026-08-26",
+        "deadline": "2026-08-26",
+        "entity_id": "apidep_entity_000022",
+        "evidence_ids": [
+          "apidep_evidence_000023"
+        ],
+        "id": "apidep_event_000022",
+        "impact_level": "critical",
+        "migration_path": "Migrate Assistants, Threads, and Runs integrations to the OpenAI Responses API.",
+        "notes": "Confirmed via OpenAI official Assistants migration guide.",
+        "production_risk": "critical",
+        "removal_date": "2026-08-26",
+        "replacement": "OpenAI Responses API",
+        "replacement_type": "official",
+        "replacement_url": "https://developers.openai.com/api/docs/assistants/migration",
+        "summary": "OpenAI officially shut down the Assistants API on August 26, 2026 and directed developers to migrate to the Responses API.",
+        "title": "OpenAI Assistants API sunset on August 26, 2026",
+        "type": "api_removed",
+        "user_impact": "Assistants API endpoints are no longer available after August 26, 2026; unmigrated integrations fail."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "removal",
+        "entity_id": "apidep_entity_000022",
+        "event_id": "apidep_event_000022",
+        "id": "apidep_evidence_000023",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-01",
+        "notes": "Primary official migration guide confirming August 26, 2026 shutdown.",
+        "published_at": "2026-08-26",
+        "publisher": "OpenAI",
+        "quote_or_summary": "The Assistants API was officially sunset on August 26, 2026, and is no longer available. Use the Responses API for new integrations.",
+        "reliability": "high",
+        "title": "Assistants migration guide | OpenAI API",
+        "type": "official_migration_guide",
+        "url": "https://developers.openai.com/api/docs/assistants/migration"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000022",
+  "identity": {
+    "aliases": [
+      "Assistants API",
+      "Assistants API v2"
+    ],
+    "name": "OpenAI Assistants API"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-assistants-api.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_000022",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "openai-assistants-api"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/openai-assistants-api/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/openai-assistants-api.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-assistants-api.json"
+  },
+  "verification": {
+    "data_revision": "5abc644bea772f2cf12f51f5fda8f1c19dabcde0eba9d16a807e163433adfab7",
+    "last_verified_at": "2026-12-01"
+  }
+}
