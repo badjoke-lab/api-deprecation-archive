@@ -1,0 +1,53 @@
+{
+  "id": "apidep_entity_000023",
+  "slug": "openai-prompts-api",
+  "canonical_name": "OpenAI /v1/prompts and reusable prompt objects",
+  "aliases": [
+    "/v1/prompts",
+    "OpenAI Prompt objects"
+  ],
+  "provider": "OpenAI",
+  "provider_id": "apidep_provider_000001",
+  "category": "ai_api",
+  "record_unit": "developer_feature",
+  "status": "removed",
+  "deprecation_stage": "removed",
+  "deadline_status": "passed_removed",
+  "still_usable": "no",
+  "still_usable_note": "OpenAI's official deprecations table lists /v1/prompts and reusable prompt objects with a November 30, 2026 shutdown date.",
+  "action_required": "migrate",
+  "impact_level": "high",
+  "production_risk": "high",
+  "freshness_status": "fresh",
+  "summary": "OpenAI deprecated /v1/prompts and reusable prompt objects on June 3, 2026 with a November 30, 2026 shutdown date, advising developers to move prompt content into application code.",
+  "current_state": "Reached November 30, 2026 shutdown date; developers must store and pass prompt content in application code.",
+  "affected_surface": [
+    "endpoint"
+  ],
+  "affected_users": [
+    "developers",
+    "api_integrators"
+  ],
+  "official_url": "https://developers.openai.com/api/docs/deprecations",
+  "docs_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_url": "https://developers.openai.com/api/docs/deprecations",
+  "replacement": "Prompt content managed in application code",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": "2026-06-03",
+  "deprecated_at": "2026-06-03",
+  "sunset_at": "2026-11-30",
+  "last_supported_at": "2026-11-30",
+  "removal_effective_at": "2026-11-30",
+  "migration_deadline_at": "2026-11-30",
+  "first_seen_at": "2026-12-01",
+  "last_checked_at": "2026-12-01",
+  "next_check_recommended_at": null,
+  "known_unknowns": [],
+  "related_records": [
+    "apidep_entity_000022"
+  ],
+  "notes": "Listed under Feature and endpoint deprecations on the official OpenAI Deprecations page."
+}
