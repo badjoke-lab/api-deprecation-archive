@@ -1,6 +1,6 @@
 {
   "canonical_only": true,
-  "data_revision": "5abc644bea772f2cf12f51f5fda8f1c19dabcde0eba9d16a807e163433adfab7",
+  "data_revision": "08e60833019edc82fa0a23611ec5d74f80df4b2eb7ddfcdf8b604dab80bc1d1c",
   "entity": {
     "action_required": "migrate",
     "affected_surface": [
@@ -18,7 +18,7 @@
     "canonical_name": "OpenAI /v1/prompts and reusable prompt objects",
     "category": "ai_api",
     "confidence": "high",
-    "current_state": "Reached November 30, 2026 shutdown date; developers must store and pass prompt content in application code.",
+    "current_state": "OpenAI lists the November 30, 2026 retirement under Past deprecations in an updated documentation version. Migrate reusable prompt content into application code; other retrieved versions retain the earlier schedule.",
     "deadline_status": "passed_removed",
     "deprecated_at": "2026-06-03",
     "deprecation_stage": "removed",
@@ -27,13 +27,15 @@
     "freshness_status": "fresh",
     "id": "apidep_entity_000023",
     "impact_level": "high",
-    "known_unknowns": [],
+    "known_unknowns": [
+      "Official documentation versions differ; live endpoint access has not been independently tested."
+    ],
     "last_checked_at": "2026-12-01",
     "last_supported_at": "2026-11-30",
     "migration_deadline_at": "2026-11-30",
     "migration_url": "https://developers.openai.com/api/docs/deprecations",
     "next_check_recommended_at": null,
-    "notes": "Listed under Feature and endpoint deprecations on the official OpenAI Deprecations page.",
+    "notes": "The updated Past deprecations table lists this retirement; older retrieved versions retain the Feature and endpoint deprecations listing.",
     "official_url": "https://developers.openai.com/api/docs/deprecations",
     "production_risk": "high",
     "provider": "OpenAI",
@@ -50,7 +52,7 @@
     "source_status": "official",
     "status": "removed",
     "still_usable": "no",
-    "still_usable_note": "OpenAI's official deprecations table lists /v1/prompts and reusable prompt objects with a November 30, 2026 shutdown date.",
+    "still_usable_note": "An official deprecations page variant retrieved on 2026-12-01 lists reusable prompts under Past deprecations; other versions still show Deprecated. Live endpoint access was not tested.",
     "summary": "OpenAI deprecated /v1/prompts and reusable prompt objects on June 3, 2026 with a November 30, 2026 shutdown date, advising developers to move prompt content into application code.",
     "sunset_at": "2026-11-30"
   },
@@ -75,32 +77,32 @@
       "id": "apidep_event_000023",
       "impact_level": "high",
       "migration_path": "Move reusable prompt content into your application code instead of referencing /v1/prompts objects.",
-      "notes": "Confirmed from OpenAI API Deprecations feature and endpoint table.",
+      "notes": "Official documentation variants differ. The updated Past deprecations table records this retirement; direct endpoint access was not tested.",
       "production_risk": "high",
       "removal_date": "2026-11-30",
       "replacement": "Prompt content managed in application code",
       "replacement_type": "official",
       "replacement_url": "https://developers.openai.com/api/docs/deprecations",
-      "summary": "OpenAI gave notice on June 3, 2026 and scheduled shutdown on November 30, 2026 for /v1/prompts and reusable prompt objects.",
+      "summary": "OpenAI announced deprecation on June 3, 2026; an updated Past deprecations table lists the November 30 retirement.",
       "title": "OpenAI /v1/prompts and reusable prompt objects shutdown on November 30, 2026",
       "type": "api_removed",
-      "user_impact": "Integrations referencing /v1/prompts or reusable prompt objects stop working after November 30, 2026."
+      "user_impact": "Integrations that reference managed reusable prompt objects should migrate to application-managed prompt content."
     }
   ],
   "evidence": [
     {
       "archived_url": null,
-      "claim_scope": "deadline",
+      "claim_scope": "removal",
       "entity_id": "apidep_entity_000023",
       "event_id": "apidep_event_000023",
       "id": "apidep_evidence_000024",
       "is_official_domain": true,
       "is_primary": true,
       "last_checked_at": "2026-12-01",
-      "notes": "Primary official OpenAI Deprecations documentation.",
+      "notes": "Post-deadline official source variant retrieved December 1: https://developers.openai.com/api/docs/deprecations?trk=public_post_comment-text . Other versions retain the scheduled wording. No live API test.",
       "published_at": "2026-06-03",
       "publisher": "OpenAI",
-      "quote_or_summary": "Feature and endpoint deprecations lists /v1/prompts and reusable prompt objects with notice date June 3, 2026, shutdown date November 30, 2026, and replacement guidance to move prompt content into application code.",
+      "quote_or_summary": "An updated official Past deprecations table lists the November 30, 2026 retirement of /v1/prompts and reusable prompt objects, with June 3 notice and migration to code. Other retrieved versions still list Deprecated.",
       "reliability": "high",
       "title": "Deprecations | OpenAI API",
       "type": "official_docs",

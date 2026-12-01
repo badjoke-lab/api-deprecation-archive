@@ -3,7 +3,7 @@ Canonical only: true
 Entities: 22
 Events: 21
 Evidence: 23
-Data revision: 5abc644bea772f2cf12f51f5fda8f1c19dabcde0eba9d16a807e163433adfab7
+Data revision: 08e60833019edc82fa0a23611ec5d74f80df4b2eb7ddfcdf8b604dab80bc1d1c
 Manifest: /data/machine/manifest.json
 Record index: /data/machine/index.json
 Per-API dossier: /data/machine/records/{slug}.json

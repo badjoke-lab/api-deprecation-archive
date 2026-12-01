@@ -100,7 +100,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/google-cloud-iot-core.json"
   },
   "verification": {
-    "data_revision": "5abc644bea772f2cf12f51f5fda8f1c19dabcde0eba9d16a807e163433adfab7",
+    "data_revision": "08e60833019edc82fa0a23611ec5d74f80df4b2eb7ddfcdf8b604dab80bc1d1c",
     "last_verified_at": "2026-08-20"
   }
 }

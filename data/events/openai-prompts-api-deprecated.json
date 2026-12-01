@@ -1,11 +1,5 @@
 {
-  "id": "apidep_event_000023",
-  "entity_id": "apidep_entity_000023",
-  "type": "api_removed",
-  "date": "2026-11-30",
-  "title": "OpenAI /v1/prompts and reusable prompt objects shutdown on November 30, 2026",
-  "summary": "OpenAI gave notice on June 3, 2026 and scheduled shutdown on November 30, 2026 for /v1/prompts and reusable prompt objects.",
-  "affected_versions": [],
+  "action_required": "migrate",
   "affected_endpoints": [
     "/v1/prompts"
   ],
@@ -13,19 +7,25 @@
   "affected_surface": [
     "endpoint"
   ],
+  "affected_versions": [],
+  "confidence": "high",
+  "date": "2026-11-30",
   "deadline": "2026-11-30",
+  "entity_id": "apidep_entity_000023",
+  "evidence_ids": [
+    "apidep_evidence_000024"
+  ],
+  "id": "apidep_event_000023",
+  "impact_level": "high",
+  "migration_path": "Move reusable prompt content into your application code instead of referencing /v1/prompts objects.",
+  "notes": "Official documentation variants differ. The updated Past deprecations table records this retirement; direct endpoint access was not tested.",
+  "production_risk": "high",
   "removal_date": "2026-11-30",
   "replacement": "Prompt content managed in application code",
   "replacement_type": "official",
   "replacement_url": "https://developers.openai.com/api/docs/deprecations",
-  "migration_path": "Move reusable prompt content into your application code instead of referencing /v1/prompts objects.",
-  "action_required": "migrate",
-  "user_impact": "Integrations referencing /v1/prompts or reusable prompt objects stop working after November 30, 2026.",
-  "impact_level": "high",
-  "production_risk": "high",
-  "evidence_ids": [
-    "apidep_evidence_000024"
-  ],
-  "confidence": "high",
-  "notes": "Confirmed from OpenAI API Deprecations feature and endpoint table."
+  "summary": "OpenAI announced deprecation on June 3, 2026; an updated Past deprecations table lists the November 30 retirement.",
+  "title": "OpenAI /v1/prompts and reusable prompt objects shutdown on November 30, 2026",
+  "type": "api_removed",
+  "user_impact": "Integrations that reference managed reusable prompt objects should migrate to application-managed prompt content."
 }
