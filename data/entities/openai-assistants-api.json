@@ -1,0 +1,55 @@
+{
+  "id": "apidep_entity_000022",
+  "slug": "openai-assistants-api",
+  "canonical_name": "OpenAI Assistants API",
+  "aliases": [
+    "Assistants API",
+    "Assistants API v2"
+  ],
+  "provider": "OpenAI",
+  "provider_id": "apidep_provider_000001",
+  "category": "ai_api",
+  "record_unit": "api_group",
+  "status": "removed",
+  "deprecation_stage": "removed",
+  "deadline_status": "passed_removed",
+  "still_usable": "no",
+  "still_usable_note": "OpenAI states that the Assistants API was officially sunset on August 26, 2026 and is no longer available.",
+  "action_required": "migrate",
+  "impact_level": "critical",
+  "production_risk": "critical",
+  "freshness_status": "fresh",
+  "summary": "OpenAI officially sunset the Assistants API on August 26, 2026 and directs all integrations to migrate to the Responses API.",
+  "current_state": "Shut down on August 26, 2026. No longer available; new and existing integrations must use the Responses API.",
+  "affected_surface": [
+    "endpoint",
+    "sdk"
+  ],
+  "affected_users": [
+    "developers",
+    "api_integrators",
+    "ai_application_teams"
+  ],
+  "official_url": "https://developers.openai.com/api/docs/assistants/migration",
+  "docs_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_url": "https://developers.openai.com/api/docs/assistants/migration",
+  "replacement": "OpenAI Responses API",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/assistants/migration",
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": "2025-08-26",
+  "deprecated_at": "2025-08-26",
+  "sunset_at": "2026-08-26",
+  "last_supported_at": "2026-08-26",
+  "removal_effective_at": "2026-08-26",
+  "migration_deadline_at": "2026-08-26",
+  "first_seen_at": "2026-12-01",
+  "last_checked_at": "2026-12-01",
+  "next_check_recommended_at": null,
+  "known_unknowns": [],
+  "related_records": [
+    "apidep_entity_000023"
+  ],
+  "notes": "OpenAI recommends migrating Assistants code to the Responses API."
+}

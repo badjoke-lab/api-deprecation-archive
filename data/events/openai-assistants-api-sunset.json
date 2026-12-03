@@ -1,0 +1,39 @@
+{
+  "id": "apidep_event_000022",
+  "entity_id": "apidep_entity_000022",
+  "type": "api_removed",
+  "date": "2026-08-26",
+  "title": "OpenAI Assistants API sunset on August 26, 2026",
+  "summary": "OpenAI officially shut down the Assistants API on August 26, 2026 and directed developers to migrate to the Responses API.",
+  "affected_versions": [
+    "v1",
+    "v2"
+  ],
+  "affected_endpoints": [
+    "/v1/assistants",
+    "/v1/threads",
+    "/v1/runs"
+  ],
+  "affected_sdks": [
+    "OpenAI SDK"
+  ],
+  "affected_surface": [
+    "endpoint",
+    "sdk"
+  ],
+  "deadline": "2026-08-26",
+  "removal_date": "2026-08-26",
+  "replacement": "OpenAI Responses API",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/assistants/migration",
+  "migration_path": "Migrate Assistants, Threads, and Runs integrations to the OpenAI Responses API.",
+  "action_required": "migrate",
+  "user_impact": "Assistants API endpoints are no longer available after August 26, 2026; unmigrated integrations fail.",
+  "impact_level": "critical",
+  "production_risk": "critical",
+  "evidence_ids": [
+    "apidep_evidence_000023"
+  ],
+  "confidence": "high",
+  "notes": "Confirmed via OpenAI official Assistants migration guide."
+}
