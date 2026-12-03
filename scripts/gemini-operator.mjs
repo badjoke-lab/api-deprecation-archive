@@ -32,10 +32,10 @@ if(api){
 let r;
 for(let attempt=0;attempt<3;attempt++){
 r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:32768}}),signal:AbortSignal.timeout(180000)});
-if(r.status!==429)break;
+if(r.status!==429 && ![500,502,503,504].includes(r.status))break;
 if(attempt<2){const delay=Math.max(60000*(attempt+1),Number(r.headers.get('retry-after')||0)*1000||0);if(delay>180000)break;console.log('Rate limited; retry in',delay);await new Promise(resolve=>setTimeout(resolve,delay));}
 }
-if(r.status===429){console.log('Quota deferred; next scheduled run will retry');process.exit(0);}
+if(r.status===429||[500,502,503,504].includes(r.status)){console.log('Gemini API deferred; HTTP',r.status,'next scheduled run will retry');process.exit(0);}
 if(!r.ok)throw Error('Gemini HTTP '+r.status);
 const c=(await r.json()).candidates?.[0];if(c?.finishReason!=='STOP')throw Error('Incomplete response');
 const plan=JSON.parse(c.content.parts.filter(p=>!p.thought).map(p=>p.text||'').join(''));
