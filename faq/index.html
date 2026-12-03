@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>API Deprecation FAQ: Sunset, Removal, Support & Migration | API Deprecation Archive</title>
+  <meta name="description" content="Understand API deprecation, sunset dates, removal, SDK end-of-support, migration deadlines, and how to verify whether an endpoint still works." />
+  <link rel="canonical" href="https://api-deprecation-archive.pages.dev/faq/" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"Does a passed API sunset date prove an endpoint has stopped working?","acceptedAnswer":{"@type":"Answer","text":"No. A scheduled sunset or end-of-support date is not proof that a specific endpoint has stopped serving requests. Confirm the provider's actual removal notice or operational status before treating the API as removed."}},
+      {"@type":"Question","name":"What is the difference between API deprecation and removal?","acceptedAnswer":{"@type":"Answer","text":"Deprecation means a provider has discouraged or scheduled the end of an interface. Removal means the affected interface is no longer available. Providers may announce migration deadlines and end support before technical removal."}},
+      {"@type":"Question","name":"Does SDK end-of-support mean existing apps stop running?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. An unsupported SDK may continue to function while no longer receiving updates. Verify the SDK provider's precise support and removal policy, dependencies, and security posture."}},
+      {"@type":"Question","name":"How should developers verify a migration deadline?","acceptedAnswer":{"@type":"Answer","text":"Check the provider's official announcement or changelog, record the effective date and affected versions, inspect the replacement guidance, and distinguish planned actions from confirmed completion."}}
+    ]}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../"><span class="brand-title">API Deprecation Archive</span><span class="brand-subtitle">Evidence-based developer lifecycle registry</span></a>
+    <nav class="site-nav" aria-label="Primary navigation"><a href="../apis/">APIs</a><a href="../deadlines/">Deadlines</a><a href="../replacements/">Replacements</a><a href="../compare/">Compare</a><a href="../faq/" aria-current="page">FAQ</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Developer reference</p>
+      <h1>API deprecation, sunset, and migration: frequently asked questions</h1>
+      <p class="hero-copy">Lifecycle dates are evidence about a provider's intentions or support policies. They are not automatically evidence of actual endpoint removal.</p>
+      <div class="hero-actions"><a class="button button-primary" href="../apis/">Browse API records</a><a class="button" href="../deadlines/">Check deadlines</a></div>
+    </section>
+    <section class="panel"><h2>Does a passed API sunset date mean the API is already offline?</h2><p>No. A sunset date may refer to planned removal, the end of new-user access, or the end of support. Confirm actual technical removal or a definitive provider statement; otherwise label the operational state as unverified.</p></section>
+    <section class="panel"><h2>What is the difference between deprecated, sunsetting, and removed?</h2><p><strong>Deprecated</strong> indicates an interface is discouraged or scheduled for replacement. <strong>Sunsetting</strong> indicates a phase-out is underway. <strong>Removed</strong> means the affected surface has actually ceased to be available. The exact meaning depends on the provider's official notice.</p></section>
+    <section class="panel"><h2>Does SDK end-of-support stop existing applications?</h2><p>Not always. A package can remain downloadable and technically functional after its maintenance period ends. Developers still need to evaluate security exposure, compatibility, and the provider's migration instructions.</p></section>
+    <section class="panel"><h2>What should a migration verification checklist include?</h2><p>Identify the affected API version or SDK, record the official effective dates, identify replacement URLs, note authentication and payload changes, and test the replacement in a non-production environment. Re-check provider documentation before a release decision.</p></section>
+    <section class="panel"><h2>Where can I inspect evidence and replacements?</h2><p>Explore the <a href="../apis/">API index</a>, <a href="../timeline/">timeline</a>, <a href="../replacements/">replacement index</a>, and <a href="../compare/">comparison view</a>. These records are a research aid, not a substitute for current provider documentation.</p></section>
+  </main>
+  <footer class="site-footer"><p>API Deprecation Archive summarizes public-source information. Verify consequential migrations with each official provider.</p></footer>
+</body>
+</html>
