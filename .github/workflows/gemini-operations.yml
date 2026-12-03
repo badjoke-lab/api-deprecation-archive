@@ -29,7 +29,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           node scripts/gemini-operator.mjs
-          if git diff --quiet -- data/entities data/events data/evidence data/providers; then
+          if [ -z "$(git status --porcelain -- data/entities data/events data/evidence data/providers | head -1)" ]; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
             echo 'No verified canonical data changes; skipping generators and PR.'
           else
