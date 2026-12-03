@@ -1,0 +1,36 @@
+name: Gemini autonomous operations
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: gemini-operations
+  cancel-in-progress: false
+jobs:
+  operate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: node scripts/gemini-operator.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          npm run validate:data
+          npm run generate:machine
+          if [ -f scripts/generate-machine-data.mjs ]; then node scripts/generate-series-adapter.mjs; fi
+          npm run validate:machine
+          npm run validate:series --if-present
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/gemini-operations
+          title: Gemini verified archive update
+          commit-message: Gemini verified archive update
+          delete-branch: true
