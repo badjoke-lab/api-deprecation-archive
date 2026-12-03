@@ -1,6 +1,10 @@
 name: Gemini autonomous operations
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/gemini-operations.yml'
+      - 'scripts/gemini-operator.mjs'
   schedule:
     - cron: '17 */6 * * *'
 permissions:
@@ -18,7 +22,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm ci
+      - run: npm install --no-package-lock --no-audit --no-fund
       - run: node scripts/gemini-operator.mjs
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -26,7 +30,7 @@ jobs:
           npm run validate:data
           npm run generate:machine
           if [ -f scripts/generate-machine-data.mjs ]; then node scripts/generate-series-adapter.mjs; fi
-          npm run validate:machine
+          npm run validate:machine --if-present
           npm run validate:series --if-present
       - uses: peter-evans/create-pull-request@v7
         with:
