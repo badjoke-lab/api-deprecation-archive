@@ -65,6 +65,13 @@ if(api && (plan.entity !== undefined || plan.event !== undefined || plan.evidenc
   evidence.last_checked_at=new Date().toISOString().slice(0,10);
   entity.last_checked_at=new Date().toISOString().slice(0,10);
   entity.first_seen_at=new Date().toISOString().slice(0,10);
+
+  const deadline=entity.migration_deadline_at||entity.sunset_at||entity.removal_effective_at;
+  if(entity.deadline_status==='upcoming' && typeof deadline==='string' && /^\d{4}-\d{2}-\d{2}$/.test(deadline) && deadline<=new Date().toISOString().slice(0,10)) {
+    entity.deadline_status='passed_unverified';
+    console.log('Corrected elapsed deadline to passed_unverified; no removal inferred');
+  }
+
   entity.official_url=url;
   for(const [i,body] of [entity,event,evidence].entries()) fs.writeFileSync(dests[i],JSON.stringify(body,null,2)+'\n');
   console.log('Verified proposed files: 3; new canonical slug:',entity.slug,'source:',url,'reason:',String(plan.reason||'').slice(0,600));
