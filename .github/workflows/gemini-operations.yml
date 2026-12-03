@@ -6,7 +6,7 @@ on:
       - '.github/workflows/gemini-operations.yml'
       - 'scripts/gemini-operator.mjs'
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 */2 * * *'
 permissions:
   contents: write
   pull-requests: write
