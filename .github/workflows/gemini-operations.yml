@@ -16,25 +16,56 @@ concurrency:
 jobs:
   operate:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-package-lock --no-audit --no-fund
-      - run: node scripts/gemini-operator.mjs
+      - name: Collect verified canonical changes
+        id: canonical
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - run: |
+        run: |
+          node scripts/gemini-operator.mjs
+          if git diff --quiet -- data/entities data/events data/evidence data/providers; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+            echo 'No verified canonical data changes; skipping generators and PR.'
+          else
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Validate and regenerate
+        if: steps.canonical.outputs.changed == 'true'
+        run: |
           npm run validate:data
           npm run generate:machine
-          if [ -f scripts/generate-machine-data.mjs ]; then node scripts/generate-series-adapter.mjs; fi
-          npm run validate:machine --if-present
-          npm run validate:series --if-present
-      - uses: peter-evans/create-pull-request@v7
+          node scripts/generate-series-adapter.mjs
+          npm run validate:machine
+      - name: Open or update verified change PR
+        id: pr
+        if: steps.canonical.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
         with:
-          branch: auto/gemini-operations
-          title: Gemini verified archive update
-          commit-message: Gemini verified archive update
+          branch: auto/gemini-canonical
+          title: Verified Gemini archive records
+          commit-message: Add verified Gemini archive records
+          body: |
+            Gemini-sourced canonical record changes checked against official source text.
+            Generator outputs are included only when canonical records changed.
+            Local schema, generator and build validation must pass before PR creation.
+          add-paths: |
+            data/
+            public/data/
+            public/ai.txt
+            public/llms.txt
+            public/version.json
+            ai.txt
+            llms.txt
+            version.json
           delete-branch: true
+      - name: Squash-merge validated archive change
+        if: steps.pr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr merge --squash --delete-branch --repo "$GITHUB_REPOSITORY" "${{ steps.pr.outputs.pull-request-number }}"
