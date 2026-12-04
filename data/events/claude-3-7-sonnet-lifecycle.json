@@ -1,0 +1,31 @@
+{
+  "action_required": "migrate",
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "affected_versions": [
+    "claude-3-7-sonnet-20250219"
+  ],
+  "confidence": "high",
+  "date": "2026-02-19",
+  "deadline": "2026-02-19",
+  "entity_id": "apidep_entity_000024",
+  "evidence_ids": [
+    "apidep_evidence_900002"
+  ],
+  "id": "apidep_event_900002",
+  "impact_level": "high",
+  "migration_path": "Migrate workloads from Claude 3.7 Sonnet to Claude Sonnet 5.5.",
+  "notes": "Retirement date sourced directly from Anthropic official documentation.",
+  "production_risk": "high",
+  "removal_date": "2026-02-19",
+  "replacement": "Claude Sonnet 5.5",
+  "replacement_type": "official",
+  "replacement_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "summary": "Anthropic retired Claude 3.7 Sonnet (`claude-3-7-sonnet-20250219`) on February 19, 2026 after deprecation on October 28, 2025.",
+  "title": "Claude 3.7 Sonnet retired on Anthropic-operated platforms",
+  "type": "api_removed",
+  "user_impact": "Requests to the retired model fail with a 404 error."
+}
