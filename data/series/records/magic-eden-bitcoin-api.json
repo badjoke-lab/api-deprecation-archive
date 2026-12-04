@@ -104,7 +104,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/magic-eden-bitcoin-api.json"
   },
   "verification": {
-    "data_revision": "08e60833019edc82fa0a23611ec5d74f80df4b2eb7ddfcdf8b604dab80bc1d1c",
+    "data_revision": "0a65839b7811a4d1edce21dae1702edf86c7c2715bd79bd10de119c25beaa95d",
     "last_verified_at": "2026-10-16"
   }
 }
