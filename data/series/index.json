@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "0a65839b7811a4d1edce21dae1702edf86c7c2715bd79bd10de119c25beaa95d",
+  "native_data_revision": "a77bc6ccb2c0f6a8390cf6e74020449abc73f405bcc6cd9443cfc31d1c2fc004",
   "object_type": "record_index",
-  "record_count": 23,
+  "record_count": 24,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -46,6 +46,17 @@
       "native_record_id": "apidep_entity_000024",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "claude-3-7-sonnet",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000025",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/claude-opus-4-1-20250805/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/claude-opus-4-1-20250805.json",
+      "name": "Claude Opus 4.1 (`claude-opus-4-1-20250805`)",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-opus-4-1-20250805.json",
+      "native_record_id": "apidep_entity_000025",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "claude-opus-4-1-20250805",
       "status": "removed"
     },
     {
