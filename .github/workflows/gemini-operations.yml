@@ -41,10 +41,14 @@ jobs:
           npm run validate:data
           npm run generate:machine
           node scripts/generate-series-adapter.mjs
-          npm run validate:machine
+          git add -- data/machine data/series version.json llms.txt ai.txt
+          npm run generate:machine
+          node scripts/generate-series-adapter.mjs --check
+          git diff --exit-code -- data/machine data/series version.json llms.txt ai.txt
+          test -z "$(git ls-files --others --exclude-standard -- data/machine data/series version.json llms.txt ai.txt)"
       - name: Open or update verified change PR
         id: pr
-        if: steps.canonical.outputs.changed == 'true'
+        if: steps.canonical.outputs.changed == 'true' && github.ref == 'refs/heads/main'
         uses: peter-evans/create-pull-request@v7
         with:
           branch: auto/gemini-canonical
