@@ -69,7 +69,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/stripe-sources-api.json"
   },
   "verification": {
-    "data_revision": "a77bc6ccb2c0f6a8390cf6e74020449abc73f405bcc6cd9443cfc31d1c2fc004",
+    "data_revision": "6d1b65b9c7d3513a54f0d973c2f7ea84dfdfbdf8dfd5c20e0cad975c50c7c0e0",
     "last_verified_at": "2026-08-20"
   }
 }

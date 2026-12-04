@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "a77bc6ccb2c0f6a8390cf6e74020449abc73f405bcc6cd9443cfc31d1c2fc004",
+  "native_data_revision": "6d1b65b9c7d3513a54f0d973c2f7ea84dfdfbdf8dfd5c20e0cad975c50c7c0e0",
   "object_type": "record_index",
-  "record_count": 24,
+  "record_count": 25,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -57,6 +57,17 @@
       "native_record_id": "apidep_entity_000025",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "claude-opus-4-1-20250805",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000026",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/claude-sonnet-4-5-20250929/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/claude-sonnet-4-5-20250929.json",
+      "name": "Claude Sonnet 4.5",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-sonnet-4-5-20250929.json",
+      "native_record_id": "apidep_entity_000026",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "claude-sonnet-4-5-20250929",
       "status": "removed"
     },
     {
