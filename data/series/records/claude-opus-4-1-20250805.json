@@ -1,0 +1,108 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_removed",
+      "deprecation_stage": "removed",
+      "replacement": "claude-opus-4-8",
+      "replacement_type": "official",
+      "status": "removed",
+      "still_usable": "no"
+    },
+    "status": "removed"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "claude-opus-4-1-20250805"
+        ],
+        "confidence": "high",
+        "date": "2026-08-05",
+        "deadline": "2026-08-05",
+        "entity_id": "apidep_entity_000025",
+        "evidence_ids": [
+          "apidep_evidence_900003"
+        ],
+        "id": "apidep_event_900003",
+        "impact_level": "high",
+        "migration_path": "Migrate API workloads from claude-opus-4-1-20250805 to claude-opus-4-8.",
+        "notes": "Retirement confirmed by official deprecations documentation.",
+        "production_risk": "high",
+        "removal_date": "2026-08-05",
+        "replacement": "claude-opus-4-8",
+        "replacement_type": "official",
+        "replacement_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "summary": "Anthropic retired the Claude Opus 4.1 model (`claude-opus-4-1-20250805`) on August 5, 2026.",
+        "title": "Claude Opus 4.1 model retired",
+        "type": "api_removed",
+        "user_impact": "Requests to the retired model fail with a 404 error."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "removal",
+        "entity_id": "apidep_entity_000025",
+        "event_id": "apidep_event_900003",
+        "id": "apidep_evidence_900003",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-04",
+        "notes": "Official source documenting the deprecation and retirement dates.",
+        "published_at": "2026-06-05",
+        "publisher": "Anthropic",
+        "quote_or_summary": "| claude-opus-4-1-20250805 | Retired | June 5, 2026 | August 5, 2026 |",
+        "reliability": "high",
+        "title": "Model deprecations",
+        "type": "official_docs",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000025",
+  "identity": {
+    "aliases": [
+      "claude-opus-4-1-20250805",
+      "Claude Opus 4.1"
+    ],
+    "name": "Claude Opus 4.1 (`claude-opus-4-1-20250805`)"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-opus-4-1-20250805.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_000025",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "claude-opus-4-1-20250805"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/claude-opus-4-1-20250805/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/claude-opus-4-1-20250805.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-opus-4-1-20250805.json"
+  },
+  "verification": {
+    "data_revision": "a77bc6ccb2c0f6a8390cf6e74020449abc73f405bcc6cd9443cfc31d1c2fc004",
+    "last_verified_at": "2026-12-04"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "data_revision": "0a65839b7811a4d1edce21dae1702edf86c7c2715bd79bd10de119c25beaa95d",
+  "data_revision": "a77bc6ccb2c0f6a8390cf6e74020449abc73f405bcc6cd9443cfc31d1c2fc004",
   "project_id": "api-deprecation-archive",
-  "record_count": 23,
+  "record_count": 24,
   "records": [
     {
       "action_required": "migrate",
@@ -143,6 +143,41 @@
       "status": "removed",
       "still_usable": "no",
       "sunset_at": "2026-02-19"
+    },
+    {
+      "action_required": "migrate",
+      "announced_at": "2026-06-05",
+      "canonical_name": "Claude Opus 4.1 (`claude-opus-4-1-20250805`)",
+      "category": "ai_api",
+      "confidence": "high",
+      "deadline_status": "passed_removed",
+      "deprecated_at": "2026-06-05",
+      "deprecation_stage": "removed",
+      "event_count": 1,
+      "event_types": [
+        "api_removed"
+      ],
+      "evidence_count": 1,
+      "freshness_status": "fresh",
+      "human_url": "/apis/claude-opus-4-1-20250805/",
+      "id": "apidep_entity_000025",
+      "impact_level": "high",
+      "last_checked_at": "2026-12-04",
+      "last_supported_at": "2026-08-05",
+      "machine_url": "/data/machine/records/claude-opus-4-1-20250805.json",
+      "migration_deadline_at": "2026-08-05",
+      "primary_evidence_count": 1,
+      "production_risk": "high",
+      "provider": "Anthropic",
+      "record_unit": "model_api",
+      "removal_effective_at": "2026-08-05",
+      "replacement": "claude-opus-4-8",
+      "replacement_type": "official",
+      "slug": "claude-opus-4-1-20250805",
+      "source_status": "official",
+      "status": "removed",
+      "still_usable": "no",
+      "sunset_at": "2026-08-05"
     },
     {
       "action_required": "migrate",

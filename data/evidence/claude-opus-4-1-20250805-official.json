@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900003",
+  "entity_id": "apidep_entity_000025",
+  "event_id": "apidep_event_900003",
+  "type": "official_docs",
+  "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+  "title": "Model deprecations",
+  "publisher": "Anthropic",
+  "published_at": "2026-06-05",
+  "archived_url": null,
+  "quote_or_summary": "| claude-opus-4-1-20250805 | Retired | June 5, 2026 | August 5, 2026 |",
+  "reliability": "high",
+  "claim_scope": "removal",
+  "last_checked_at": "2026-12-04",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Official source documenting the deprecation and retirement dates."
+}
