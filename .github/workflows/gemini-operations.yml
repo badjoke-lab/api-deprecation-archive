@@ -41,9 +41,12 @@ jobs:
           npm run validate:data
           npm run generate:machine
           node scripts/generate-series-adapter.mjs
-          git add -- data/machine data/series version.json llms.txt ai.txt
-          npm run generate:machine
+          git add -A -- data/entities data/events data/evidence data/providers data/machine data/series version.json llms.txt ai.txt
+          node scripts/generate-machine-data.mjs --check
           node scripts/generate-series-adapter.mjs --check
+          git diff --cached --name-only -- data/entities data/events data/evidence data/providers | grep -q .
+          git diff --exit-code -- data/entities data/events data/evidence data/providers
+          test -z "$(git ls-files --others --exclude-standard -- data/entities data/events data/evidence data/providers)"
           git diff --exit-code -- data/machine data/series version.json llms.txt ai.txt
           test -z "$(git ls-files --others --exclude-standard -- data/machine data/series version.json llms.txt ai.txt)"
       - name: Open or update verified change PR
@@ -59,11 +62,12 @@ jobs:
             Generator outputs are included only when canonical records changed.
             Local schema, generator and build validation must pass before PR creation.
           add-paths: |
-            data/
-            public/data/
-            public/ai.txt
-            public/llms.txt
-            public/version.json
+            data/entities/
+            data/events/
+            data/evidence/
+            data/providers/
+            data/machine/
+            data/series/
             ai.txt
             llms.txt
             version.json
