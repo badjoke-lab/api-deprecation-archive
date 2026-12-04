@@ -1,13 +1,13 @@
 {
   "canonical_only": true,
-  "data_revision": "08e60833019edc82fa0a23611ec5d74f80df4b2eb7ddfcdf8b604dab80bc1d1c",
-  "last_checked_at": "2026-12-01",
+  "data_revision": "0a65839b7811a4d1edce21dae1702edf86c7c2715bd79bd10de119c25beaa95d",
+  "last_checked_at": "2026-12-04",
   "manifest": "/data/machine/manifest.json",
   "project_id": "api-deprecation-archive",
   "record_counts": {
-    "entities": 22,
-    "events": 21,
-    "evidence": 23
+    "entities": 23,
+    "events": 22,
+    "evidence": 24
   },
   "record_index": "/data/machine/index.json",
   "record_template": "/data/machine/records/{slug}.json",

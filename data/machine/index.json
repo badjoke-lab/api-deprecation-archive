@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "data_revision": "08e60833019edc82fa0a23611ec5d74f80df4b2eb7ddfcdf8b604dab80bc1d1c",
+  "data_revision": "0a65839b7811a4d1edce21dae1702edf86c7c2715bd79bd10de119c25beaa95d",
   "project_id": "api-deprecation-archive",
-  "record_count": 22,
+  "record_count": 23,
   "records": [
     {
       "action_required": "migrate",
@@ -108,6 +108,41 @@
       "status": "removed",
       "still_usable": "no",
       "sunset_at": "2025-08-31"
+    },
+    {
+      "action_required": "migrate",
+      "announced_at": "2025-10-28",
+      "canonical_name": "Claude 3.7 Sonnet",
+      "category": "ai_api",
+      "confidence": "high",
+      "deadline_status": "passed_removed",
+      "deprecated_at": "2025-10-28",
+      "deprecation_stage": "removed",
+      "event_count": 1,
+      "event_types": [
+        "api_removed"
+      ],
+      "evidence_count": 1,
+      "freshness_status": "fresh",
+      "human_url": "/apis/claude-3-7-sonnet/",
+      "id": "apidep_entity_000024",
+      "impact_level": "high",
+      "last_checked_at": "2026-12-04",
+      "last_supported_at": "2026-02-19",
+      "machine_url": "/data/machine/records/claude-3-7-sonnet.json",
+      "migration_deadline_at": "2026-02-19",
+      "primary_evidence_count": 1,
+      "production_risk": "high",
+      "provider": "Anthropic",
+      "record_unit": "model_api",
+      "removal_effective_at": "2026-02-19",
+      "replacement": "Claude Sonnet 5.5",
+      "replacement_type": "official",
+      "slug": "claude-3-7-sonnet",
+      "source_status": "official",
+      "status": "removed",
+      "still_usable": "no",
+      "sunset_at": "2026-02-19"
     },
     {
       "action_required": "migrate",

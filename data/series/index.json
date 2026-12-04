@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "08e60833019edc82fa0a23611ec5d74f80df4b2eb7ddfcdf8b604dab80bc1d1c",
+  "native_data_revision": "0a65839b7811a4d1edce21dae1702edf86c7c2715bd79bd10de119c25beaa95d",
   "object_type": "record_index",
-  "record_count": 22,
+  "record_count": 23,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -35,6 +35,17 @@
       "native_record_id": "apidep_entity_000010",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "azure-ad-graph-api",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000024",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/claude-3-7-sonnet/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/claude-3-7-sonnet.json",
+      "name": "Claude 3.7 Sonnet",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-3-7-sonnet.json",
+      "native_record_id": "apidep_entity_000024",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "claude-3-7-sonnet",
       "status": "removed"
     },
     {
