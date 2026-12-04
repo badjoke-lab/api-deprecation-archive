@@ -77,3 +77,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh pr merge --squash --delete-branch --repo "$GITHUB_REPOSITORY" "${{ steps.pr.outputs.pull-request-number }}"
+
+      - name: Verify merged data on production
+        if: steps.pr.outputs.pull-request-number != ''
+        timeout-minutes: 8
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ steps.pr.outputs.pull-request-number }}
+        run: |
+          merged_sha="$(gh pr view "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --json mergeCommit --jq '.mergeCommit.oid')"
+          test -n "$merged_sha"
+          git fetch origin main
+          git worktree add --detach "$RUNNER_TEMP/merged-production" "$merged_sha"
+          cd "$RUNNER_TEMP/merged-production"
+          API_DEP_ORIGIN=https://api-deprecation-archive.pages.dev node scripts/check-machine-origin.mjs
+          echo "Production verification passed for $merged_sha" >> "$GITHUB_STEP_SUMMARY"
