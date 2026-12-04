@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900004",
+  "entity_id": "apidep_entity_000026",
+  "type": "api_removed",
+  "date": "2026-09-30",
+  "title": "Claude Sonnet 4.5 deprecation and upcoming retirement announced",
+  "summary": "Anthropic announced the deprecation of Claude Sonnet 4.5 on September 30, 2026, with retirement scheduled for November 30, 2026.",
+  "affected_versions": [
+    "claude-sonnet-4-5-20250929"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-11-30",
+  "removal_date": "2026-11-30",
+  "replacement": "claude-sonnet-5-5",
+  "replacement_type": "official",
+  "replacement_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "migration_path": "Migrate applications from claude-sonnet-4-5-20250929 to claude-sonnet-5-5.",
+  "action_required": "migrate",
+  "user_impact": "Requests to retired models fail with a 404 error on the Claude API.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900004"
+  ],
+  "confidence": "high",
+  "notes": "Official lifecycle event documented in Anthropic deprecations table."
+}
