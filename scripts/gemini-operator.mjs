@@ -50,6 +50,16 @@ try {
   const target=api?plan.entity:plan.record;
   if(target===null){if(api&&(plan.event!==null||plan.evidence!==null))throw Error('Inconsistent null candidate');break;}
   if(!target||typeof target!=='object')throw Error('Missing candidate');
+  if(api){
+    if(typeof target.slug!=='string'||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(target.slug))throw Error('Invalid candidate slug');
+    const dests=['data/entities/'+target.slug+'.json','data/events/'+target.slug+'-lifecycle.json','data/evidence/'+target.slug+'-official.json'];
+    if(dests.some(p=>fs.existsSync(p)))throw Error('Existing canonical path: '+target.slug);
+    const keys=x=>new Set([x.slug,x.canonical_name,...(Array.isArray(x.aliases)?x.aliases:[])].filter(v=>typeof v==='string'&&v.trim()).map(evidenceNorm));
+    const proposed=keys(target);
+    const existing=paths.filter(p=>p.startsWith('data/entities/')).map(p=>JSON.parse(context[p]));
+    const duplicate=existing.find(x=>[...keys(x)].some(k=>proposed.has(k)));
+    if(duplicate)throw Error('Duplicate canonical entity: '+duplicate.slug);
+  }
   const src=sources.find(s=>s.url===plan.url||s.url.replace(/\.md$/,'')===plan.url);
   const excerpt=Number.isInteger(plan.excerpt_index)?src?.excerpts[plan.excerpt_index]:undefined;
   if(typeof excerpt!=='string'||excerpt.length<25)throw Error('Invalid indexed official excerpt');
@@ -60,7 +70,7 @@ try {
 } catch(err) {
   console.log('Candidate rejected; attempt',candidateAttempt+1,String(err.message).slice(0,200));
   plan=undefined;
-  feedback='\nPrevious proposal was rejected: '+String(err.message).slice(0,200)+'. Return a complete valid JSON object. Choose the explicit index printed next to the exact source excerpt; it must name the target and substantiate the lifecycle event. Choose a different supported candidate if necessary.';
+  feedback+='\nPrevious proposal was rejected: '+String(err.message).slice(0,200)+'. Return a complete valid JSON object. Choose the explicit index printed next to the exact source excerpt; it must name the target and substantiate the lifecycle event. Choose a different supported candidate if necessary.';
 }
 }
 if(!plan){console.log('No verified candidate after three attempts; no data changed');process.exit(0);}
