@@ -1,0 +1,50 @@
+{
+  "action_required": "migrate",
+  "affected_surface": [
+    "model"
+  ],
+  "affected_users": [
+    "developers",
+    "ai_integrators"
+  ],
+  "aliases": [
+    "claude-3-7-sonnet-20250219"
+  ],
+  "announced_at": "2025-10-28",
+  "canonical_name": "Claude 3.7 Sonnet",
+  "category": "ai_api",
+  "confidence": "high",
+  "current_state": "Model has been retired and is no longer available for use on the Claude API.",
+  "deadline_status": "passed_removed",
+  "deprecated_at": "2025-10-28",
+  "deprecation_stage": "removed",
+  "docs_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "first_seen_at": "2026-12-04",
+  "freshness_status": "fresh",
+  "id": "apidep_entity_000024",
+  "impact_level": "high",
+  "known_unknowns": [],
+  "last_checked_at": "2026-12-04",
+  "last_supported_at": "2026-02-19",
+  "migration_deadline_at": "2026-02-19",
+  "migration_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "next_check_recommended_at": null,
+  "notes": "Canonical backfill from official Anthropic model deprecations documentation.",
+  "official_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+  "production_risk": "high",
+  "provider": "Anthropic",
+  "provider_id": null,
+  "record_unit": "model_api",
+  "related_records": [],
+  "removal_effective_at": "2026-02-19",
+  "replacement": "Claude Sonnet 5.5",
+  "replacement_type": "official",
+  "replacement_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "slug": "claude-3-7-sonnet",
+  "source_status": "official",
+  "status": "removed",
+  "still_usable": "no",
+  "still_usable_note": "Claude 3.7 Sonnet was retired on Anthropic-operated platforms on February 19, 2026.",
+  "summary": "Claude 3.7 Sonnet was deprecated on October 28, 2025 and retired on February 19, 2026 on Anthropic-operated platforms.",
+  "sunset_at": "2026-02-19"
+}
