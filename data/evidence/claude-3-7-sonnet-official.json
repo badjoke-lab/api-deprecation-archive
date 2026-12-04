@@ -1,0 +1,18 @@
+{
+  "archived_url": null,
+  "claim_scope": "removal",
+  "entity_id": "apidep_entity_000024",
+  "event_id": "apidep_event_900002",
+  "id": "apidep_evidence_900002",
+  "is_official_domain": true,
+  "is_primary": true,
+  "last_checked_at": "2026-12-04",
+  "notes": "Primary source tracking Claude 3.7 Sonnet lifecycle dates.",
+  "published_at": "2025-10-28",
+  "publisher": "Anthropic",
+  "quote_or_summary": "| claude-3-7-sonnet-20250219 | Retired | October 28, 2025 | February 19, 2026 |",
+  "reliability": "high",
+  "title": "Model deprecations",
+  "type": "official_docs",
+  "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+}
