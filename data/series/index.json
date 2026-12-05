@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "6d1b65b9c7d3513a54f0d973c2f7ea84dfdfbdf8dfd5c20e0cad975c50c7c0e0",
+  "native_data_revision": "b87701d44c4c12549dfbae0e3343d4ef1a9bc0306a977ce408ec46d2b2022feb",
   "object_type": "record_index",
-  "record_count": 25,
+  "record_count": 26,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -212,6 +212,17 @@
       "native_record_type": "api_lifecycle_dossier",
       "slug": "openai-assistants-api",
       "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000027",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-csam-image-classifier/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-csam-image-classifier.json",
+      "name": "OpenAI CSAM Image Classifier",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-csam-image-classifier.json",
+      "native_record_id": "apidep_entity_000027",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-csam-image-classifier",
+      "status": "active"
     },
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000023",

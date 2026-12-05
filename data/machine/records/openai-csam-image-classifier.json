@@ -1,0 +1,136 @@
+{
+  "canonical_only": true,
+  "data_revision": "b87701d44c4c12549dfbae0e3343d4ef1a9bc0306a977ce408ec46d2b2022feb",
+  "entity": {
+    "action_required": "none",
+    "affected_surface": [
+      "model",
+      "endpoint"
+    ],
+    "affected_users": [
+      "developers",
+      "ai_integrators"
+    ],
+    "aliases": [
+      "CSAM Image Classifier",
+      "omni-moderation-csam-latest"
+    ],
+    "announced_at": "2026-12-03",
+    "canonical_name": "OpenAI CSAM Image Classifier",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "Active and available for approved organizations.",
+    "deadline_status": "no_deadline",
+    "deprecated_at": null,
+    "deprecation_stage": "active",
+    "docs_url": "https://developers.openai.com/api/docs/guides/csam-classifier",
+    "first_seen_at": "2026-12-05",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_000027",
+    "impact_level": "low",
+    "known_unknowns": [],
+    "last_checked_at": "2026-12-05",
+    "last_supported_at": null,
+    "migration_deadline_at": null,
+    "migration_url": null,
+    "next_check_recommended_at": null,
+    "notes": "Added based on official OpenAI changelog release entry.",
+    "official_url": "https://developers.openai.com/api/docs/changelog.md",
+    "production_risk": "low",
+    "provider": "OpenAI",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": null,
+    "replacement": null,
+    "replacement_type": "none",
+    "replacement_url": null,
+    "slug": "openai-csam-image-classifier",
+    "source_status": "official",
+    "status": "active",
+    "still_usable": "yes",
+    "still_usable_note": "The CSAM Image Classifier model endpoint remains available and free to use for approved organizations.",
+    "summary": "OpenAI released the CSAM Image Classifier model via the Moderations API to help approved organizations prioritize images for human review.",
+    "sunset_at": null
+  },
+  "events": [
+    {
+      "action_required": "none",
+      "affected_endpoints": [
+        "/v1/moderations"
+      ],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model",
+        "endpoint"
+      ],
+      "affected_versions": [],
+      "confidence": "high",
+      "date": "2026-12-03",
+      "deadline": null,
+      "entity_id": "apidep_entity_000027",
+      "evidence_ids": [
+        "apidep_evidence_900005"
+      ],
+      "id": "apidep_event_900005",
+      "impact_level": "low",
+      "migration_path": null,
+      "notes": "Feature release event documented in official changelog.",
+      "production_risk": "low",
+      "removal_date": null,
+      "replacement": null,
+      "replacement_type": "none",
+      "replacement_url": null,
+      "summary": "OpenAI released the CSAM Image Classifier model for the Moderations API to help approved organizations prioritize images for human review.",
+      "title": "OpenAI CSAM Image Classifier released",
+      "type": "replacement_announced",
+      "user_impact": "Approved organizations can use the classifier at no cost."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "entity",
+      "entity_id": "apidep_entity_000027",
+      "event_id": "apidep_event_900005",
+      "id": "apidep_evidence_900005",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-05",
+      "notes": "Official changelog entry announcing the CSAM Image Classifier.",
+      "published_at": "2026-12-03",
+      "publisher": "OpenAI",
+      "quote_or_summary": "Approved organizations can use the [OpenAI CSAM Image Classifier](https://developers.openai.com/api/docs/guides/csam-classifier) at no cost to help prioritize images for human review. The model returns separate signals for potential child sexual abuse material (CSAM) and potential AI-generated CSAM.",
+      "reliability": "high",
+      "title": "OpenAI API Changelog",
+      "type": "official_changelog",
+      "url": "https://developers.openai.com/api/docs/changelog.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "replacement_announced"
+    ],
+    "migration_deadline_recorded": false,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": false,
+    "replacement_recorded": false
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/openai-csam-image-classifier.json",
+    "event_files": [
+      "data/events/openai-csam-image-classifier-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/openai-csam-image-classifier-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/openai-csam-image-classifier/",
+    "machine": "/data/machine/records/openai-csam-image-classifier.json"
+  }
+}

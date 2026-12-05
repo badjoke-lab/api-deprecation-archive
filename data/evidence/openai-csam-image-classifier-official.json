@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900005",
+  "entity_id": "apidep_entity_000027",
+  "event_id": "apidep_event_900005",
+  "type": "official_changelog",
+  "url": "https://developers.openai.com/api/docs/changelog.md",
+  "title": "OpenAI API Changelog",
+  "publisher": "OpenAI",
+  "published_at": "2026-12-03",
+  "archived_url": null,
+  "quote_or_summary": "Approved organizations can use the [OpenAI CSAM Image Classifier](https://developers.openai.com/api/docs/guides/csam-classifier) at no cost to help prioritize images for human review. The model returns separate signals for potential child sexual abuse material (CSAM) and potential AI-generated CSAM.",
+  "reliability": "high",
+  "claim_scope": "entity",
+  "last_checked_at": "2026-12-05",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Official changelog entry announcing the CSAM Image Classifier."
+}

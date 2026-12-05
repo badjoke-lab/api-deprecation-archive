@@ -1,0 +1,32 @@
+{
+  "id": "apidep_event_900005",
+  "entity_id": "apidep_entity_000027",
+  "type": "replacement_announced",
+  "date": "2026-12-03",
+  "title": "OpenAI CSAM Image Classifier released",
+  "summary": "OpenAI released the CSAM Image Classifier model for the Moderations API to help approved organizations prioritize images for human review.",
+  "affected_versions": [],
+  "affected_endpoints": [
+    "/v1/moderations"
+  ],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model",
+    "endpoint"
+  ],
+  "deadline": null,
+  "removal_date": null,
+  "replacement": null,
+  "replacement_type": "none",
+  "replacement_url": null,
+  "migration_path": null,
+  "action_required": "none",
+  "user_impact": "Approved organizations can use the classifier at no cost.",
+  "impact_level": "low",
+  "production_risk": "low",
+  "evidence_ids": [
+    "apidep_evidence_900005"
+  ],
+  "confidence": "high",
+  "notes": "Feature release event documented in official changelog."
+}
