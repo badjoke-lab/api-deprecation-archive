@@ -3,11 +3,11 @@
 Evidence-based developer lifecycle and migration-history registry.
 
 Canonical only: true
-Canonical entities: 25
-Lifecycle events: 24
-Evidence records: 26
-Data revision: 6d1b65b9c7d3513a54f0d973c2f7ea84dfdfbdf8dfd5c20e0cad975c50c7c0e0
-Last checked: 2026-12-04
+Canonical entities: 26
+Lifecycle events: 25
+Evidence records: 27
+Data revision: b87701d44c4c12549dfbae0e3343d4ef1a9bc0306a977ce408ec46d2b2022feb
+Last checked: 2026-12-05
 
 Machine-readable files:
 - /version.json

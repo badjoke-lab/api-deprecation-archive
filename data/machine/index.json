@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "data_revision": "6d1b65b9c7d3513a54f0d973c2f7ea84dfdfbdf8dfd5c20e0cad975c50c7c0e0",
+  "data_revision": "b87701d44c4c12549dfbae0e3343d4ef1a9bc0306a977ce408ec46d2b2022feb",
   "project_id": "api-deprecation-archive",
-  "record_count": 25,
+  "record_count": 26,
   "records": [
     {
       "action_required": "migrate",
@@ -668,6 +668,41 @@
       "status": "removed",
       "still_usable": "no",
       "sunset_at": "2026-08-26"
+    },
+    {
+      "action_required": "none",
+      "announced_at": "2026-12-03",
+      "canonical_name": "OpenAI CSAM Image Classifier",
+      "category": "ai_api",
+      "confidence": "high",
+      "deadline_status": "no_deadline",
+      "deprecated_at": null,
+      "deprecation_stage": "active",
+      "event_count": 1,
+      "event_types": [
+        "replacement_announced"
+      ],
+      "evidence_count": 1,
+      "freshness_status": "fresh",
+      "human_url": "/apis/openai-csam-image-classifier/",
+      "id": "apidep_entity_000027",
+      "impact_level": "low",
+      "last_checked_at": "2026-12-05",
+      "last_supported_at": null,
+      "machine_url": "/data/machine/records/openai-csam-image-classifier.json",
+      "migration_deadline_at": null,
+      "primary_evidence_count": 1,
+      "production_risk": "low",
+      "provider": "OpenAI",
+      "record_unit": "model_api",
+      "removal_effective_at": null,
+      "replacement": null,
+      "replacement_type": "none",
+      "slug": "openai-csam-image-classifier",
+      "source_status": "official",
+      "status": "active",
+      "still_usable": "yes",
+      "sunset_at": null
     },
     {
       "action_required": "migrate",
