@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900006",
+  "entity_id": "apidep_entity_000028",
+  "event_id": "apidep_event_900006",
+  "type": "official_docs",
+  "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+  "title": "Model deprecations",
+  "publisher": "Anthropic",
+  "published_at": "2026-11-23",
+  "archived_url": null,
+  "quote_or_summary": "On November 23, 2026, Anthropic notified developers using Claude Opus 4.5 of its upcoming retirement on the Claude API.",
+  "reliability": "high",
+  "claim_scope": "deprecation",
+  "last_checked_at": "2026-12-06",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Primary documentation source for Claude Opus 4.5 deprecation."
+}
