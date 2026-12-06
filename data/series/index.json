@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "b87701d44c4c12549dfbae0e3343d4ef1a9bc0306a977ce408ec46d2b2022feb",
+  "native_data_revision": "ded3edb87e7ef690b30049ecd8a8be6decc05065c4518c5b763a5bf0788afab5",
   "object_type": "record_index",
-  "record_count": 26,
+  "record_count": 27,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -58,6 +58,17 @@
       "native_record_type": "api_lifecycle_dossier",
       "slug": "claude-opus-4-1-20250805",
       "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000028",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/claude-opus-4-5-20251101/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/claude-opus-4-5-20251101.json",
+      "name": "Claude Opus 4.5",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-opus-4-5-20251101.json",
+      "native_record_id": "apidep_entity_000028",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "claude-opus-4-5-20251101",
+      "status": "deprecated"
     },
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000026",

@@ -1,0 +1,108 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "upcoming",
+      "deprecation_stage": "deprecated",
+      "replacement": "claude-opus-5-5",
+      "replacement_type": "official",
+      "status": "deprecated",
+      "still_usable": "yes"
+    },
+    "status": "deprecated"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "claude-opus-4-5-20251101"
+        ],
+        "confidence": "high",
+        "date": "2026-11-23",
+        "deadline": "2027-01-22",
+        "entity_id": "apidep_entity_000028",
+        "evidence_ids": [
+          "apidep_evidence_900006"
+        ],
+        "id": "apidep_event_900006",
+        "impact_level": "high",
+        "migration_path": "Migrate workloads from claude-opus-4-5-20251101 to claude-opus-5-5.",
+        "notes": "Official announcement captured from Anthropic model deprecations documentation.",
+        "production_risk": "medium",
+        "removal_date": "2027-01-22",
+        "replacement": "claude-opus-5-5",
+        "replacement_type": "official",
+        "replacement_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+        "summary": "Anthropic announced the deprecation of Claude Opus 4.5 on November 23, 2026, setting a retirement date of January 22, 2027.",
+        "title": "Claude Opus 4.5 model deprecation and upcoming retirement announced",
+        "type": "api_deprecated",
+        "user_impact": "Model requests will fail with a 404 error after the retirement date."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "deprecation",
+        "entity_id": "apidep_entity_000028",
+        "event_id": "apidep_event_900006",
+        "id": "apidep_evidence_900006",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-06",
+        "notes": "Primary documentation source for Claude Opus 4.5 deprecation.",
+        "published_at": "2026-11-23",
+        "publisher": "Anthropic",
+        "quote_or_summary": "On November 23, 2026, Anthropic notified developers using Claude Opus 4.5 of its upcoming retirement on the Claude API.",
+        "reliability": "high",
+        "title": "Model deprecations",
+        "type": "official_docs",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000028",
+  "identity": {
+    "aliases": [
+      "claude-opus-4-5-20251101",
+      "claude-opus-4-5"
+    ],
+    "name": "Claude Opus 4.5"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-opus-4-5-20251101.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_000028",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "claude-opus-4-5-20251101"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/claude-opus-4-5-20251101/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/claude-opus-4-5-20251101.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-opus-4-5-20251101.json"
+  },
+  "verification": {
+    "data_revision": "ded3edb87e7ef690b30049ecd8a8be6decc05065c4518c5b763a5bf0788afab5",
+    "last_verified_at": "2026-12-06"
+  }
+}

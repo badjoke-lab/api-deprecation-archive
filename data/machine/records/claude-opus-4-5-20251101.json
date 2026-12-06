@@ -1,0 +1,134 @@
+{
+  "canonical_only": true,
+  "data_revision": "ded3edb87e7ef690b30049ecd8a8be6decc05065c4518c5b763a5bf0788afab5",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "ai_integrators"
+    ],
+    "aliases": [
+      "claude-opus-4-5-20251101",
+      "claude-opus-4-5"
+    ],
+    "announced_at": "2026-11-23",
+    "canonical_name": "Claude Opus 4.5",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "The model is deprecated on the Claude API and scheduled for retirement on January 22, 2027.",
+    "deadline_status": "upcoming",
+    "deprecated_at": "2026-11-23",
+    "deprecation_stage": "deprecated",
+    "docs_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "first_seen_at": "2026-12-06",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_000028",
+    "impact_level": "high",
+    "known_unknowns": [],
+    "last_checked_at": "2026-12-06",
+    "last_supported_at": "2027-01-22",
+    "migration_deadline_at": "2027-01-22",
+    "migration_url": "https://platform.claude.com/docs/en/models/opus-5-5/migration-guide#migrating-from-claude-opus-45",
+    "next_check_recommended_at": null,
+    "notes": "Added from Anthropic official model deprecations page.",
+    "official_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+    "production_risk": "medium",
+    "provider": "Anthropic",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": null,
+    "replacement": "claude-opus-5-5",
+    "replacement_type": "official",
+    "replacement_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+    "slug": "claude-opus-4-5-20251101",
+    "source_status": "official",
+    "status": "deprecated",
+    "still_usable": "yes",
+    "still_usable_note": "The model is deprecated and will be retired on January 22, 2027; requests remain functional until that date.",
+    "summary": "Anthropic deprecated Claude Opus 4.5 on November 23, 2026, with retirement scheduled for January 22, 2027.",
+    "sunset_at": "2027-01-22"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "claude-opus-4-5-20251101"
+      ],
+      "confidence": "high",
+      "date": "2026-11-23",
+      "deadline": "2027-01-22",
+      "entity_id": "apidep_entity_000028",
+      "evidence_ids": [
+        "apidep_evidence_900006"
+      ],
+      "id": "apidep_event_900006",
+      "impact_level": "high",
+      "migration_path": "Migrate workloads from claude-opus-4-5-20251101 to claude-opus-5-5.",
+      "notes": "Official announcement captured from Anthropic model deprecations documentation.",
+      "production_risk": "medium",
+      "removal_date": "2027-01-22",
+      "replacement": "claude-opus-5-5",
+      "replacement_type": "official",
+      "replacement_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "summary": "Anthropic announced the deprecation of Claude Opus 4.5 on November 23, 2026, setting a retirement date of January 22, 2027.",
+      "title": "Claude Opus 4.5 model deprecation and upcoming retirement announced",
+      "type": "api_deprecated",
+      "user_impact": "Model requests will fail with a 404 error after the retirement date."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "deprecation",
+      "entity_id": "apidep_entity_000028",
+      "event_id": "apidep_event_900006",
+      "id": "apidep_evidence_900006",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-06",
+      "notes": "Primary documentation source for Claude Opus 4.5 deprecation.",
+      "published_at": "2026-11-23",
+      "publisher": "Anthropic",
+      "quote_or_summary": "On November 23, 2026, Anthropic notified developers using Claude Opus 4.5 of its upcoming retirement on the Claude API.",
+      "reliability": "high",
+      "title": "Model deprecations",
+      "type": "official_docs",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_deprecated"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": false,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/claude-opus-4-5-20251101.json",
+    "event_files": [
+      "data/events/claude-opus-4-5-20251101-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/claude-opus-4-5-20251101-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/claude-opus-4-5-20251101/",
+    "machine": "/data/machine/records/claude-opus-4-5-20251101.json"
+  }
+}
