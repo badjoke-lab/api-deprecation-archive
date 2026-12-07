@@ -102,7 +102,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/dropbox-api-v1.json"
   },
   "verification": {
-    "data_revision": "ded3edb87e7ef690b30049ecd8a8be6decc05065c4518c5b763a5bf0788afab5",
+    "data_revision": "16b39e699df2b00a4c65683aeb7e35ff79633b0365145f071c86e1719f92a2f9",
     "last_verified_at": "2026-08-20"
   }
 }

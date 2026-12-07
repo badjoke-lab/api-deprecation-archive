@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "data_revision": "ded3edb87e7ef690b30049ecd8a8be6decc05065c4518c5b763a5bf0788afab5",
+  "data_revision": "16b39e699df2b00a4c65683aeb7e35ff79633b0365145f071c86e1719f92a2f9",
   "project_id": "api-deprecation-archive",
-  "record_count": 27,
+  "record_count": 28,
   "records": [
     {
       "action_required": "migrate",
@@ -388,6 +388,41 @@
       "status": "removed",
       "still_usable": "no",
       "sunset_at": "2025-08-25"
+    },
+    {
+      "action_required": "migrate",
+      "announced_at": "2026-12-01",
+      "canonical_name": "Gemini 4 Argon model",
+      "category": "ai_api",
+      "confidence": "high",
+      "deadline_status": "upcoming",
+      "deprecated_at": "2026-12-01",
+      "deprecation_stage": "deprecated",
+      "event_count": 1,
+      "event_types": [
+        "api_deprecated"
+      ],
+      "evidence_count": 1,
+      "freshness_status": "fresh",
+      "human_url": "/apis/gemini-4-argon/",
+      "id": "apidep_entity_000029",
+      "impact_level": "medium",
+      "last_checked_at": "2026-12-07",
+      "last_supported_at": "2026-12-15",
+      "machine_url": "/data/machine/records/gemini-4-argon.json",
+      "migration_deadline_at": "2026-12-15",
+      "primary_evidence_count": 1,
+      "production_risk": "medium",
+      "provider": "Google",
+      "record_unit": "model_api",
+      "removal_effective_at": null,
+      "replacement": "gemini-4-carbon",
+      "replacement_type": "official",
+      "slug": "gemini-4-argon",
+      "source_status": "official",
+      "status": "deprecated",
+      "still_usable": "yes",
+      "sunset_at": "2026-12-15"
     },
     {
       "action_required": "rotate_auth",
