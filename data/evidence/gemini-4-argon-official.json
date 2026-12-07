@@ -1,0 +1,18 @@
+{
+  "type": "official_docs",
+  "url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+  "title": "Gemini API Deprecations",
+  "publisher": "Google",
+  "published_at": "2026-12-01",
+  "archived_url": null,
+  "quote_or_summary": "`gemini-4-argon` is deprecated. Effective December 15, 2026, it will no longer",
+  "reliability": "high",
+  "claim_scope": "deprecation",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Primary official documentation source for Gemini 4 Argon deprecation.",
+  "id": "apidep_evidence_900007",
+  "entity_id": "apidep_entity_000029",
+  "event_id": "apidep_event_900007",
+  "last_checked_at": "2026-12-07"
+}

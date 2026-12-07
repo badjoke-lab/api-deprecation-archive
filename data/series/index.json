@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "ded3edb87e7ef690b30049ecd8a8be6decc05065c4518c5b763a5bf0788afab5",
+  "native_data_revision": "16b39e699df2b00a4c65683aeb7e35ff79633b0365145f071c86e1719f92a2f9",
   "object_type": "record_index",
-  "record_count": 27,
+  "record_count": 28,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -124,6 +124,17 @@
       "native_record_type": "api_lifecycle_dossier",
       "slug": "firebase-dynamic-links",
       "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000029",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/gemini-4-argon/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/gemini-4-argon.json",
+      "name": "Gemini 4 Argon model",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/gemini-4-argon.json",
+      "native_record_id": "apidep_entity_000029",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "gemini-4-argon",
+      "status": "deprecated"
     },
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000007",

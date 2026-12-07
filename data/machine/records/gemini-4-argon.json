@@ -1,0 +1,134 @@
+{
+  "canonical_only": true,
+  "data_revision": "16b39e699df2b00a4c65683aeb7e35ff79633b0365145f071c86e1719f92a2f9",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "ai_integrators"
+    ],
+    "aliases": [
+      "gemini-4-argon"
+    ],
+    "announced_at": "2026-12-01",
+    "canonical_name": "Gemini 4 Argon model",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "Deprecated with automatic routing scheduled for December 15, 2026.",
+    "deadline_status": "upcoming",
+    "deprecated_at": "2026-12-01",
+    "deprecation_stage": "deprecated",
+    "docs_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "first_seen_at": "2026-12-07",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_000029",
+    "impact_level": "medium",
+    "known_unknowns": [
+      "Requests will automatically route to gemini-4-carbon after the deadline rather than failing immediately."
+    ],
+    "last_checked_at": "2026-12-07",
+    "last_supported_at": "2026-12-15",
+    "migration_deadline_at": "2026-12-15",
+    "migration_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "notes": "Extracted from Google Gemini official deprecations documentation.",
+    "official_url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+    "production_risk": "medium",
+    "provider": "Google",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": null,
+    "replacement": "gemini-4-carbon",
+    "replacement_type": "official",
+    "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "slug": "gemini-4-argon",
+    "source_status": "official",
+    "status": "deprecated",
+    "still_usable": "yes",
+    "still_usable_note": "Gemini 4 Argon is deprecated and will no longer be available to select in Google AI Studio as of December 15, 2026; API requests will automatically route to gemini-4-carbon.",
+    "summary": "Google deprecated the gemini-4-argon model, setting a cutoff of December 15, 2026, after which requests automatically route to gemini-4-carbon.",
+    "sunset_at": "2026-12-15"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "gemini-4-argon"
+      ],
+      "confidence": "high",
+      "date": "2026-12-01",
+      "deadline": "2026-12-15",
+      "entity_id": "apidep_entity_000029",
+      "evidence_ids": [
+        "apidep_evidence_900007"
+      ],
+      "id": "apidep_event_900007",
+      "impact_level": "medium",
+      "migration_path": "Update model strings to gemini-4-carbon or consider gemini-4-neon before December 15, 2026.",
+      "notes": "Official deprecation notice from Google Gemini release notes and deprecation tracker.",
+      "production_risk": "medium",
+      "removal_date": null,
+      "replacement": "gemini-4-carbon",
+      "replacement_type": "official",
+      "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+      "summary": "Google announced the deprecation of gemini-4-argon, effective December 15, 2026, when selection in Google AI Studio ends and API requests automatically route to gemini-4-carbon.",
+      "title": "Gemini 4 Argon model deprecation announced",
+      "type": "api_deprecated",
+      "user_impact": "Model selection in Google AI Studio ends on December 15, 2026, and API requests will automatically route to gemini-4-carbon."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "deprecation",
+      "entity_id": "apidep_entity_000029",
+      "event_id": "apidep_event_900007",
+      "id": "apidep_evidence_900007",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-07",
+      "notes": "Primary official documentation source for Gemini 4 Argon deprecation.",
+      "published_at": "2026-12-01",
+      "publisher": "Google",
+      "quote_or_summary": "`gemini-4-argon` is deprecated. Effective December 15, 2026, it will no longer",
+      "reliability": "high",
+      "title": "Gemini API Deprecations",
+      "type": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_deprecated"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": false,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/gemini-4-argon.json",
+    "event_files": [
+      "data/events/gemini-4-argon-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/gemini-4-argon-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/gemini-4-argon/",
+    "machine": "/data/machine/records/gemini-4-argon.json"
+  }
+}
