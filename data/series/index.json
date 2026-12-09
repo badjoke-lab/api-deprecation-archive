@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "16b39e699df2b00a4c65683aeb7e35ff79633b0365145f071c86e1719f92a2f9",
+  "native_data_revision": "d0dcdab1262f997d261bd070f75b742fbbee3c84fd79f30f0734d4078d3f5c5d",
   "object_type": "record_index",
-  "record_count": 28,
+  "record_count": 29,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -212,6 +212,17 @@
       "native_record_type": "api_lifecycle_dossier",
       "slug": "kubernetes-v1-22-removed-apis",
       "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000030",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/lyria-realtime-exp/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/lyria-realtime-exp.json",
+      "name": "Lyria RealTime Preview API",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/lyria-realtime-exp.json",
+      "native_record_id": "apidep_entity_000030",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "lyria-realtime-exp",
+      "status": "deprecated"
     },
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000021",

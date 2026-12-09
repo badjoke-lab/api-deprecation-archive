@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900008",
+  "entity_id": "apidep_entity_000030",
+  "event_id": "apidep_event_900008",
+  "type": "official_docs",
+  "url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+  "title": "Gemini API Deprecations Documentation",
+  "publisher": "Google",
+  "published_at": "2026-12-08",
+  "archived_url": null,
+  "quote_or_summary": "`lyria-realtime-exp` is deprecated and will shut down on December 15, 2026.",
+  "reliability": "high",
+  "claim_scope": "deprecation",
+  "last_checked_at": "2026-12-09",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Official primary source for the deprecation and shutdown schedule of lyria-realtime-exp."
+}

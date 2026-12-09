@@ -1,0 +1,55 @@
+{
+  "id": "apidep_entity_000030",
+  "slug": "lyria-realtime-exp",
+  "canonical_name": "Lyria RealTime Preview API",
+  "aliases": [
+    "lyria-realtime-exp",
+    "Live Music API"
+  ],
+  "provider": "Google",
+  "provider_id": null,
+  "category": "ai_api",
+  "record_unit": "model_api",
+  "status": "deprecated",
+  "deprecation_stage": "deprecated",
+  "deadline_status": "upcoming",
+  "still_usable": "yes",
+  "still_usable_note": "The model remains usable until its scheduled shutdown date on December 15, 2026.",
+  "action_required": "migrate",
+  "impact_level": "high",
+  "production_risk": "high",
+  "freshness_status": "fresh",
+  "summary": "Google has deprecated the lyria-realtime-exp model and the associated Live Music API (BidiGenerateMusic endpoint), scheduling them for complete retirement on December 15, 2026 without automatic traffic rerouting.",
+  "current_state": "Deprecated. Scheduled to shut down on December 15, 2026, at which point requests will return HTTP 4xx errors and live music sessions will fail.",
+  "affected_surface": [
+    "model",
+    "endpoint",
+    "sdk"
+  ],
+  "affected_users": [
+    "developers",
+    "ai_integrators"
+  ],
+  "official_url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+  "docs_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+  "migration_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+  "replacement": "lyria-3.5",
+  "replacement_type": "recommended",
+  "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": "2026-12-08",
+  "deprecated_at": "2026-12-08",
+  "sunset_at": "2026-12-15",
+  "last_supported_at": "2026-12-15",
+  "removal_effective_at": null,
+  "migration_deadline_at": "2026-12-15",
+  "first_seen_at": "2026-12-09",
+  "last_checked_at": "2026-12-09",
+  "next_check_recommended_at": "2026-12-15",
+  "known_unknowns": [
+    "No automatic rerouting is provided for requests after the sunset date."
+  ],
+  "related_records": [],
+  "notes": "Extracted from official Google Gemini API deprecation documentation."
+}
