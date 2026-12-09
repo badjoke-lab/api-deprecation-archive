@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "data_revision": "16b39e699df2b00a4c65683aeb7e35ff79633b0365145f071c86e1719f92a2f9",
+  "data_revision": "d0dcdab1262f997d261bd070f75b742fbbee3c84fd79f30f0734d4078d3f5c5d",
   "project_id": "api-deprecation-archive",
-  "record_count": 28,
+  "record_count": 29,
   "records": [
     {
       "action_required": "migrate",
@@ -668,6 +668,41 @@
       "status": "removed",
       "still_usable": "no",
       "sunset_at": "2021-08-04"
+    },
+    {
+      "action_required": "migrate",
+      "announced_at": "2026-12-08",
+      "canonical_name": "Lyria RealTime Preview API",
+      "category": "ai_api",
+      "confidence": "high",
+      "deadline_status": "upcoming",
+      "deprecated_at": "2026-12-08",
+      "deprecation_stage": "deprecated",
+      "event_count": 1,
+      "event_types": [
+        "api_deprecated"
+      ],
+      "evidence_count": 1,
+      "freshness_status": "fresh",
+      "human_url": "/apis/lyria-realtime-exp/",
+      "id": "apidep_entity_000030",
+      "impact_level": "high",
+      "last_checked_at": "2026-12-09",
+      "last_supported_at": "2026-12-15",
+      "machine_url": "/data/machine/records/lyria-realtime-exp.json",
+      "migration_deadline_at": "2026-12-15",
+      "primary_evidence_count": 1,
+      "production_risk": "high",
+      "provider": "Google",
+      "record_unit": "model_api",
+      "removal_effective_at": null,
+      "replacement": "lyria-3.5",
+      "replacement_type": "recommended",
+      "slug": "lyria-realtime-exp",
+      "source_status": "official",
+      "status": "deprecated",
+      "still_usable": "yes",
+      "sunset_at": "2026-12-15"
     },
     {
       "action_required": "migrate",

@@ -1,0 +1,141 @@
+{
+  "canonical_only": true,
+  "data_revision": "d0dcdab1262f997d261bd070f75b742fbbee3c84fd79f30f0734d4078d3f5c5d",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model",
+      "endpoint",
+      "sdk"
+    ],
+    "affected_users": [
+      "developers",
+      "ai_integrators"
+    ],
+    "aliases": [
+      "lyria-realtime-exp",
+      "Live Music API"
+    ],
+    "announced_at": "2026-12-08",
+    "canonical_name": "Lyria RealTime Preview API",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "Deprecated. Scheduled to shut down on December 15, 2026, at which point requests will return HTTP 4xx errors and live music sessions will fail.",
+    "deadline_status": "upcoming",
+    "deprecated_at": "2026-12-08",
+    "deprecation_stage": "deprecated",
+    "docs_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "first_seen_at": "2026-12-09",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_000030",
+    "impact_level": "high",
+    "known_unknowns": [
+      "No automatic rerouting is provided for requests after the sunset date."
+    ],
+    "last_checked_at": "2026-12-09",
+    "last_supported_at": "2026-12-15",
+    "migration_deadline_at": "2026-12-15",
+    "migration_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "next_check_recommended_at": "2026-12-15",
+    "notes": "Extracted from official Google Gemini API deprecation documentation.",
+    "official_url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+    "production_risk": "high",
+    "provider": "Google",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": null,
+    "replacement": "lyria-3.5",
+    "replacement_type": "recommended",
+    "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "slug": "lyria-realtime-exp",
+    "source_status": "official",
+    "status": "deprecated",
+    "still_usable": "yes",
+    "still_usable_note": "The model remains usable until its scheduled shutdown date on December 15, 2026.",
+    "summary": "Google has deprecated the lyria-realtime-exp model and the associated Live Music API (BidiGenerateMusic endpoint), scheduling them for complete retirement on December 15, 2026 without automatic traffic rerouting.",
+    "sunset_at": "2026-12-15"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [
+        "BidiGenerateMusic"
+      ],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model",
+        "endpoint"
+      ],
+      "affected_versions": [
+        "lyria-realtime-exp"
+      ],
+      "confidence": "high",
+      "date": "2026-12-08",
+      "deadline": "2026-12-15",
+      "entity_id": "apidep_entity_000030",
+      "evidence_ids": [
+        "apidep_evidence_900008"
+      ],
+      "id": "apidep_event_900008",
+      "impact_level": "high",
+      "migration_path": "Remove or disable Live Music API and live.music.connect calls before December 15, 2026. Use lyria-3.5 or lyria-3-clip-preview for non-real-time music generation.",
+      "notes": "Announced in the Gemini API documentation and changelog on December 8, 2026.",
+      "production_risk": "high",
+      "removal_date": "2026-12-15",
+      "replacement": "lyria-3.5",
+      "replacement_type": "recommended",
+      "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+      "summary": "Google announced the deprecation and December 15, 2026 shutdown of the lyria-realtime-exp model and the Live Music API BidiGenerateMusic endpoint.",
+      "title": "Lyria RealTime Preview API and lyria-realtime-exp deprecation announced",
+      "type": "api_deprecated",
+      "user_impact": "Live Music sessions will fail with WebSocket close errors and REST calls will return HTTP 4xx errors after retirement."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "deprecation",
+      "entity_id": "apidep_entity_000030",
+      "event_id": "apidep_event_900008",
+      "id": "apidep_evidence_900008",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-09",
+      "notes": "Official primary source for the deprecation and shutdown schedule of lyria-realtime-exp.",
+      "published_at": "2026-12-08",
+      "publisher": "Google",
+      "quote_or_summary": "`lyria-realtime-exp` is deprecated and will shut down on December 15, 2026.",
+      "reliability": "high",
+      "title": "Gemini API Deprecations Documentation",
+      "type": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_deprecated"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": false,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/lyria-realtime-exp.json",
+    "event_files": [
+      "data/events/lyria-realtime-exp-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/lyria-realtime-exp-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/lyria-realtime-exp/",
+    "machine": "/data/machine/records/lyria-realtime-exp.json"
+  }
+}

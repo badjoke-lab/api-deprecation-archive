@@ -100,7 +100,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/google-url-shortener-goo-gl-links.json"
   },
   "verification": {
-    "data_revision": "16b39e699df2b00a4c65683aeb7e35ff79633b0365145f071c86e1719f92a2f9",
+    "data_revision": "d0dcdab1262f997d261bd070f75b742fbbee3c84fd79f30f0734d4078d3f5c5d",
     "last_verified_at": "2026-08-20"
   }
 }

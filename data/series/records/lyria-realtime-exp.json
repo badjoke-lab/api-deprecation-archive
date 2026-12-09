@@ -1,0 +1,111 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "upcoming",
+      "deprecation_stage": "deprecated",
+      "replacement": "lyria-3.5",
+      "replacement_type": "recommended",
+      "status": "deprecated",
+      "still_usable": "yes"
+    },
+    "status": "deprecated"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [
+          "BidiGenerateMusic"
+        ],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model",
+          "endpoint"
+        ],
+        "affected_versions": [
+          "lyria-realtime-exp"
+        ],
+        "confidence": "high",
+        "date": "2026-12-08",
+        "deadline": "2026-12-15",
+        "entity_id": "apidep_entity_000030",
+        "evidence_ids": [
+          "apidep_evidence_900008"
+        ],
+        "id": "apidep_event_900008",
+        "impact_level": "high",
+        "migration_path": "Remove or disable Live Music API and live.music.connect calls before December 15, 2026. Use lyria-3.5 or lyria-3-clip-preview for non-real-time music generation.",
+        "notes": "Announced in the Gemini API documentation and changelog on December 8, 2026.",
+        "production_risk": "high",
+        "removal_date": "2026-12-15",
+        "replacement": "lyria-3.5",
+        "replacement_type": "recommended",
+        "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+        "summary": "Google announced the deprecation and December 15, 2026 shutdown of the lyria-realtime-exp model and the Live Music API BidiGenerateMusic endpoint.",
+        "title": "Lyria RealTime Preview API and lyria-realtime-exp deprecation announced",
+        "type": "api_deprecated",
+        "user_impact": "Live Music sessions will fail with WebSocket close errors and REST calls will return HTTP 4xx errors after retirement."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "deprecation",
+        "entity_id": "apidep_entity_000030",
+        "event_id": "apidep_event_900008",
+        "id": "apidep_evidence_900008",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-09",
+        "notes": "Official primary source for the deprecation and shutdown schedule of lyria-realtime-exp.",
+        "published_at": "2026-12-08",
+        "publisher": "Google",
+        "quote_or_summary": "`lyria-realtime-exp` is deprecated and will shut down on December 15, 2026.",
+        "reliability": "high",
+        "title": "Gemini API Deprecations Documentation",
+        "type": "official_docs",
+        "url": "https://ai.google.dev/gemini-api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000030",
+  "identity": {
+    "aliases": [
+      "lyria-realtime-exp",
+      "Live Music API"
+    ],
+    "name": "Lyria RealTime Preview API"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/lyria-realtime-exp.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_000030",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "lyria-realtime-exp"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/lyria-realtime-exp/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/lyria-realtime-exp.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/lyria-realtime-exp.json"
+  },
+  "verification": {
+    "data_revision": "d0dcdab1262f997d261bd070f75b742fbbee3c84fd79f30f0734d4078d3f5c5d",
+    "last_verified_at": "2026-12-09"
+  }
+}
