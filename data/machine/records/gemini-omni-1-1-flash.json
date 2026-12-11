@@ -1,0 +1,135 @@
+{
+  "canonical_only": true,
+  "data_revision": "9dbcf76cbc778bcc808c3660e9aa8d31313614a2d5a7f1b7819562de6464bd63",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "ai_integrators"
+    ],
+    "aliases": [
+      "gemini-omni-1.1-flash"
+    ],
+    "announced_at": "2025-11-04",
+    "canonical_name": "Gemini Omni 1.1 Flash",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "Deprecated. Google AI Studio has removed access, and the endpoint routes to gemini-omni-1.2-flash as of December 10, 2026.",
+    "deadline_status": "passed_unverified",
+    "deprecated_at": "2025-11-04",
+    "deprecation_stage": "deprecated",
+    "docs_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "first_seen_at": "2026-12-11",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_000031",
+    "impact_level": "medium",
+    "known_unknowns": [
+      "Requests automatically route to gemini-omni-1.2-flash following deprecation."
+    ],
+    "last_checked_at": "2026-12-11",
+    "last_supported_at": "2026-12-10",
+    "migration_deadline_at": "2026-12-10",
+    "migration_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "next_check_recommended_at": null,
+    "notes": "Extracted from official Gemini API deprecation documentation.",
+    "official_url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+    "production_risk": "medium",
+    "provider": "Google",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": "2026-12-10",
+    "replacement": "gemini-omni-1.2-flash",
+    "replacement_type": "official",
+    "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+    "slug": "gemini-omni-1-1-flash",
+    "source_status": "official",
+    "status": "deprecated",
+    "still_usable": "yes",
+    "still_usable_note": "API requests to gemini-omni-1.1-flash will automatically route to gemini-omni-1.2-flash after the shutdown date.",
+    "summary": "Google deprecated the gemini-omni-1.1-flash model, announcing automatic routing to gemini-omni-1.2-flash effective December 10, 2026.",
+    "sunset_at": "2026-12-10"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "gemini-omni-1.1-flash"
+      ],
+      "confidence": "high",
+      "date": "2025-11-04",
+      "deadline": "2026-12-10",
+      "entity_id": "apidep_entity_000031",
+      "evidence_ids": [
+        "apidep_evidence_900009"
+      ],
+      "id": "apidep_event_900009",
+      "impact_level": "medium",
+      "migration_path": "Update model strings from gemini-omni-1.1-flash to gemini-omni-1.2-flash.",
+      "notes": "Official deprecation notice recorded in the Gemini API deprecations document.",
+      "production_risk": "medium",
+      "removal_date": "2026-12-10",
+      "replacement": "gemini-omni-1.2-flash",
+      "replacement_type": "official",
+      "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+      "summary": "Google announced that gemini-omni-1.1-flash is deprecated, with API requests routing to gemini-omni-1.2-flash effective December 10, 2026.",
+      "title": "Gemini Omni 1.1 Flash model deprecation and automatic routing announced",
+      "type": "api_deprecated",
+      "user_impact": "Google AI Studio has removed selection of the model, and API requests will automatically reroute to the replacement model."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "deprecation",
+      "entity_id": "apidep_entity_000031",
+      "event_id": "apidep_event_900009",
+      "id": "apidep_evidence_900009",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-11",
+      "notes": "Primary evidence supporting the deprecation and routing of gemini-omni-1.1-flash.",
+      "published_at": "2025-11-04",
+      "publisher": "Google",
+      "quote_or_summary": "* `gemini-omni-1.2-flash` (`gemini-omni-1.1-flash` is no longer available in",
+      "reliability": "high",
+      "title": "Gemini API Model Deprecations",
+      "type": "official_docs",
+      "url": "https://ai.google.dev/gemini-api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_deprecated"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": true,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/gemini-omni-1-1-flash.json",
+    "event_files": [
+      "data/events/gemini-omni-1-1-flash-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/gemini-omni-1-1-flash-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/gemini-omni-1-1-flash/",
+    "machine": "/data/machine/records/gemini-omni-1-1-flash.json"
+  }
+}

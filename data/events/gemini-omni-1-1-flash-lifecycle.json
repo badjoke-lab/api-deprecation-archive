@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900009",
+  "entity_id": "apidep_entity_000031",
+  "type": "api_deprecated",
+  "date": "2025-11-04",
+  "title": "Gemini Omni 1.1 Flash model deprecation and automatic routing announced",
+  "summary": "Google announced that gemini-omni-1.1-flash is deprecated, with API requests routing to gemini-omni-1.2-flash effective December 10, 2026.",
+  "affected_versions": [
+    "gemini-omni-1.1-flash"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-12-10",
+  "removal_date": "2026-12-10",
+  "replacement": "gemini-omni-1.2-flash",
+  "replacement_type": "official",
+  "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+  "migration_path": "Update model strings from gemini-omni-1.1-flash to gemini-omni-1.2-flash.",
+  "action_required": "migrate",
+  "user_impact": "Google AI Studio has removed selection of the model, and API requests will automatically reroute to the replacement model.",
+  "impact_level": "medium",
+  "production_risk": "medium",
+  "evidence_ids": [
+    "apidep_evidence_900009"
+  ],
+  "confidence": "high",
+  "notes": "Official deprecation notice recorded in the Gemini API deprecations document."
+}

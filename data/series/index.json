@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "d0dcdab1262f997d261bd070f75b742fbbee3c84fd79f30f0734d4078d3f5c5d",
+  "native_data_revision": "9dbcf76cbc778bcc808c3660e9aa8d31313614a2d5a7f1b7819562de6464bd63",
   "object_type": "record_index",
-  "record_count": 29,
+  "record_count": 30,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -134,6 +134,17 @@
       "native_record_id": "apidep_entity_000029",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "gemini-4-argon",
+      "status": "deprecated"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000031",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/gemini-omni-1-1-flash/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/gemini-omni-1-1-flash.json",
+      "name": "Gemini Omni 1.1 Flash",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/gemini-omni-1-1-flash.json",
+      "native_record_id": "apidep_entity_000031",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "gemini-omni-1-1-flash",
       "status": "deprecated"
     },
     {

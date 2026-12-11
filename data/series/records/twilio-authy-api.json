@@ -101,7 +101,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/twilio-authy-api.json"
   },
   "verification": {
-    "data_revision": "d0dcdab1262f997d261bd070f75b742fbbee3c84fd79f30f0734d4078d3f5c5d",
+    "data_revision": "9dbcf76cbc778bcc808c3660e9aa8d31313614a2d5a7f1b7819562de6464bd63",
     "last_verified_at": "2026-08-20"
   }
 }

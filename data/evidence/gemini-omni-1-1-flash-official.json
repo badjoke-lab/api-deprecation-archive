@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900009",
+  "entity_id": "apidep_entity_000031",
+  "event_id": "apidep_event_900009",
+  "type": "official_docs",
+  "url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+  "title": "Gemini API Model Deprecations",
+  "publisher": "Google",
+  "published_at": "2025-11-04",
+  "archived_url": null,
+  "quote_or_summary": "* `gemini-omni-1.2-flash` (`gemini-omni-1.1-flash` is no longer available in",
+  "reliability": "high",
+  "claim_scope": "deprecation",
+  "last_checked_at": "2026-12-11",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Primary evidence supporting the deprecation and routing of gemini-omni-1.1-flash."
+}
