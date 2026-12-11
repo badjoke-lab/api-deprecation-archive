@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "data_revision": "d0dcdab1262f997d261bd070f75b742fbbee3c84fd79f30f0734d4078d3f5c5d",
+  "data_revision": "9dbcf76cbc778bcc808c3660e9aa8d31313614a2d5a7f1b7819562de6464bd63",
   "project_id": "api-deprecation-archive",
-  "record_count": 29,
+  "record_count": 30,
   "records": [
     {
       "action_required": "migrate",
@@ -423,6 +423,41 @@
       "status": "deprecated",
       "still_usable": "yes",
       "sunset_at": "2026-12-15"
+    },
+    {
+      "action_required": "migrate",
+      "announced_at": "2025-11-04",
+      "canonical_name": "Gemini Omni 1.1 Flash",
+      "category": "ai_api",
+      "confidence": "high",
+      "deadline_status": "passed_unverified",
+      "deprecated_at": "2025-11-04",
+      "deprecation_stage": "deprecated",
+      "event_count": 1,
+      "event_types": [
+        "api_deprecated"
+      ],
+      "evidence_count": 1,
+      "freshness_status": "fresh",
+      "human_url": "/apis/gemini-omni-1-1-flash/",
+      "id": "apidep_entity_000031",
+      "impact_level": "medium",
+      "last_checked_at": "2026-12-11",
+      "last_supported_at": "2026-12-10",
+      "machine_url": "/data/machine/records/gemini-omni-1-1-flash.json",
+      "migration_deadline_at": "2026-12-10",
+      "primary_evidence_count": 1,
+      "production_risk": "medium",
+      "provider": "Google",
+      "record_unit": "model_api",
+      "removal_effective_at": "2026-12-10",
+      "replacement": "gemini-omni-1.2-flash",
+      "replacement_type": "official",
+      "slug": "gemini-omni-1-1-flash",
+      "source_status": "official",
+      "status": "deprecated",
+      "still_usable": "yes",
+      "sunset_at": "2026-12-10"
     },
     {
       "action_required": "rotate_auth",

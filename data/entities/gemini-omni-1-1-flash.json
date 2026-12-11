@@ -1,0 +1,52 @@
+{
+  "id": "apidep_entity_000031",
+  "slug": "gemini-omni-1-1-flash",
+  "canonical_name": "Gemini Omni 1.1 Flash",
+  "aliases": [
+    "gemini-omni-1.1-flash"
+  ],
+  "provider": "Google",
+  "provider_id": null,
+  "category": "ai_api",
+  "record_unit": "model_api",
+  "status": "deprecated",
+  "deprecation_stage": "deprecated",
+  "deadline_status": "passed_unverified",
+  "still_usable": "yes",
+  "still_usable_note": "API requests to gemini-omni-1.1-flash will automatically route to gemini-omni-1.2-flash after the shutdown date.",
+  "action_required": "migrate",
+  "impact_level": "medium",
+  "production_risk": "medium",
+  "freshness_status": "fresh",
+  "summary": "Google deprecated the gemini-omni-1.1-flash model, announcing automatic routing to gemini-omni-1.2-flash effective December 10, 2026.",
+  "current_state": "Deprecated. Google AI Studio has removed access, and the endpoint routes to gemini-omni-1.2-flash as of December 10, 2026.",
+  "affected_surface": [
+    "model"
+  ],
+  "affected_users": [
+    "developers",
+    "ai_integrators"
+  ],
+  "official_url": "https://ai.google.dev/gemini-api/docs/deprecations.md",
+  "docs_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+  "migration_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+  "replacement": "gemini-omni-1.2-flash",
+  "replacement_type": "official",
+  "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": "2025-11-04",
+  "deprecated_at": "2025-11-04",
+  "sunset_at": "2026-12-10",
+  "last_supported_at": "2026-12-10",
+  "removal_effective_at": "2026-12-10",
+  "migration_deadline_at": "2026-12-10",
+  "first_seen_at": "2026-12-11",
+  "last_checked_at": "2026-12-11",
+  "next_check_recommended_at": null,
+  "known_unknowns": [
+    "Requests automatically route to gemini-omni-1.2-flash following deprecation."
+  ],
+  "related_records": [],
+  "notes": "Extracted from official Gemini API deprecation documentation."
+}

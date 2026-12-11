@@ -1,0 +1,107 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_unverified",
+      "deprecation_stage": "deprecated",
+      "replacement": "gemini-omni-1.2-flash",
+      "replacement_type": "official",
+      "status": "deprecated",
+      "still_usable": "yes"
+    },
+    "status": "deprecated"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "gemini-omni-1.1-flash"
+        ],
+        "confidence": "high",
+        "date": "2025-11-04",
+        "deadline": "2026-12-10",
+        "entity_id": "apidep_entity_000031",
+        "evidence_ids": [
+          "apidep_evidence_900009"
+        ],
+        "id": "apidep_event_900009",
+        "impact_level": "medium",
+        "migration_path": "Update model strings from gemini-omni-1.1-flash to gemini-omni-1.2-flash.",
+        "notes": "Official deprecation notice recorded in the Gemini API deprecations document.",
+        "production_risk": "medium",
+        "removal_date": "2026-12-10",
+        "replacement": "gemini-omni-1.2-flash",
+        "replacement_type": "official",
+        "replacement_url": "https://ai.google.dev/gemini-api/docs/deprecations",
+        "summary": "Google announced that gemini-omni-1.1-flash is deprecated, with API requests routing to gemini-omni-1.2-flash effective December 10, 2026.",
+        "title": "Gemini Omni 1.1 Flash model deprecation and automatic routing announced",
+        "type": "api_deprecated",
+        "user_impact": "Google AI Studio has removed selection of the model, and API requests will automatically reroute to the replacement model."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "deprecation",
+        "entity_id": "apidep_entity_000031",
+        "event_id": "apidep_event_900009",
+        "id": "apidep_evidence_900009",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-11",
+        "notes": "Primary evidence supporting the deprecation and routing of gemini-omni-1.1-flash.",
+        "published_at": "2025-11-04",
+        "publisher": "Google",
+        "quote_or_summary": "* `gemini-omni-1.2-flash` (`gemini-omni-1.1-flash` is no longer available in",
+        "reliability": "high",
+        "title": "Gemini API Model Deprecations",
+        "type": "official_docs",
+        "url": "https://ai.google.dev/gemini-api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000031",
+  "identity": {
+    "aliases": [
+      "gemini-omni-1.1-flash"
+    ],
+    "name": "Gemini Omni 1.1 Flash"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/gemini-omni-1-1-flash.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_000031",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "gemini-omni-1-1-flash"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/gemini-omni-1-1-flash/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/gemini-omni-1-1-flash.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/gemini-omni-1-1-flash.json"
+  },
+  "verification": {
+    "data_revision": "9dbcf76cbc778bcc808c3660e9aa8d31313614a2d5a7f1b7819562de6464bd63",
+    "last_verified_at": "2026-12-11"
+  }
+}
