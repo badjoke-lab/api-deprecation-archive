@@ -1,0 +1,105 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "none",
+      "deadline_status": "no_deadline",
+      "deprecation_stage": "active",
+      "replacement": null,
+      "replacement_type": "none",
+      "status": "active",
+      "still_usable": "yes"
+    },
+    "status": "active"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "none",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "cli"
+        ],
+        "affected_versions": [],
+        "confidence": "high",
+        "date": "2026-10-27",
+        "deadline": null,
+        "entity_id": "apidep_entity_000032",
+        "evidence_ids": [
+          "apidep_evidence_900010"
+        ],
+        "id": "apidep_event_900010",
+        "impact_level": "low",
+        "migration_path": null,
+        "notes": "Initial beta release announcement.",
+        "production_risk": "low",
+        "removal_date": null,
+        "replacement": null,
+        "replacement_type": "none",
+        "replacement_url": null,
+        "summary": "Google announced the beta release of the Gemini API CLI (`gemini-api`), a stateless, zero-dependency command-line client for AI coding agents, scripts, and CI pipelines.",
+        "title": "Gemini API CLI beta release announced",
+        "type": "replacement_announced",
+        "user_impact": "Developers can now use the `gemini-api` command-line client for AI coding agents, scripts, and CI pipelines."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "entity",
+        "entity_id": "apidep_entity_000032",
+        "event_id": "apidep_event_900010",
+        "id": "apidep_evidence_900010",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-13",
+        "notes": "Primary official changelog source for the Gemini API CLI launch.",
+        "published_at": "2026-10-27",
+        "publisher": "Google",
+        "quote_or_summary": "*   **Gemini API CLI (`gemini-api`) beta**: Released the [Gemini API",
+        "reliability": "high",
+        "title": "Gemini API Changelog",
+        "type": "official_changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000032",
+  "identity": {
+    "aliases": [
+      "gemini-api"
+    ],
+    "name": "Gemini API CLI"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/gemini-api-cli.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_000032",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "gemini-api-cli"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/gemini-api-cli/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/gemini-api-cli.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/gemini-api-cli.json"
+  },
+  "verification": {
+    "data_revision": "82e0d90ccde7c4f25245e2860663efccd6ac34a1da8e81b41c51853834fbbe89",
+    "last_verified_at": "2026-12-13"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "9dbcf76cbc778bcc808c3660e9aa8d31313614a2d5a7f1b7819562de6464bd63",
+  "native_data_revision": "82e0d90ccde7c4f25245e2860663efccd6ac34a1da8e81b41c51853834fbbe89",
   "object_type": "record_index",
-  "record_count": 30,
+  "record_count": 31,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -135,6 +135,17 @@
       "native_record_type": "api_lifecycle_dossier",
       "slug": "gemini-4-argon",
       "status": "deprecated"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000032",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/gemini-api-cli/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/gemini-api-cli.json",
+      "name": "Gemini API CLI",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/gemini-api-cli.json",
+      "native_record_id": "apidep_entity_000032",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "gemini-api-cli",
+      "status": "active"
     },
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000031",
