@@ -1,0 +1,29 @@
+{
+  "id": "apidep_event_900010",
+  "entity_id": "apidep_entity_000032",
+  "type": "replacement_announced",
+  "date": "2026-10-27",
+  "title": "Gemini API CLI beta release announced",
+  "summary": "Google announced the beta release of the Gemini API CLI (`gemini-api`), a stateless, zero-dependency command-line client for AI coding agents, scripts, and CI pipelines.",
+  "affected_versions": [],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "cli"
+  ],
+  "deadline": null,
+  "removal_date": null,
+  "replacement": null,
+  "replacement_type": "none",
+  "replacement_url": null,
+  "migration_path": null,
+  "action_required": "none",
+  "user_impact": "Developers can now use the `gemini-api` command-line client for AI coding agents, scripts, and CI pipelines.",
+  "impact_level": "low",
+  "production_risk": "low",
+  "evidence_ids": [
+    "apidep_evidence_900010"
+  ],
+  "confidence": "high",
+  "notes": "Initial beta release announcement."
+}

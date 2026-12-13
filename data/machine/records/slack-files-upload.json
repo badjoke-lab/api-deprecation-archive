@@ -1,6 +1,6 @@
 {
   "canonical_only": true,
-  "data_revision": "9dbcf76cbc778bcc808c3660e9aa8d31313614a2d5a7f1b7819562de6464bd63",
+  "data_revision": "82e0d90ccde7c4f25245e2860663efccd6ac34a1da8e81b41c51853834fbbe89",
   "entity": {
     "action_required": "replace_endpoint",
     "affected_surface": [

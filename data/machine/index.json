@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "data_revision": "9dbcf76cbc778bcc808c3660e9aa8d31313614a2d5a7f1b7819562de6464bd63",
+  "data_revision": "82e0d90ccde7c4f25245e2860663efccd6ac34a1da8e81b41c51853834fbbe89",
   "project_id": "api-deprecation-archive",
-  "record_count": 30,
+  "record_count": 31,
   "records": [
     {
       "action_required": "migrate",
@@ -423,6 +423,41 @@
       "status": "deprecated",
       "still_usable": "yes",
       "sunset_at": "2026-12-15"
+    },
+    {
+      "action_required": "none",
+      "announced_at": "2026-10-27",
+      "canonical_name": "Gemini API CLI",
+      "category": "developer_tool_api",
+      "confidence": "high",
+      "deadline_status": "no_deadline",
+      "deprecated_at": null,
+      "deprecation_stage": "active",
+      "event_count": 1,
+      "event_types": [
+        "replacement_announced"
+      ],
+      "evidence_count": 1,
+      "freshness_status": "fresh",
+      "human_url": "/apis/gemini-api-cli/",
+      "id": "apidep_entity_000032",
+      "impact_level": "low",
+      "last_checked_at": "2026-12-13",
+      "last_supported_at": null,
+      "machine_url": "/data/machine/records/gemini-api-cli.json",
+      "migration_deadline_at": null,
+      "primary_evidence_count": 1,
+      "production_risk": "low",
+      "provider": "Google",
+      "record_unit": "cli",
+      "removal_effective_at": null,
+      "replacement": null,
+      "replacement_type": "none",
+      "slug": "gemini-api-cli",
+      "source_status": "official",
+      "status": "active",
+      "still_usable": "yes",
+      "sunset_at": null
     },
     {
       "action_required": "migrate",

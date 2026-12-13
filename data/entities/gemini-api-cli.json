@@ -1,0 +1,50 @@
+{
+  "id": "apidep_entity_000032",
+  "slug": "gemini-api-cli",
+  "canonical_name": "Gemini API CLI",
+  "aliases": [
+    "gemini-api"
+  ],
+  "provider": "Google",
+  "provider_id": null,
+  "category": "developer_tool_api",
+  "record_unit": "cli",
+  "status": "active",
+  "deprecation_stage": "active",
+  "deadline_status": "no_deadline",
+  "still_usable": "yes",
+  "still_usable_note": "The Gemini API CLI is currently in beta and fully active.",
+  "action_required": "none",
+  "impact_level": "low",
+  "production_risk": "low",
+  "freshness_status": "fresh",
+  "summary": "The Gemini API CLI (gemini-api) is a stateless, zero-dependency command-line client introduced in beta by Google for AI coding agents, scripts, and CI pipelines.",
+  "current_state": "Active in beta.",
+  "affected_surface": [
+    "cli"
+  ],
+  "affected_users": [
+    "developers",
+    "api_integrators"
+  ],
+  "official_url": "https://ai.google.dev/gemini-api/docs/changelog.md",
+  "docs_url": "https://ai.google.dev/gemini-api/docs/cli",
+  "migration_url": null,
+  "replacement": null,
+  "replacement_type": "none",
+  "replacement_url": null,
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": "2026-10-27",
+  "deprecated_at": null,
+  "sunset_at": null,
+  "last_supported_at": null,
+  "removal_effective_at": null,
+  "migration_deadline_at": null,
+  "first_seen_at": "2026-12-13",
+  "last_checked_at": "2026-12-13",
+  "next_check_recommended_at": null,
+  "known_unknowns": [],
+  "related_records": [],
+  "notes": "Added via official changelog documentation for the Gemini API CLI."
+}
