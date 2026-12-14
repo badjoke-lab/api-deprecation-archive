@@ -14,6 +14,10 @@ The project helps developers answer:
 
 This project is not a replacement for official provider documentation. It is a cross-provider index that points users to official notices, migration guides, changelogs, and archived sources.
 
+## Reviewing your team’s dependencies?
+
+[See the sample migration review](https://api-deprecation-archive.pages.dev/migration-review/) with its example input and output CSVs. The public archive remains free.
+
 ## Release state
 
 The site is currently a v0 public preview.
