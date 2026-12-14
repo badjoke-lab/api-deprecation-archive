@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900015",
+  "entity_id": "apidep_entity_000037",
+  "event_id": "apidep_event_900015",
+  "type": "official_docs",
+  "url": "https://developers.openai.com/api/docs/deprecations.md",
+  "title": "OpenAI API deprecations",
+  "publisher": "OpenAI",
+  "published_at": null,
+  "archived_url": null,
+  "quote_or_summary": "| **Dec 1, 2026**                                                                              | <a id=\"2026-06-02-gpt-image-model-deprecations\"></a>`gpt-image-1-mini`                                                                                                                          | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`                                                     | Jun 2, 2026  |",
+  "reliability": "high",
+  "claim_scope": "removal",
+  "last_checked_at": "2026-12-14",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Exact official past deprecations table row."
+}

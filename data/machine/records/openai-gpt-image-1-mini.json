@@ -1,0 +1,133 @@
+{
+  "canonical_only": true,
+  "data_revision": "6db78e2c620a50ee9a12b5b475daff150c17c41c195a82c328b491c1759a9806",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "api_integrators"
+    ],
+    "aliases": [],
+    "announced_at": "2026-06-02",
+    "canonical_name": "gpt-image-1-mini",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "OpenAI lists gpt-image-1-mini in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.",
+    "deadline_status": "passed_removed",
+    "deprecated_at": "2026-06-02",
+    "deprecation_stage": "removed",
+    "docs_url": "https://developers.openai.com/api/docs/deprecations",
+    "first_seen_at": "2026-12-14",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_000037",
+    "impact_level": "high",
+    "known_unknowns": [
+      "Consult the linked official document for replacement guidance and dedicated capacity."
+    ],
+    "last_checked_at": "2026-12-14",
+    "last_supported_at": null,
+    "migration_deadline_at": "2026-12-01",
+    "migration_url": "https://developers.openai.com/api/docs/deprecations",
+    "next_check_recommended_at": null,
+    "notes": "Parsed from OpenAI past deprecations model row.",
+    "official_url": "https://developers.openai.com/api/docs/deprecations.md",
+    "production_risk": "high",
+    "provider": "OpenAI",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": "2026-12-01",
+    "replacement": null,
+    "replacement_type": "unknown",
+    "replacement_url": null,
+    "slug": "openai-gpt-image-1-mini",
+    "source_status": "official",
+    "status": "removed",
+    "still_usable": "no",
+    "still_usable_note": "Listed under past deprecations for the standard OpenAI API; dedicated access may differ.",
+    "summary": "OpenAI lists gpt-image-1-mini in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.",
+    "sunset_at": "2026-12-01"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "gpt-image-1-mini"
+      ],
+      "confidence": "high",
+      "date": "2026-12-01",
+      "deadline": "2026-12-01",
+      "entity_id": "apidep_entity_000037",
+      "evidence_ids": [
+        "apidep_evidence_900015"
+      ],
+      "id": "apidep_event_900015",
+      "impact_level": "high",
+      "migration_path": "Consult the official migration documentation.",
+      "notes": "Official past deprecations table.",
+      "production_risk": "high",
+      "removal_date": "2026-12-01",
+      "replacement": null,
+      "replacement_type": "unknown",
+      "replacement_url": null,
+      "summary": "OpenAI lists gpt-image-1-mini in its past API deprecations, with a shutdown date of 2026-12-01 and notice date 2026-06-02. Scope: standard OpenAI API.",
+      "title": "gpt-image-1-mini standard API shutdown",
+      "type": "api_removed",
+      "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "removal",
+      "entity_id": "apidep_entity_000037",
+      "event_id": "apidep_event_900015",
+      "id": "apidep_evidence_900015",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-14",
+      "notes": "Exact official past deprecations table row.",
+      "published_at": null,
+      "publisher": "OpenAI",
+      "quote_or_summary": "| **Dec 1, 2026**                                                                              | <a id=\"2026-06-02-gpt-image-model-deprecations\"></a>`gpt-image-1-mini`                                                                                                                          | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare`                                                     | Jun 2, 2026  |",
+      "reliability": "high",
+      "title": "OpenAI API deprecations",
+      "type": "official_docs",
+      "url": "https://developers.openai.com/api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_removed"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": true,
+    "replacement_recorded": false
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/openai-gpt-image-1-mini.json",
+    "event_files": [
+      "data/events/openai-gpt-image-1-mini-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/openai-gpt-image-1-mini-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/openai-gpt-image-1-mini/",
+    "machine": "/data/machine/records/openai-gpt-image-1-mini.json"
+  }
+}

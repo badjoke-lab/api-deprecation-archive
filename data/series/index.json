@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "c46fc3faf8c3e2fa5a5713f34db2dc134eaca099ee237733fae3a5dac3a38c43",
+  "native_data_revision": "6db78e2c620a50ee9a12b5b475daff150c17c41c195a82c328b491c1759a9806",
   "object_type": "record_index",
-  "record_count": 35,
+  "record_count": 40,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -313,6 +313,17 @@
       "status": "removed"
     },
     {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000039",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-chatgpt-image-latest/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-chatgpt-image-latest.json",
+      "name": "chatgpt-image-latest",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-chatgpt-image-latest.json",
+      "native_record_id": "apidep_entity_000039",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-chatgpt-image-latest",
+      "status": "removed"
+    },
+    {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000027",
       "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-csam-image-classifier/",
       "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-csam-image-classifier.json",
@@ -322,6 +333,50 @@
       "native_record_type": "api_lifecycle_dossier",
       "slug": "openai-csam-image-classifier",
       "status": "active"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000040",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-3-5-turbo-0125/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-3-5-turbo-0125.json",
+      "name": "gpt-3.5-turbo-0125",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-3-5-turbo-0125.json",
+      "native_record_id": "apidep_entity_000040",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-3-5-turbo-0125",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000041",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-4-0613/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-4-0613.json",
+      "name": "gpt-4-0613",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-4-0613.json",
+      "native_record_id": "apidep_entity_000041",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-4-0613",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000038",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-image-1-5/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-image-1-5.json",
+      "name": "gpt-image-1.5",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-image-1-5.json",
+      "native_record_id": "apidep_entity_000038",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-image-1-5",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000037",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-image-1-mini/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-image-1-mini.json",
+      "name": "gpt-image-1-mini",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-image-1-mini.json",
+      "native_record_id": "apidep_entity_000037",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-image-1-mini",
+      "status": "removed"
     },
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000023",
