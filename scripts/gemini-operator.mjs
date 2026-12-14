@@ -32,9 +32,12 @@ if(api){
   ].join('\n');
 }
 
-let plan;
+
+prompt=prompt.replace(/exactly ONE|Find ONE/g,'up to FIVE distinct');
+prompt+='\nBATCH CONTRACT: return {"candidates":[...]} with at most 5 objects, each using the exact single-candidate schema above. Return an empty array if no supported new record exists. Use distinct missing slugs and independent official evidence. Use exact supplied URL in evidence.url. Never infer retirement from an elapsed planned date. Prefer different providers and source documents.';
+let plans;
 let feedback='';
-for(let candidateAttempt=0;candidateAttempt<3;candidateAttempt++){
+for(let candidateAttempt=0;candidateAttempt<2;candidateAttempt++){
 let r;
 for(let attempt=0;attempt<3;attempt++){
 r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt+feedback}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:32768}}),signal:AbortSignal.timeout(180000)});
@@ -43,41 +46,22 @@ if(attempt<2){const delay=Math.max(60000*(attempt+1),Number(r.headers.get('retry
 }
 if(r.status===429||[500,502,503,504].includes(r.status)){console.log('Gemini API deferred; HTTP',r.status,'next scheduled run will retry');process.exit(0);}
 if(!r.ok)throw Error('Gemini HTTP '+r.status);
-const c=(await r.json()).candidates?.[0];if(c?.finishReason!=='STOP')throw Error('Incomplete response');
-try {
-  plan=JSON.parse(c.content.parts.filter(p=>!p.thought).map(p=>p.text||'').join(''));
-  if(!plan||typeof plan!=='object'||Array.isArray(plan))throw Error('Expected JSON object');
-  const target=api?plan.entity:plan.record;
-  if(target===null){if(api&&(plan.event!==null||plan.evidence!==null))throw Error('Inconsistent null candidate');break;}
-  if(!target||typeof target!=='object')throw Error('Missing candidate');
-  if(api){
-    if(typeof target.slug!=='string'||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(target.slug))throw Error('Invalid candidate slug');
-    const dests=['data/entities/'+target.slug+'.json','data/events/'+target.slug+'-lifecycle.json','data/evidence/'+target.slug+'-official.json'];
-    if(dests.some(p=>fs.existsSync(p)))throw Error('Existing canonical path: '+target.slug);
-    const keys=x=>new Set([x.slug,x.canonical_name,...(Array.isArray(x.aliases)?x.aliases:[])].filter(v=>typeof v==='string'&&v.trim()).map(evidenceNorm));
-    const proposed=keys(target);
-    const existing=paths.filter(p=>p.startsWith('data/entities/')).map(p=>JSON.parse(context[p]));
-    const duplicate=existing.find(x=>[...keys(x)].some(k=>proposed.has(k)));
-    if(duplicate)throw Error('Duplicate canonical entity: '+duplicate.slug);
-  }
-  const src=sources.find(s=>s.url===plan.url||s.url.replace(/\.md$/,'')===plan.url);
-  const excerpt=Number.isInteger(plan.excerpt_index)?src?.excerpts[plan.excerpt_index]:undefined;
-  if(typeof excerpt!=='string'||excerpt.length<25)throw Error('Invalid indexed official excerpt');
-  if(!evidenceMatches(excerpt,[api?target.canonical_name:target.name,target.slug]))throw Error('Selected excerpt does not explicitly identify target');
-  if(api&&(!plan.event||!plan.evidence))throw Error('Missing event or evidence');
-  if(!api&&(!Array.isArray(target.events)||target.events.length!==1||!Array.isArray(target.evidence)||target.evidence.length!==1))throw Error('Missing event or evidence');
-  break;
-} catch(err) {
-  console.log('Candidate rejected; attempt',candidateAttempt+1,String(err.message).slice(0,200));
-  plan=undefined;
-  feedback+='\nPrevious proposal was rejected: '+String(err.message).slice(0,200)+'. Return a complete valid JSON object. Choose the explicit index printed next to the exact source excerpt; it must name the target and substantiate the lifecycle event. Choose a different supported candidate if necessary.';
-}
-}
-if(!plan){console.log('No verified candidate after three attempts; no data changed');process.exit(0);}
 
-if(api && (plan.entity !== undefined || plan.event !== undefined || plan.evidence !== undefined)) {
+  try {
+    const response=(await r.json()).candidates?.[0];
+    if(response?.finishReason!=='STOP')throw Error('Incomplete response');
+    const parsed=JSON.parse(response.content.parts.filter(p=>!p.thought).map(p=>p.text||'').join(''));
+    if(!Array.isArray(parsed.candidates)||parsed.candidates.length>5)throw Error('Expected candidates array of at most five items');
+    plans=parsed.candidates;break;
+  } catch(err) {
+    console.log('Batch response rejected:',String(err.message).slice(0,180));
+    feedback='\nReturn complete valid JSON with candidates array and at most five objects.';
+  }
+}
+if(!plans){console.log('No valid batch response');process.exit(0);}
+function applyCandidate(plan) {
   const {entity,event,evidence,url}=plan;
-  if(!entity||!event||!evidence) { console.log('Verified proposed files: 0 Reason:',String(plan.reason||'no new evidence').slice(0,1200));process.exit(0); }
+  if(!entity||!event||!evidence) { console.log('Verified proposed files: 0 Reason:',String(plan.reason||'no new evidence').slice(0,1200));return; }
   const official=sources.find(x=>x.url===url||x.url.replace(/\.md$/,'')===url);
   const quote=Number.isInteger(plan.excerpt_index)?official?.excerpts[plan.excerpt_index]:undefined;
   const norm=text=>text.replace(/\s+/g,' ').trim();
@@ -109,14 +93,45 @@ if(api && (plan.entity !== undefined || plan.event !== undefined || plan.evidenc
     console.log('Corrected elapsed deadline to passed_unverified; no removal inferred');
   }
 
-  entity.official_url=url;
+  entity.official_url=official.url;
   for(const [i,body] of [entity,event,evidence].entries()) fs.writeFileSync(dests[i],JSON.stringify(body,null,2)+'\n');
   console.log('Verified proposed files: 3; new canonical slug:',entity.slug,'source:',url,'reason:',String(plan.reason||'').slice(0,600));
-  process.exit(0);
+  return;
 }
-
-if(!Array.isArray(plan.changes)||plan.changes.length>30)throw Error('Invalid changes');
-const seen=new Set();
-for(const x of plan.changes){if(!allowed(x.path)||seen.has(x.path)||typeof x.content!=='string'||typeof x.quote!=='string'||x.quote.length<25||!sources.some(s=>s.url===x.url&&s.text.includes(x.quote)))throw Error('Invalid evidence or path');seen.add(x.path);if(api)JSON.parse(x.content);}
-for(const x of plan.changes){if(fs.existsSync(x.path)&&fs.lstatSync(x.path).isSymbolicLink())throw Error('Symlink');fs.writeFileSync(x.path,x.content);}
-console.log('Verified proposed files:',plan.changes.length, 'Reason:', String(plan.reason||'not supplied').slice(0,2000));
+let accepted=0;
+for(const plan of plans){
+  const target=api?plan?.entity:plan?.record;
+  let rollback=[];
+  try{
+    if(!target||typeof target.slug!=='string'||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(target.slug))throw Error('Invalid candidate slug');
+    const keys=x=>new Set([x.slug,api?x.canonical_name:x.name,...(Array.isArray(x.aliases)?x.aliases:[])].filter(v=>typeof v==='string'&&v.trim()).map(evidenceNorm));
+    const proposed=keys(target);
+    if(api){
+      const existing=paths.filter(p=>p.startsWith('data/entities/')).map(p=>JSON.parse(context[p]));
+      if(existing.some(x=>[...keys(x)].some(k=>proposed.has(k))))throw Error('Duplicate canonical entity');
+      const dests=['data/entities/'+target.slug+'.json','data/events/'+target.slug+'-lifecycle.json','data/evidence/'+target.slug+'-official.json'];
+      if(dests.some(p=>fs.existsSync(p)))throw Error('Existing canonical path');
+      rollback=dests.map(p=>({p,original:null}));
+      if(!plan.event||!plan.evidence)throw Error('Missing event or evidence');
+    }else{
+      const original=fs.readFileSync('data/records.ts','utf8');
+      const existing=[...original.matchAll(/^\s{4}(?:slug|name):\s*'([^']+)'/gm)].map(m=>evidenceNorm(m[1]));
+      if(existing.some(k=>proposed.has(k)))throw Error('Duplicate record name or slug');
+      if(!Array.isArray(target.events)||target.events.length!==1||!Array.isArray(target.evidence)||target.evidence.length!==1)throw Error('Missing event or evidence');
+      rollback=[{p:'data/records.ts',original}];
+    }
+    const src=sources.find(s=>s.url===plan.url||s.url.replace(/\.md$/,'')===plan.url);
+    const excerpt=Number.isInteger(plan.excerpt_index)?src?.excerpts[plan.excerpt_index]:undefined;
+    if(typeof excerpt!=='string'||!evidenceMatches(excerpt,[api?target.canonical_name:target.name,target.slug]))throw Error('Missing exact target evidence');
+    applyCandidate(plan);
+    if(rollback.some(({p,original})=>!fs.existsSync(p)||(original!==null&&fs.readFileSync(p,'utf8')===original)))throw Error('Candidate did not write expected canonical files');
+    execFileSync('npm',['run','validate:data'],{encoding:'utf8',stdio:['ignore','pipe','pipe'],timeout:60000});
+    for(const {p} of rollback){context[p]=fs.readFileSync(p,'utf8');if(!paths.includes(p))paths.push(p);}
+    accepted++;
+    console.log('Batch accepted:',target.slug);
+  }catch(err){
+    for(const {p,original} of rollback){if(original===null){if(fs.existsSync(p))fs.unlinkSync(p);}else fs.writeFileSync(p,original);}
+    console.log('Batch rejected:',String(target?.slug||'unknown'),String(err.stderr||err.message).slice(0,500));
+  }
+}
+console.log('Batch result:',accepted,'accepted of',plans.length,'proposed; final workflow checks still required.');
