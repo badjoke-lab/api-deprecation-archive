@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_810113",
+  "entity_id": "apidep_entity_810103",
+  "event_id": "apidep_event_810113",
+  "type": "official_docs",
+  "url": "https://docs.cloud.google.com/functions/docs/runtime-support",
+  "title": "Runtime support schedule",
+  "publisher": "Google Cloud",
+  "published_at": null,
+  "archived_url": null,
+  "quote_or_summary": "Google Cloud lists 2026-10-30 as the decommission date for nodejs20. Its policy bars creating or updating functions that use a decommissioned runtime and says existing workloads may be disabled. The status of individual deployments is not confirmed.",
+  "reliability": "high",
+  "claim_scope": "deadline",
+  "last_checked_at": "2026-12-14",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": null
+}
