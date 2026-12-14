@@ -1,0 +1,5 @@
+"vendor","dependency","version_or_surface"
+"Slack","files.upload","Web API method"
+"Google Cloud","Cloud Functions","nodejs20"
+"AWS","SDK for JavaScript","2.x"
+"Redis","Redis Open Source","7.2 self-hosted"
