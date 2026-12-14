@@ -1,0 +1,27 @@
+{
+  "id": "apidep_event_900024",
+  "entity_id": "apidep_entity_000046",
+  "type": "api_deprecated",
+  "date": "2024-09-26",
+  "title": "OS Login POSIX groups support deprecated",
+  "summary": "Google Cloud lists OS Login POSIX groups support as deprecated on 2024-09-26 with a scheduled shutdown date of 2025-09-26. The schedule alone does not establish actual removal.",
+  "affected_versions": [],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [],
+  "deadline": "2025-09-26",
+  "removal_date": null,
+  "replacement": null,
+  "replacement_type": "unknown",
+  "replacement_url": null,
+  "migration_path": "Review feature-specific guidance linked in the official schedule.",
+  "action_required": "migrate",
+  "user_impact": "Check whether workloads depend on the affected feature and verify current provider guidance.",
+  "impact_level": "unknown",
+  "production_risk": "unknown",
+  "evidence_ids": [
+    "apidep_evidence_900024"
+  ],
+  "confidence": "high",
+  "notes": "Date is the published deprecation date, not an inferred removal date."
+}

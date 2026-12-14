@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900022",
+  "entity_id": "apidep_entity_000044",
+  "event_id": "apidep_event_900022",
+  "type": "official_docs",
+  "url": "https://docs.cloud.google.com/compute/docs/deprecations",
+  "title": "Compute Engine feature deprecations",
+  "publisher": "Google Cloud",
+  "published_at": null,
+  "archived_url": null,
+  "quote_or_summary": "Container startup agent in Compute Engine | July 21, 2025 | July 31, 2026 | Compute Engine container startup agent deprecation",
+  "reliability": "high",
+  "claim_scope": "deprecation",
+  "last_checked_at": "2026-12-14",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Text of an official schedule table row."
+}
