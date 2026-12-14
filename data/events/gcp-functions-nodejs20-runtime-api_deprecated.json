@@ -1,0 +1,29 @@
+{
+  "id": "apidep_event_810103",
+  "entity_id": "apidep_entity_810103",
+  "type": "api_deprecated",
+  "date": "2026-04-30",
+  "title": "Node.js 20 runtime deprecation",
+  "summary": "Google Cloud lists 2026-04-30 as the deprecation date for nodejs20 in first-generation functions and Cloud Run functions.",
+  "affected_versions": [
+    "nodejs20"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [],
+  "deadline": "2026-10-30",
+  "removal_date": null,
+  "replacement": "Node.js 22 (nodejs22)",
+  "replacement_type": "official",
+  "replacement_url": "https://docs.cloud.google.com/run/docs/runtimes/nodejs",
+  "migration_path": "Check the deployed runtime ID, verify dependencies against nodejs22, and test a redeploy using a supported runtime.",
+  "action_required": "migrate",
+  "user_impact": "Google Cloud lists 2026-10-30 as the decommission date for nodejs20. Its policy bars creating or updating functions that use a decommissioned runtime and says existing workloads may be disabled. The status of individual deployments is not confirmed.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_810103"
+  ],
+  "confidence": "high",
+  "notes": null
+}

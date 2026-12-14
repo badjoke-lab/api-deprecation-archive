@@ -1,0 +1,50 @@
+{
+  "id": "apidep_entity_810103",
+  "slug": "gcp-functions-nodejs20-runtime",
+  "canonical_name": "Google Cloud functions Node.js 20 runtime",
+  "aliases": [
+    "nodejs20"
+  ],
+  "provider": "Google Cloud",
+  "provider_id": null,
+  "category": "cloud_hosting_api",
+  "record_unit": "developer_feature",
+  "status": "deprecated",
+  "deprecation_stage": "deprecated",
+  "deadline_status": "passed_unverified",
+  "still_usable": "unknown",
+  "still_usable_note": "Google Cloud lists 2026-10-30 as the decommission date for nodejs20. Its policy bars creating or updating functions that use a decommissioned runtime and says existing workloads may be disabled. The status of individual deployments is not confirmed.",
+  "action_required": "migrate",
+  "impact_level": "high",
+  "production_risk": "high",
+  "freshness_status": "fresh",
+  "summary": "Node.js 20 deployment runtime for first-generation functions and Cloud Run functions. Google Cloud lists deprecation on 2026-04-30 and decommission on 2026-10-30.",
+  "current_state": "Google Cloud lists 2026-10-30 as the decommission date for nodejs20. Its policy bars creating or updating functions that use a decommissioned runtime and says existing workloads may be disabled. The status of individual deployments is not confirmed.",
+  "affected_surface": [],
+  "affected_users": [
+    "developers",
+    "api_integrators"
+  ],
+  "official_url": "https://docs.cloud.google.com/functions/docs/runtime-support",
+  "docs_url": "https://docs.cloud.google.com/functions/docs/runtime-support",
+  "migration_url": "https://docs.cloud.google.com/run/docs/runtimes/nodejs",
+  "replacement": "Node.js 22 (nodejs22)",
+  "replacement_type": "official",
+  "replacement_url": "https://docs.cloud.google.com/run/docs/runtimes/nodejs",
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": null,
+  "deprecated_at": "2026-04-30",
+  "sunset_at": "2026-10-30",
+  "last_supported_at": null,
+  "removal_effective_at": null,
+  "migration_deadline_at": "2026-10-30",
+  "first_seen_at": "2026-12-14",
+  "last_checked_at": "2026-12-14",
+  "next_check_recommended_at": null,
+  "known_unknowns": [
+    "Whether a particular function using the old runtime is still serving requests."
+  ],
+  "related_records": [],
+  "notes": "Scope covers the named Node.js deployment runtime in first-generation functions and Cloud Run functions, not general-purpose Cloud Run containers."
+}

@@ -1,0 +1,127 @@
+{
+  "canonical_only": true,
+  "data_revision": "d311e092ea7705c7906dce3af01204033af2d8658e5b418d1c4b7aac73f0b31c",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [],
+    "affected_users": [
+      "developers",
+      "api_integrators"
+    ],
+    "aliases": [
+      "Slack legacy custom bots"
+    ],
+    "announced_at": null,
+    "canonical_name": "Slack legacy custom bot integrations",
+    "category": "social_platform_api",
+    "confidence": "high",
+    "current_state": "Slack lists March 31, 2025 as the retirement date for legacy custom bots. The classic-app schedule is separate.",
+    "deadline_status": "passed_removed",
+    "deprecated_at": null,
+    "deprecation_stage": "removed",
+    "docs_url": "https://docs.slack.dev/changelog/2024-09-legacy-custom-bots-classic-apps-deprecation",
+    "first_seen_at": "2026-12-14",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_810101",
+    "impact_level": "high",
+    "known_unknowns": [],
+    "last_checked_at": "2026-12-14",
+    "last_supported_at": null,
+    "migration_deadline_at": "2025-03-31",
+    "migration_url": "https://docs.slack.dev/legacy/legacy-app-migration/differences-between-classic-apps-and-granular-slack-apps/",
+    "next_check_recommended_at": null,
+    "notes": "Scope: legacy custom bots only; classic Slack apps follow a separate schedule.",
+    "official_url": "https://docs.slack.dev/changelog/2024-09-legacy-custom-bots-classic-apps-deprecation",
+    "production_risk": "high",
+    "provider": "Slack",
+    "provider_id": "apidep_provider_000003",
+    "record_unit": "developer_feature",
+    "related_records": [],
+    "removal_effective_at": "2025-03-31",
+    "replacement": "Slack app with a bot user",
+    "replacement_type": "official",
+    "replacement_url": "https://docs.slack.dev/legacy/legacy-app-migration/differences-between-classic-apps-and-granular-slack-apps/",
+    "slug": "slack-legacy-custom-bots",
+    "source_status": "official",
+    "status": "removed",
+    "still_usable": "no",
+    "still_usable_note": "Slack lists March 31, 2025 as the retirement date for legacy custom bots. The classic-app schedule is separate.",
+    "summary": "Slack retired workspace-level legacy custom bot integrations. Migrate to a Slack app with a bot user; this is not the classic Slack app retirement.",
+    "sunset_at": "2025-03-31"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [],
+      "affected_versions": [],
+      "confidence": "high",
+      "date": "2025-03-31",
+      "deadline": "2025-03-31",
+      "entity_id": "apidep_entity_810101",
+      "evidence_ids": [
+        "apidep_evidence_810101"
+      ],
+      "id": "apidep_event_810101",
+      "impact_level": "high",
+      "migration_path": "Replace the legacy bot with a Slack app with a bot user and review its permissions and token configuration.",
+      "notes": null,
+      "production_risk": "high",
+      "removal_date": "2025-03-31",
+      "replacement": "Slack app with a bot user",
+      "replacement_type": "official",
+      "replacement_url": "https://docs.slack.dev/legacy/legacy-app-migration/differences-between-classic-apps-and-granular-slack-apps/",
+      "summary": "Slack marks legacy custom bots retired on March 31, 2025, separately from classic apps.",
+      "title": "Slack legacy custom bots retired",
+      "type": "removal_confirmed",
+      "user_impact": "Slack lists March 31, 2025 as the retirement date for legacy custom bots. The classic-app schedule is separate."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "removal",
+      "entity_id": "apidep_entity_810101",
+      "event_id": "apidep_event_810101",
+      "id": "apidep_evidence_810101",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-14",
+      "notes": null,
+      "published_at": null,
+      "publisher": "Slack",
+      "quote_or_summary": "Slack marks legacy custom bots retired on March 31, 2025, separately from classic apps.",
+      "reliability": "high",
+      "title": "Discontinuing support for legacy custom bots and classic apps",
+      "type": "official_changelog",
+      "url": "https://docs.slack.dev/changelog/2024-09-legacy-custom-bots-classic-apps-deprecation"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "removal_confirmed"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": true,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/slack-legacy-custom-bots.json",
+    "event_files": [
+      "data/events/slack-legacy-custom-bots-removal_confirmed.json"
+    ],
+    "evidence_files": [
+      "data/evidence/slack-legacy-custom-bots-removal_confirmed-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/slack-legacy-custom-bots/",
+    "machine": "/data/machine/records/slack-legacy-custom-bots.json"
+  }
+}
