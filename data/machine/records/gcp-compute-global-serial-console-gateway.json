@@ -1,0 +1,127 @@
+{
+  "canonical_only": true,
+  "data_revision": "59b9a129086136e2e48811ebdaf143de4d326e2562b00dc9f8ed22706a82d713",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [],
+    "affected_users": [
+      "developers",
+      "api_integrators"
+    ],
+    "aliases": [],
+    "announced_at": null,
+    "canonical_name": "Global serial console gateway",
+    "category": "cloud_hosting_api",
+    "confidence": "high",
+    "current_state": "Published shutdown deadline has passed; actual removal is not confirmed by this table alone.",
+    "deadline_status": "passed_unverified",
+    "deprecated_at": "2024-04-30",
+    "deprecation_stage": "deprecated",
+    "docs_url": "https://docs.cloud.google.com/compute/docs/deprecations",
+    "first_seen_at": "2026-12-14",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_810104",
+    "impact_level": "unknown",
+    "known_unknowns": [
+      "Actual shutdown and migration alternatives require separate verification."
+    ],
+    "last_checked_at": "2026-12-14",
+    "last_supported_at": null,
+    "migration_deadline_at": "2025-04-30",
+    "migration_url": "https://docs.cloud.google.com/compute/docs/deprecations",
+    "next_check_recommended_at": null,
+    "notes": "Official published feature deprecation schedule; not evidence of completed removal.",
+    "official_url": "https://docs.cloud.google.com/compute/docs/deprecations",
+    "production_risk": "unknown",
+    "provider": "Google Cloud",
+    "provider_id": null,
+    "record_unit": "developer_feature",
+    "related_records": [],
+    "removal_effective_at": null,
+    "replacement": null,
+    "replacement_type": "unknown",
+    "replacement_url": null,
+    "slug": "gcp-compute-global-serial-console-gateway",
+    "source_status": "official",
+    "status": "deprecated",
+    "still_usable": "unknown",
+    "still_usable_note": "Published shutdown deadline has passed; actual removal is not confirmed by this table alone.",
+    "summary": "Google Cloud lists Global serial console gateway as deprecated on 2024-04-30 with a scheduled shutdown date of 2025-04-30. The schedule alone does not establish actual removal.",
+    "sunset_at": "2025-04-30"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [],
+      "affected_versions": [],
+      "confidence": "high",
+      "date": "2024-04-30",
+      "deadline": "2025-04-30",
+      "entity_id": "apidep_entity_810104",
+      "evidence_ids": [
+        "apidep_evidence_900025"
+      ],
+      "id": "apidep_event_900025",
+      "impact_level": "unknown",
+      "migration_path": "Review feature-specific guidance linked in the official schedule.",
+      "notes": "Date is the published deprecation date, not an inferred removal date.",
+      "production_risk": "unknown",
+      "removal_date": null,
+      "replacement": null,
+      "replacement_type": "unknown",
+      "replacement_url": null,
+      "summary": "Google Cloud lists Global serial console gateway as deprecated on 2024-04-30 with a scheduled shutdown date of 2025-04-30. The schedule alone does not establish actual removal.",
+      "title": "Global serial console gateway deprecated",
+      "type": "api_deprecated",
+      "user_impact": "Check whether workloads depend on the affected feature and verify current provider guidance."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "deprecation",
+      "entity_id": "apidep_entity_810104",
+      "event_id": "apidep_event_900025",
+      "id": "apidep_evidence_900025",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-14",
+      "notes": "Text of an official schedule table row.",
+      "published_at": null,
+      "publisher": "Google Cloud",
+      "quote_or_summary": "Global serial console gateway | April 30, 2024 | April 30, 2025 | Global serial console gateway deprecation",
+      "reliability": "high",
+      "title": "Compute Engine feature deprecations",
+      "type": "official_docs",
+      "url": "https://docs.cloud.google.com/compute/docs/deprecations"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_deprecated"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": false,
+    "replacement_recorded": false
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/gcp-compute-global-serial-console-gateway.json",
+    "event_files": [
+      "data/events/gcp-compute-global-serial-console-gateway-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/gcp-compute-global-serial-console-gateway-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/gcp-compute-global-serial-console-gateway/",
+    "machine": "/data/machine/records/gcp-compute-global-serial-console-gateway.json"
+  }
+}
