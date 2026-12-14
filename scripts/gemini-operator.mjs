@@ -12,10 +12,11 @@ const urls=['https://developers.openai.com/api/docs/deprecations.md','https://de
 urls.push('https://raw.githubusercontent.com/googleapis/python-genai/main/CHANGELOG.md','https://raw.githubusercontent.com/openai/openai-python/main/CHANGELOG.md','https://raw.githubusercontent.com/microsoftgraph/microsoft-graph-docs-contrib/main/concepts/changelog.md');
 const evidenceNorm=t=>String(t).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const evidenceMatches=(quote,names)=>{const hay=' '+evidenceNorm(quote)+' ';return names.filter(x=>typeof x==='string').some(x=>{const needle=evidenceNorm(x);return needle.length>=5&&hay.includes(' '+needle+' ');});};
-const additionalUrls=["https://docs.slack.dev/changelog/","https://shopify.dev/changelog","https://kubernetes.io/docs/reference/using-api/deprecation-guide/","https://docs.github.com/en/rest/about-the-rest-api/api-versions","https://learn.microsoft.com/en-us/graph/changelog"];
+const additionalUrls=["https://docs.slack.dev/changelog/","https://shopify.dev/changelog","https://kubernetes.io/docs/reference/using-api/deprecation-guide/","https://docs.github.com/en/rest/about-the-rest-api/api-versions","https://developer.microsoft.com/en-us/graph/changelog"];
 const slot=Math.floor(Date.now()/7200000);
 const select=(list,count)=>Array.from({length:Math.min(count,list.length)},(_,i)=>list[(slot+i)%list.length]);
-const selectedUrls=[...select(urls,5),...select(additionalUrls,3)];
+const claudeUrl='https://platform.claude.com/docs/en/about-claude/model-deprecations.md';
+const selectedUrls=[claudeUrl,...select(urls.filter(u=>u!==claudeUrl),4),...select(additionalUrls,3)];
 const sources=[];
 for(const url of selectedUrls){
   try{
@@ -61,9 +62,10 @@ if(api){
 
 prompt=prompt.replace(/exactly ONE|Find ONE/g,'up to FIVE distinct');
 prompt+='\nBATCH CONTRACT: return {"candidates":[...]} with at most 5 objects, each using the exact single-candidate schema above. Return an empty array if no supported new record exists. Use distinct missing slugs and independent official evidence. Use exact supplied URL in evidence.url. Select an excerpt containing the event date as well as the target name; if it does not contain the date, select another supported candidate. Never infer retirement from an elapsed planned date. Prefer different providers and source documents.';
-let plans;
+0let plans=structuredCandidates();
+if(plans.length)console.log('Structured official candidates:',plans.length);
 let feedback='';
-for(let candidateAttempt=0;candidateAttempt<2;candidateAttempt++){
+for(let candidateAttempt=0;!plans.length&&candidateAttempt<2;candidateAttempt++){
 let r;
 for(let attempt=0;attempt<3;attempt++){
 r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':key},body:JSON.stringify({contents:[{parts:[{text:prompt+feedback}]}],generationConfig:{responseMimeType:'application/json',maxOutputTokens:32768}}),signal:AbortSignal.timeout(180000)});
