@@ -38,4 +38,32 @@
   <url><loc>https://api-deprecation-archive.pages.dev/apis/slack-legacy-custom-bots/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-functions-nodejs18-runtime/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-functions-nodejs20-runtime/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/claude-3-5-haiku-20241022/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/claude-3-7-sonnet/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/claude-3-haiku-20240307/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/claude-opus-4-1-20250805/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/claude-opus-4-20250514/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/claude-opus-4-5-20251101/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/claude-sonnet-4-20250514/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/claude-sonnet-4-5-20250929/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-compute-engine-activity-logs/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-compute-engine-usage-report/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-compute-engine-v0-1-and-v1beta1-metadata-server-endpoints/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-container-startup-agent-in-compute-engine/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-customer-supplied-encryption-keys-cseks/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-global-serial-console-gateway/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-os-login-posix-groups-support/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-serial-console-server-ssh-key-endpoint/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gcp-compute-throttling-metrics-for-persistent-disks/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gemini-4-argon/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gemini-api-cli/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/gemini-omni-1-1-flash/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/lyria-realtime-exp/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/magic-eden-bitcoin-api/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/openai-chatgpt-image-latest/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/openai-csam-image-classifier/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/openai-gpt-3-5-turbo-0125/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/openai-gpt-4-0613/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/openai-gpt-image-1-5/</loc></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/apis/openai-gpt-image-1-mini/</loc></url>
 </urlset>
