@@ -95,7 +95,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/gcp-compute-customer-supplied-encryption-keys-cseks.json"
   },
   "verification": {
-    "data_revision": "d311e092ea7705c7906dce3af01204033af2d8658e5b418d1c4b7aac73f0b31c",
+    "data_revision": "59b9a129086136e2e48811ebdaf143de4d326e2562b00dc9f8ed22706a82d713",
     "last_verified_at": "2026-12-14"
   }
 }

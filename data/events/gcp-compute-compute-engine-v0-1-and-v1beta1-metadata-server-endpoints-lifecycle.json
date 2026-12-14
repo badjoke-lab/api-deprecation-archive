@@ -1,0 +1,27 @@
+{
+  "id": "apidep_event_900028",
+  "entity_id": "apidep_entity_810107",
+  "type": "api_deprecated",
+  "date": "2019-09-30",
+  "title": "Compute Engine v0.1 and v1beta1 metadata server endpoints deprecated",
+  "summary": "Google Cloud lists Compute Engine v0.1 and v1beta1 metadata server endpoints as deprecated on 2019-09-30 with a scheduled shutdown date of 2020-09-30. The schedule alone does not establish actual removal.",
+  "affected_versions": [],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [],
+  "deadline": "2020-09-30",
+  "removal_date": null,
+  "replacement": null,
+  "replacement_type": "unknown",
+  "replacement_url": null,
+  "migration_path": "Review feature-specific guidance linked in the official schedule.",
+  "action_required": "migrate",
+  "user_impact": "Check whether workloads depend on the affected feature and verify current provider guidance.",
+  "impact_level": "unknown",
+  "production_risk": "unknown",
+  "evidence_ids": [
+    "apidep_evidence_900028"
+  ],
+  "confidence": "high",
+  "notes": "Date is the published deprecation date, not an inferred removal date."
+}
