@@ -101,7 +101,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/gemini-4-argon.json"
   },
   "verification": {
-    "data_revision": "82e0d90ccde7c4f25245e2860663efccd6ac34a1da8e81b41c51853834fbbe89",
+    "data_revision": "c46fc3faf8c3e2fa5a5713f34db2dc134eaca099ee237733fae3a5dac3a38c43",
     "last_verified_at": "2026-12-07"
   }
 }

@@ -1,0 +1,52 @@
+{
+  "id": "apidep_entity_000036",
+  "slug": "claude-3-haiku-20240307",
+  "canonical_name": "claude-3-haiku-20240307",
+  "aliases": [
+    "claude-3-haiku"
+  ],
+  "provider": "Anthropic",
+  "provider_id": null,
+  "category": "ai_api",
+  "record_unit": "model_api",
+  "status": "removed",
+  "deprecation_stage": "removed",
+  "deadline_status": "passed_removed",
+  "still_usable": "no",
+  "still_usable_note": "Requests to retired models fail with a 404 not_found_error.",
+  "action_required": "migrate",
+  "impact_level": "high",
+  "production_risk": "high",
+  "freshness_status": "fresh",
+  "summary": "claude-3-haiku-20240307 is explicitly listed as Retired by Anthropic on 2026-04-20, after deprecation on 2026-02-19. Scope: Anthropic-operated platforms.",
+  "current_state": "claude-3-haiku-20240307 is explicitly listed as Retired by Anthropic on 2026-04-20, after deprecation on 2026-02-19. Scope: Anthropic-operated platforms.",
+  "affected_surface": [
+    "model"
+  ],
+  "affected_users": [
+    "developers",
+    "api_integrators"
+  ],
+  "official_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+  "docs_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "migration_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "replacement": "claude-haiku-4-5-20251001",
+  "replacement_type": "official",
+  "replacement_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": "2026-02-19",
+  "deprecated_at": "2026-02-19",
+  "sunset_at": "2026-04-20",
+  "last_supported_at": "2026-04-20",
+  "removal_effective_at": "2026-04-20",
+  "migration_deadline_at": "2026-04-20",
+  "first_seen_at": "2026-12-14",
+  "last_checked_at": "2026-12-14",
+  "next_check_recommended_at": null,
+  "known_unknowns": [
+    "Partner-operated platforms may have different retirement dates."
+  ],
+  "related_records": [],
+  "notes": "Parsed from the explicit Retired row of the official model status table."
+}
