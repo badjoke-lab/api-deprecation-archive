@@ -62,7 +62,50 @@ if(api){
 
 prompt=prompt.replace(/exactly ONE|Find ONE/g,'up to FIVE distinct');
 prompt+='\nBATCH CONTRACT: return {"candidates":[...]} with at most 5 objects, each using the exact single-candidate schema above. Return an empty array if no supported new record exists. Use distinct missing slugs and independent official evidence. Use exact supplied URL in evidence.url. Select an excerpt containing the event date as well as the target name; if it does not contain the date, select another supported candidate. Never infer retirement from an elapsed planned date. Prefer different providers and source documents.';
-0let plans=structuredCandidates();
+
+function structuredCandidates(){
+  const src=sources.find(s=>s.url===claudeUrl);
+  if(!src)return [];
+  const section=src.text.match(/## Model status\s+([\s\S]*?)## Deprecation history/);
+  if(!section)return [];
+  const today=new Date().toISOString().slice(0,10);
+  const iso=t=>{if(!/^[A-Z][a-z]+ \d{1,2}, \d{4}$/.test(t))return null;const d=new Date(t+' UTC');return Number.isFinite(d.getTime())?d.toISOString().slice(0,10):null;};
+  const out=[];
+  const entityTemplate=api?JSON.parse(context['data/entities/claude-opus-4-1-20250805.json']||'null'):null;
+  const eventTemplate=api?JSON.parse(context['data/events/claude-opus-4-1-20250805-lifecycle.json']||'null'):null;
+  const evidenceTemplate=api?JSON.parse(context['data/evidence/claude-opus-4-1-20250805-official.json']||'null'):null;
+  if(api&&(!entityTemplate||!eventTemplate||!evidenceTemplate))return [];
+  const used=api?paths.filter(p=>p.startsWith('data/entities/')).flatMap(p=>{const x=JSON.parse(context[p]);return [x.slug,x.canonical_name,...(x.aliases||[])];}):[...context['data/records.ts'].matchAll(/'([^'\n]+)'/g)].map(m=>m[1]);
+  const known=new Set(used.map(evidenceNorm));
+  for(const line of section[1].split('\n')){
+    const quote=line.trim();
+    const m=quote.match(/^\|\s*(claude-[a-z0-9-]+)\s*\|\s*Retired\s*\|\s*([A-Z][a-z]+ \d{1,2}, \d{4})\s*\|\s*([A-Z][a-z]+ \d{1,2}, \d{4})\s*\|$/);
+    if(!m)continue;
+    const [,id,announced,retired]=m;
+    const deprecated=iso(announced),date=iso(retired),base=id.replace(/-\d{8}$/,'');
+    if(!deprecated||!date||date>today||deprecated>date)continue;
+    if([id,base,'anthropic-'+base,'anthropic-'+id].some(v=>known.has(evidenceNorm(v))))continue;
+    const history=src.text.split('\n').map(l=>l.trim().split('|').map(x=>x.trim().replace(/^\x60|\x60$/g,''))).find(x=>x.length===5&&x[1]===retired&&x[2]===id&&/^claude-[a-z0-9-]+$/.test(x[3]));
+    const replacement=history?history[3]:null;
+    const page=src.url.replace(/\.md$/,'');
+    const summary=id+' is explicitly listed as Retired by Anthropic on '+date+', after deprecation on '+deprecated+'. Scope: Anthropic-operated platforms.';
+    let excerpt_index=src.excerpts.indexOf(quote);
+    if(excerpt_index<0){excerpt_index=src.excerpts.length;src.excerpts.push(quote);}
+    if(api){
+      const entity={...entityTemplate,slug:id,canonical_name:id,aliases:[base],provider:'Anthropic',summary,current_state:summary,official_url:src.url,docs_url:page,migration_url:page,replacement,replacement_type:replacement?'official':'unknown',replacement_url:replacement?page:null,announced_at:deprecated,deprecated_at:deprecated,sunset_at:date,last_supported_at:date,removal_effective_at:date,migration_deadline_at:date,first_seen_at:today,last_checked_at:today,known_unknowns:['Partner-operated platforms may have different retirement dates.'],related_records:[],notes:'Parsed from the explicit Retired row of the official model status table.'};
+      const event={...eventTemplate,date,title:id+' retired',summary,affected_versions:[id],deadline:date,removal_date:date,replacement,replacement_type:replacement?'official':'unknown',replacement_url:replacement?page:null,migration_path:replacement?'Migrate from '+id+' to '+replacement+'.':'Consult the official migration documentation.',notes:'Explicit retired status, not an inferred elapsed deadline.'};
+      const evidence={...evidenceTemplate,url:src.url,published_at:null,quote_or_summary:quote,last_checked_at:today,notes:'Exact official model-status table row.'};
+      out.push({entity,event,evidence,url:src.url,excerpt_index,reason:'Deterministic official status table extraction'});
+    }else{
+      const record={id:'temporary',slug:'anthropic-'+base,name:id,aliases:[base],entity_type:'model',category:['api_model_infra','chat_assistant'],operator:'Anthropic',country:'United States',status:'retired',current_state:summary,ended_at:date,last_known_url:page,current_url_status:'live_verified',summary,confidence:'high',events:[{id:'temporary',record_id:'temporary',date,type:'model_retired',title:id+' retired',description:summary,evidence_ids:['temporary'],confidence:'high'}],evidence:[{id:'temporary',record_id:'temporary',event_id:'temporary',title:'Model deprecations',url:src.url,source_type:'official_docs',publisher:'Anthropic',accessed_at:today,supports:['model_retired','current_state','operator_statement'],reliability:'high'}],related_records:[],last_reviewed_at:today,known_unknowns:['Partner-operated platforms may have different retirement dates.']};
+      out.push({record,url:src.url,excerpt_index,reason:'Deterministic official status table extraction'});
+    }
+    known.add(evidenceNorm(id));known.add(evidenceNorm(base));if(out.length===5)break;
+  }
+  return out;
+}
+
+let plans=structuredCandidates();
 if(plans.length)console.log('Structured official candidates:',plans.length);
 let feedback='';
 for(let candidateAttempt=0;!plans.length&&candidateAttempt<2;candidateAttempt++){
