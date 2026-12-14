@@ -17,13 +17,26 @@ const slot=Math.floor(Date.now()/7200000);
 const select=(list,count)=>Array.from({length:Math.min(count,list.length)},(_,i)=>list[(slot+i)%list.length]);
 const claudeUrl='https://platform.claude.com/docs/en/about-claude/model-deprecations.md';
 const openaiUrl='https://developers.openai.com/api/docs/deprecations.md';
-const selectedUrls=[claudeUrl,openaiUrl,...select(urls.filter(u=>u!==claudeUrl&&u!==openaiUrl),3),...select(additionalUrls,3)];
+const cloudUrl='https://docs.cloud.google.com/compute/docs/deprecations';
+additionalUrls.push('https://docs.aws.amazon.com/sdkref/latest/guide/version-support-matrix.html','https://docs.cloud.google.com/security-command-center/docs/deprecations','https://docs.cloud.google.com/knowledge-catalog/docs/deprecations');
+const selectedUrls=[claudeUrl,openaiUrl,cloudUrl,...select(urls.filter(u=>u!==claudeUrl&&u!==openaiUrl),2),...select(additionalUrls,3)];
 const sources=[];
 for(const url of selectedUrls){
   try{
     const r=await fetch(url,{signal:AbortSignal.timeout(15000)});
     if(!r.ok){console.log('Source unavailable',url,r.status);continue;}
     let t=await r.text();
+    if(url===cloudUrl){
+      const rows=[];
+      for(const match of t.matchAll(/<table\b[^>]*>([\s\S]*?)<\/table>/gi)){
+        const decoded=[...match[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(row=>[...row[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map(cell=>cell[1].replace(/<[^>]*>/g,' ').replace(/&nbsp;/gi,' ').replace(/&amp;/gi,'&').replace(/&#39;|&#x27;/gi,"'").replace(/\s+/g,' ').trim()));
+        if(!decoded.some(c=>c.length===4&&/^Feature$/i.test(c[0])&&/^Deprecated$/i.test(c[1])&&/^Shutdown date$/i.test(c[2])))continue;
+        for(const cells of decoded)if(cells.length===4)rows.push(cells.join(' | '));
+      }
+      if(rows.length>1){sources.push({url,text:rows.join('\n')});console.log('Official cloud schedule rows:',rows.length-1);}
+      else console.log('Cloud schedule table not found');
+      continue;
+    }
     if(/text\/html/i.test(r.headers.get('content-type')||'')){
       const main=t.match(/<(?:main|article)\b[^>]*>[\s\S]*?<\/(?:main|article)>/i);
       if(main)t=main[0];
@@ -164,7 +177,46 @@ function openaiStructuredCandidates(){
   return out;
 }
 
-let plans=structuredCandidates();
+
+function cloudStructuredCandidates(){
+  const src=sources.find(s=>s.url===cloudUrl);
+  if(!src)return [];
+  const today=new Date().toISOString().slice(0,10);
+  const iso=t=>{
+    if(!/^[A-Z][a-z]+ \d{1,2}, \d{4}$/.test(t))return null;
+    const d=new Date(t+' UTC');
+    return Number.isFinite(d.getTime())?d.toISOString().slice(0,10):null;
+  };
+  const existing=new Set(paths.filter(p=>p.startsWith('data/entities/')).flatMap(p=>{
+    const x=JSON.parse(context[p]);return [x.slug,x.canonical_name,...(x.aliases||[])].map(evidenceNorm);
+  }));
+  const out=[];
+  for(const quote of src.text.split('\n')){
+    const cells=quote.split(' | ');
+    if(cells.length!==4)continue;
+    const [feature,dep,shutdown]=cells;
+    const date=iso(dep),deadline=iso(shutdown);
+    // Only developer-facing features, not hardware SKU retirement.
+    if(!date||!deadline||date>today||deadline<date||!/(endpoint|server|console|agent|metric|logs|report|encryption keys|OS Login|method)/i.test(feature))continue;
+    const slug='gcp-compute-'+feature.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-+$/,'');
+    if(existing.has(evidenceNorm(slug))||existing.has(evidenceNorm(feature)))continue;
+    const future=deadline>today;
+    const summary='Google Cloud lists '+feature+' as deprecated on '+date+' with a scheduled shutdown date of '+deadline+'. The schedule alone does not establish actual removal.';
+    const state=future?'Published shutdown deadline is upcoming.':'Published shutdown deadline has passed; actual removal is not confirmed by this table alone.';
+    const entity={id:'temporary',slug,canonical_name:feature,aliases:[],provider:'Google Cloud',provider_id:null,category:'cloud_hosting_api',record_unit:'developer_feature',status:'deprecated',deprecation_stage:'deprecated',deadline_status:future?'upcoming':'passed_unverified',still_usable:'unknown',still_usable_note:state,action_required:'migrate',impact_level:'unknown',production_risk:'unknown',freshness_status:'fresh',summary,current_state:state,affected_surface:[],affected_users:['developers','api_integrators'],official_url:src.url,docs_url:src.url,migration_url:src.url,replacement:null,replacement_type:'unknown',replacement_url:null,source_status:'official',confidence:'high',announced_at:null,deprecated_at:date,sunset_at:deadline,last_supported_at:null,removal_effective_at:null,migration_deadline_at:deadline,first_seen_at:today,last_checked_at:today,next_check_recommended_at:null,known_unknowns:['Actual shutdown and migration alternatives require separate verification.'],related_records:[],notes:'Official published feature deprecation schedule; not evidence of completed removal.'};
+    const event={id:'temporary',entity_id:'temporary',type:'api_deprecated',date,title:feature+' deprecated',summary,affected_versions:[],affected_endpoints:[],affected_sdks:[],affected_surface:[],deadline,removal_date:null,replacement:null,replacement_type:'unknown',replacement_url:null,migration_path:'Review feature-specific guidance linked in the official schedule.',action_required:'migrate',user_impact:'Check whether workloads depend on the affected feature and verify current provider guidance.',impact_level:'unknown',production_risk:'unknown',evidence_ids:['temporary'],confidence:'high',notes:'Date is the published deprecation date, not an inferred removal date.'};
+    const evidence={id:'temporary',entity_id:'temporary',event_id:'temporary',type:'official_docs',url:src.url,title:'Compute Engine feature deprecations',publisher:'Google Cloud',published_at:null,archived_url:null,quote_or_summary:quote,reliability:'high',claim_scope:'deprecation',last_checked_at:today,is_primary:true,is_official_domain:true,notes:'Text of an official schedule table row.'};
+    let excerpt_index=src.excerpts.indexOf(quote);
+    if(excerpt_index<0){excerpt_index=src.excerpts.length;src.excerpts.push(quote);}
+    out.push({entity,event,evidence,url:src.url,excerpt_index,reason:'Deterministic Google Cloud feature schedule extraction'});
+    existing.add(evidenceNorm(slug));existing.add(evidenceNorm(feature));
+    if(out.length===5)break;
+  }
+  return out;
+}
+
+let plans=cloudStructuredCandidates();
+if(!plans.length)plans=structuredCandidates();
 if(!plans.length)plans=openaiStructuredCandidates();
 if(plans.length)console.log('Structured official candidates:',plans.length);
 let feedback='';
@@ -265,6 +317,7 @@ for(const plan of plans){
       const text=evidenceNorm(excerpt);
       if(!forms.some(form=>(' '+text+' ').includes(' '+evidenceNorm(form)+' ')))throw Error('Event date not explicitly present in selected excerpt');
     }
+    if(plan.url===cloudUrl&&(target.status!=='deprecated'||target.removal_effective_at!==null||event.removal_date!==null||target.still_usable!=='unknown'))throw Error('Cloud schedule cannot establish completed removal');
     applyCandidate(plan);
     if(rollback.some(({p,original})=>!fs.existsSync(p)||(original!==null&&fs.readFileSync(p,'utf8')===original)))throw Error('Candidate did not write expected canonical files');
     execFileSync('npm',['run','validate:data'],{encoding:'utf8',stdio:['ignore','pipe','pipe'],timeout:60000});
