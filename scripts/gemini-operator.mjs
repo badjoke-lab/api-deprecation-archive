@@ -16,7 +16,8 @@ const additionalUrls=["https://docs.slack.dev/changelog/","https://shopify.dev/c
 const slot=Math.floor(Date.now()/7200000);
 const select=(list,count)=>Array.from({length:Math.min(count,list.length)},(_,i)=>list[(slot+i)%list.length]);
 const claudeUrl='https://platform.claude.com/docs/en/about-claude/model-deprecations.md';
-const selectedUrls=[claudeUrl,...select(urls.filter(u=>u!==claudeUrl),4),...select(additionalUrls,3)];
+const openaiUrl='https://developers.openai.com/api/docs/deprecations.md';
+const selectedUrls=[claudeUrl,openaiUrl,...select(urls.filter(u=>u!==claudeUrl&&u!==openaiUrl),3),...select(additionalUrls,3)];
 const sources=[];
 for(const url of selectedUrls){
   try{
@@ -34,6 +35,10 @@ for(const url of selectedUrls){
         .replace(/[^\S\n]+/g,' ');
     }
     if(t.length<100)continue;
+    if(url===openaiUrl){
+      const marker=t.indexOf('## Past deprecations');
+      if(marker>=0){const rest=t.slice(marker);const next=rest.indexOf('\n## ',20);sources.push({url,text:rest.slice(0,next<0?50000:Math.min(next,50000))});console.log('Official past deprecations section:',url);continue;}
+    }
     const window=18000;
     const chunks=Math.max(1,Math.ceil(t.length/window));
     const start=Math.min((slot%chunks)*window,Math.max(0,t.length-window));
@@ -105,7 +110,62 @@ function structuredCandidates(){
   return out;
 }
 
+
+function openaiStructuredCandidates(){
+  const src=sources.find(s=>s.url===openaiUrl);
+  if(!src)return [];
+  const section=src.text.match(/^## Past deprecations\s*\n([\s\S]*?)(?=^## |\s*$)/m);
+  // The full source window starts at the past-deprecations heading. Parse only its first table.
+  const table=src.text.split('\n').slice(src.text.split('\n').findIndex(l=>l.trim()==='## Past deprecations')+1);
+  if(!src.text.includes('## Past deprecations'))return [];
+  const today=new Date().toISOString().slice(0,10);
+  const iso=t=>{t=t.replace(/\*/g,'').trim();if(!/^[A-Z][a-z]{2,8} \d{1,2}, \d{4}$/.test(t))return null;const d=new Date(t+' UTC');return Number.isFinite(d.getTime())?d.toISOString().slice(0,10):null;};
+  const entityTemplate=api?JSON.parse(context['data/entities/claude-opus-4-1-20250805.json']||'null'):null;
+  const eventTemplate=api?JSON.parse(context['data/events/claude-opus-4-1-20250805-lifecycle.json']||'null'):null;
+  const evidenceTemplate=api?JSON.parse(context['data/evidence/claude-opus-4-1-20250805-official.json']||'null'):null;
+  if(api&&(!entityTemplate||!eventTemplate||!evidenceTemplate))return [];
+  const used=api?paths.filter(p=>p.startsWith('data/entities/')).flatMap(p=>{const x=JSON.parse(context[p]);return [x.slug,x.canonical_name,...(x.aliases||[])];}):[...context['data/records.ts'].matchAll(/'([^'\n]+)'/g)].map(m=>m[1]);
+  const known=new Set(used.map(evidenceNorm));
+  const out=[];let inTable=false;
+  for(const line of table){
+    const quote=line.trim();
+    if(!quote.startsWith('|')){if(inTable)break;continue;}
+    inTable=true;
+    const cells=quote.split('|').slice(1,-1).map(x=>x.trim());
+    if(cells.length!==4)continue;
+    const [shutdown,affected,recommended,notice]=cells;
+    const date=iso(shutdown),deprecated=iso(notice);
+    if(!date||!deprecated||date>today||deprecated>date)continue;
+    const modelCell=affected.replace(/<a\b[^>]*><\/a>/g,'').trim();
+    if(!/^\x60[a-z0-9][a-z0-9.-]*\x60(?:\s*,\s*\x60[a-z0-9][a-z0-9.-]*\x60)*$/.test(modelCell))continue;
+    const ids=[...modelCell.matchAll(/\x60([a-z0-9][a-z0-9.-]*)\x60/g)].map(m=>m[1]);
+    const id=ids.find(x=>!/-\d{4}-\d{2}-\d{2}$/.test(x)&&!/-completions$/.test(x))||ids[0];
+    const slug='openai-'+id.replace(/[^a-z0-9]+/g,'-').replace(/-+$/,'');
+    if(ids.some(x=>[x,'openai-'+x].some(k=>known.has(evidenceNorm(k))))||known.has(evidenceNorm(slug)))continue;
+    // Keep the older outstanding AI archive PR's overlapping models out of this batch.
+    if(!api&&ids.some(x=>['davinci-002','gpt-3.5-turbo-1106','sora-2','sora-2-pro'].includes(x)||x.startsWith('sora-2-')))continue;
+    const replacement=/^\x60([a-z0-9][a-z0-9.-]*)\x60$/.exec(recommended)?.[1]||null;
+    const page=src.url.replace(/\.md$/,'');
+    const summary='OpenAI lists '+ids.join(', ')+' in its past API deprecations, with a shutdown date of '+date+' and notice date '+deprecated+'. Scope: standard OpenAI API.';
+    let excerpt_index=src.excerpts.indexOf(quote);
+    if(excerpt_index<0){excerpt_index=src.excerpts.length;src.excerpts.push(quote);}
+    if(api){
+      const entity={...entityTemplate,slug,canonical_name:id,aliases:ids.filter(x=>x!==id),provider:'OpenAI',provider_id:null,summary,current_state:summary,still_usable_note:'Listed under past deprecations for the standard OpenAI API; dedicated access may differ.',official_url:src.url,docs_url:page,migration_url:page,replacement,replacement_type:replacement?'official':'unknown',replacement_url:replacement?page:null,announced_at:deprecated,deprecated_at:deprecated,sunset_at:date,last_supported_at:null,removal_effective_at:date,migration_deadline_at:date,first_seen_at:today,last_checked_at:today,known_unknowns:replacement?['Dedicated capacity may differ.']:['Consult the linked official document for replacement guidance and dedicated capacity.'],related_records:[],notes:'Parsed from OpenAI past deprecations model row.'};
+      const event={...eventTemplate,date,title:id+' standard API shutdown',summary,affected_versions:ids,deadline:date,removal_date:date,replacement,replacement_type:replacement?'official':'unknown',replacement_url:replacement?page:null,migration_path:replacement?'Evaluate migration to '+replacement+'.':'Consult the official migration documentation.',user_impact:'The standard API no longer accepts requests for the affected model IDs.',notes:'Official past deprecations table.'};
+      const evidence={...evidenceTemplate,url:src.url,title:'OpenAI API deprecations',publisher:'OpenAI',published_at:null,quote_or_summary:quote,last_checked_at:today,notes:'Exact official past deprecations table row.'};
+      out.push({entity,event,evidence,url:src.url,excerpt_index,reason:'Deterministic OpenAI past-deprecations extraction'});
+    }else{
+      const record={id:'temporary',slug,name:id,aliases:ids.filter(x=>x!==id),entity_type:'model',category:['api_model_infra'],operator:'OpenAI',country:'United States',status:'retired',current_state:summary,ended_at:date,last_known_url:page,current_url_status:'live_verified',summary,confidence:'high',events:[{id:'temporary',record_id:'temporary',date,type:'model_retired',title:id+' standard API shutdown',description:summary,evidence_ids:['temporary'],confidence:'high'}],evidence:[{id:'temporary',record_id:'temporary',event_id:'temporary',title:'OpenAI API deprecations',url:src.url,source_type:'official_docs',publisher:'OpenAI',accessed_at:today,supports:['model_retired','current_state','operator_statement'],reliability:'high'}],related_records:[],last_reviewed_at:today,known_unknowns:['Scope is standard API; dedicated capacity may differ.']};
+      out.push({record,url:src.url,excerpt_index,reason:'Deterministic OpenAI past-deprecations extraction'});
+    }
+    ids.forEach(x=>known.add(evidenceNorm(x)));known.add(evidenceNorm(slug));
+    if(out.length===5)break;
+  }
+  return out;
+}
+
 let plans=structuredCandidates();
+if(!plans.length)plans=openaiStructuredCandidates();
 if(plans.length)console.log('Structured official candidates:',plans.length);
 let feedback='';
 for(let candidateAttempt=0;!plans.length&&candidateAttempt<2;candidateAttempt++){
