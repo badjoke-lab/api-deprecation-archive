@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API migration review: sample report | API Deprecation Archive</title>
+  <meta name="description" content="See what a team receives from a review of its API and SDK dependencies: prioritized findings, dates, sources, next steps and coverage gaps.">
+  <link rel="canonical" href="https://api-deprecation-archive.pages.dev/migration-review/">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../"><span class="brand-title">API Deprecation Archive</span><span class="brand-subtitle">Evidence-based developer lifecycle registry</span></a><nav class="site-nav" aria-label="Primary navigation"><a href="../apis/">APIs</a><a href="../deadlines/">Deadlines</a><a href="../stats/">Stats</a></nav></header>
+  <main>
+    <section class="hero compact-hero" aria-labelledby="page-title">
+      <p class="eyebrow">Sample deliverable · 2026-12-14 archive snapshot</p>
+      <h1 id="page-title">API migration review: sample report</h1>
+      <p class="hero-copy">Send public API, SDK, or runtime names and versions. See which dependencies need attention first, what the provider actually confirmed, and what your team should test next.</p>
+      <div class="hero-actions"><a class="button" href="sample-input.csv" download>Download example input (CSV)</a><a class="button button-primary" href="sample-report.csv" download>Download sample report (CSV)</a></div>
+    </section>
+    <section class="panel" aria-labelledby="example-title">
+      <div class="section-heading"><h2 id="example-title">Example results</h2><p>Illustrative input, not a customer case. This sample matches 3 of 4 dependencies against public records. Priorities are illustrative and depend on actual usage.</p></div>
+      <div class="detail-grid">
+      <article class="detail-card">
+        <p><strong>Act first</strong></p>
+        <h3>files.upload · Web API method</h3>
+        <p>Slack: Removal confirmed (<time datetime="2025-11-12">2025-11-12</time>)</p>
+        <p>Check which upload jobs still call files.upload. Replace the call with files.getUploadURLExternal and files.completeUploadExternal and test one end-to-end upload.</p>
+        <p><a href="../apis/slack-files-upload/">Archive record</a> · <a href="https://docs.slack.dev/reference/methods/files.upload/">Provider evidence</a></p>
+      </article>
+      <article class="detail-card">
+        <p><strong>Verify deployment and migrate</strong></p>
+        <h3>Cloud Functions · nodejs20</h3>
+        <p>Google Cloud: Published decommission date passed; running state unverified (<time datetime="2026-10-30">2026-10-30</time>)</p>
+        <p>Confirm the deployed runtime and generation. Test a redeploy with nodejs22. The schedule is not proof that an existing function stopped.</p>
+        <p><a href="../apis/gcp-functions-nodejs20-runtime/">Archive record</a> · <a href="https://docs.cloud.google.com/functions/docs/runtime-support">Provider evidence</a></p>
+      </article>
+      <article class="detail-card">
+        <p><strong>Plan migration</strong></p>
+        <h3>SDK for JavaScript · 2.x</h3>
+        <p>AWS: End of support; packages remain available (<time datetime="2025-09-08">2025-09-08</time>)</p>
+        <p>Locate aws-sdk v2 in the dependency lockfile; prioritize services using it in production and test the corresponding AWS SDK v3 clients.</p>
+        <p><a href="../apis/aws-sdk-javascript-v2/">Archive record</a> · <a href="https://aws.amazon.com/blogs/developer/announcing-end-of-support-for-aws-sdk-for-javascript-v2/">Provider evidence</a></p>
+      </article>
+      <article class="detail-card">
+        <p><strong>Check separately</strong></p>
+        <h3>Redis Open Source · 7.2 self-hosted</h3>
+        <p>Redis: Not covered by this archive snapshot</p>
+        <p>Verify against upstream support documentation before making a decision. No match is not a clean bill of health.</p>
+
+      </article>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="scope-title">
+      <div class="section-heading"><h2 id="scope-title">Ask about a review for your team</h2><p>Start with public product names, versions, and the dates or releases you care about. Leave out API keys, internal URLs, customer data, and credentials. This is a scoped inquiry, not an order, live monitoring, or production testing.</p></div>
+      <div class="panel-footer"><a class="button button-primary" href="https://docs.google.com/forms/d/13T-FA-pcN8DtE9PaEbrESCOoub2xOpK-NZ6BAfUIYx0/viewform?utm_source=api-deprecation-archive&amp;utm_medium=website&amp;utm_campaign=migration-review-sample" target="_blank" rel="noopener noreferrer">Ask about a migration review</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><p><a href="../">Back to the archive</a></p></footer>
+</body>
+</html>
