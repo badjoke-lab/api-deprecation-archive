@@ -24,7 +24,7 @@
         <p><strong>Act first</strong></p>
         <h3>files.upload · Web API method</h3>
         <p>Slack: Removal confirmed (<time datetime="2025-11-12">2025-11-12</time>)</p>
-        <p>Check which upload jobs still call files.upload. Replace the call with files.getUploadURLExternal and files.completeUploadExternal and test one end-to-end upload.</p>
+        <p>Check which upload jobs still call files.upload. Separate reservation, transfer and completion. Test whether the intended channel can see the result; completion without a channel keeps the file private.</p>
         <p><a href="../apis/slack-files-upload/">Archive record</a> · <a href="https://docs.slack.dev/reference/methods/files.upload/">Provider evidence</a></p>
         <p><a href="#scope-title">See the US$149 pilot scope</a></p>
       </article>
@@ -40,8 +40,8 @@
         <p><strong>Plan migration</strong></p>
         <h3>SDK for JavaScript · 2.x</h3>
         <p>AWS: End of support; packages remain available (<time datetime="2025-09-08">2025-09-08</time>)</p>
-        <p>Locate aws-sdk v2 in the dependency lockfile; prioritize services using it in production and test the corresponding AWS SDK v3 clients.</p>
-        <p><a href="../apis/aws-sdk-javascript-v2/">Archive record</a> · <a href="https://aws.amazon.com/blogs/developer/announcing-end-of-support-for-aws-sdk-for-javascript-v2/">Provider evidence</a></p>
+        <p>Locate aws-sdk v2 in the dependency lockfile; prioritize services using it in production and test the corresponding AWS SDK v3 clients. For an S3 downloader, check that it consumes the response body and releases the connection before a repeat download.</p>
+        <p><a href="../apis/aws-sdk-javascript-v2/">Archive record</a> · <a href="https://aws.amazon.com/blogs/developer/announcing-end-of-support-for-aws-sdk-for-javascript-v2/">Lifecycle evidence</a> · <a href="https://docs.aws.amazon.com/sdk-for-javascript/v3/developer-guide/migrate-s3.html">S3 migration guide</a></p>
         <p><a href="#scope-title">See the US$149 pilot scope</a></p>
       </article>
       <article class="detail-card">
@@ -56,7 +56,7 @@
     <section class="panel" id="openai-assistants-api" aria-labelledby="assistants-title">
       <div class="section-heading"><h2 id="assistants-title">Worked example: Assistants to Responses</h2><p>Illustrative support-tool workflow, not part of the four-item sample CSV.</p></div>
       <div class="detail-content">
-        <dl><dt>What changes</dt><dd>Move model, instruction and tool configuration into your app; use Responses for execution. If you need durable history, decide which stored thread items to map to Conversations and preserve ordering.</dd>
+        <dl><dt>What changes</dt><dd>Move model, instruction and tool configuration into your app; use Responses for execution. If you need durable history, decide which stored thread items to map to Conversations and preserve ordering. Treat missing local history as a gap; the sunset API is no longer an export source.</dd>
         <dt>Acceptance test</dt><dd>Run the same scrubbed support case twice on staging. On a follow-up turn, check that the expected tool receives the right arguments and only permitted context is retrieved. A successful single-turn answer does not verify history or tool-loop behavior.</dd>
         <dt>What a paid review would add</dt><dd>Map your named versions and usages, identify which code paths need changes, estimate migration effort with stated assumptions, and prioritize checks. This sample does not inspect a customer environment.</dd></dl>
         <p><a href="https://developers.openai.com/api/docs/assistants/migration">Official migration guide</a> · <a href="#scope-title">Review scope and US$149 pilot pricing</a></p>
