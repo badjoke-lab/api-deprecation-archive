@@ -20,26 +20,29 @@
     <section class="panel" aria-labelledby="example-title">
       <div class="section-heading"><h2 id="example-title">Example results</h2><p>Illustrative input, not a customer case. This sample matches 3 of 4 dependencies against public records. Priorities are illustrative and depend on actual usage.</p></div>
       <div class="detail-grid">
-      <article class="detail-card">
+      <article class="detail-card" id="slack-files-upload">
         <p><strong>Act first</strong></p>
         <h3>files.upload · Web API method</h3>
         <p>Slack: Removal confirmed (<time datetime="2025-11-12">2025-11-12</time>)</p>
         <p>Check which upload jobs still call files.upload. Replace the call with files.getUploadURLExternal and files.completeUploadExternal and test one end-to-end upload.</p>
         <p><a href="../apis/slack-files-upload/">Archive record</a> · <a href="https://docs.slack.dev/reference/methods/files.upload/">Provider evidence</a></p>
+        <p><a href="#scope-title">See the US$149 pilot scope</a></p>
       </article>
-      <article class="detail-card">
+      <article class="detail-card" id="gcp-functions-nodejs20-runtime">
         <p><strong>Verify deployment and migrate</strong></p>
         <h3>Cloud Functions · nodejs20</h3>
         <p>Google Cloud: Published decommission date passed; running state unverified (<time datetime="2026-10-30">2026-10-30</time>)</p>
         <p>Confirm the deployed runtime and generation. Test a redeploy with nodejs22. The schedule is not proof that an existing function stopped.</p>
         <p><a href="../apis/gcp-functions-nodejs20-runtime/">Archive record</a> · <a href="https://docs.cloud.google.com/functions/docs/runtime-support">Provider evidence</a></p>
+        <p><a href="#scope-title">See the US$149 pilot scope</a></p>
       </article>
-      <article class="detail-card">
+      <article class="detail-card" id="aws-sdk-javascript-v2">
         <p><strong>Plan migration</strong></p>
         <h3>SDK for JavaScript · 2.x</h3>
         <p>AWS: End of support; packages remain available (<time datetime="2025-09-08">2025-09-08</time>)</p>
         <p>Locate aws-sdk v2 in the dependency lockfile; prioritize services using it in production and test the corresponding AWS SDK v3 clients.</p>
         <p><a href="../apis/aws-sdk-javascript-v2/">Archive record</a> · <a href="https://aws.amazon.com/blogs/developer/announcing-end-of-support-for-aws-sdk-for-javascript-v2/">Provider evidence</a></p>
+        <p><a href="#scope-title">See the US$149 pilot scope</a></p>
       </article>
       <article class="detail-card">
         <p><strong>Check separately</strong></p>
@@ -50,8 +53,17 @@
       </article>
       </div>
     </section>
+    <section class="panel" id="openai-assistants-api" aria-labelledby="assistants-title">
+      <div class="section-heading"><h2 id="assistants-title">Worked example: Assistants to Responses</h2><p>Illustrative support-tool workflow, not part of the four-item sample CSV.</p></div>
+      <div class="detail-content">
+        <dl><dt>What changes</dt><dd>Move model, instruction and tool configuration into your app; use Responses for execution. If you need durable history, decide which stored thread items to map to Conversations and preserve ordering.</dd>
+        <dt>Acceptance test</dt><dd>Run the same scrubbed support case twice on staging. On a follow-up turn, check that the expected tool receives the right arguments and only permitted context is retrieved. A successful single-turn answer does not verify history or tool-loop behavior.</dd>
+        <dt>What a paid review would add</dt><dd>Map your named versions and usages, identify which code paths need changes, estimate migration effort with stated assumptions, and prioritize checks. This sample does not inspect a customer environment.</dd></dl>
+        <p><a href="https://developers.openai.com/api/docs/assistants/migration">Official migration guide</a> · <a href="#scope-title">Review scope and US$149 pilot pricing</a></p>
+      </div>
+    </section>
     <section class="panel" aria-labelledby="scope-title">
-      <div class="section-heading"><h2 id="scope-title">One-time dependency migration review</h2><p><strong>Indicative pilot price: US$149 for up to 10 public API, SDK, or runtime dependencies.</strong> Receive a short decision brief and a CSV with affected versions, priorities, next steps, official evidence, and entries we could not verify. Tell us your target date; final price, scope, and delivery date are confirmed before an order.</p><p>Start with public product names, versions, and the dates or releases you care about. Leave out API keys, internal URLs, customer data, and credentials. Private quote requests are temporarily unavailable. You can ask whether the review is available in a public GitHub issue. Do not share your dependency list, contact details, or anything confidential in that issue.</p></div>
+      <div class="section-heading"><h2 id="scope-title">One-time dependency migration review</h2><p><strong>Indicative pilot price: US$149 for up to 10 public API, SDK, or runtime dependencies.</strong> Receive a short decision brief and a CSV with affected versions, priorities, next steps, official evidence, and entries we could not verify. This is custom work prepared after an order, not an already-completed report or instant download. The complete public records remain free. Final scope and delivery date are agreed before an order.</p><p>Start with public product names, versions, and the dates or releases you care about. Leave out API keys, internal URLs, customer data, and credentials. Private quote requests are temporarily unavailable. You can ask whether the review is available in a public GitHub issue. Do not share your dependency list, contact details, or anything confidential in that issue.</p></div>
       <div class="panel-footer"><a class="button button-primary" href="https://github.com/badjoke-lab/api-deprecation-archive/issues/new?title=Migration%20review%20availability" target="_blank" rel="noopener noreferrer">Ask on GitHub (public)</a></div>
     </section>
   </main>

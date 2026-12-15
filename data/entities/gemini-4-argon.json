@@ -10,7 +10,7 @@
   "record_unit": "model_api",
   "status": "deprecated",
   "deprecation_stage": "deprecated",
-  "deadline_status": "upcoming",
+  "deadline_status": "passed_unverified",
   "still_usable": "yes",
   "still_usable_note": "Gemini 4 Argon is deprecated and will no longer be available to select in Google AI Studio as of December 15, 2026; API requests will automatically route to gemini-4-carbon.",
   "action_required": "migrate",
