@@ -99,7 +99,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-image-1-mini.json"
   },
   "verification": {
-    "data_revision": "59b9a129086136e2e48811ebdaf143de4d326e2562b00dc9f8ed22706a82d713",
+    "data_revision": "375a8f585588d7c39ee96fb52a83921b8ca84e8a92997b5ff69ff811abd80e69",
     "last_verified_at": "2026-12-14"
   }
 }

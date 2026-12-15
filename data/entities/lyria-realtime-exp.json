@@ -12,7 +12,7 @@
   "record_unit": "model_api",
   "status": "deprecated",
   "deprecation_stage": "deprecated",
-  "deadline_status": "upcoming",
+  "deadline_status": "passed_unverified",
   "still_usable": "yes",
   "still_usable_note": "The model remains usable until its scheduled shutdown date on December 15, 2026.",
   "action_required": "migrate",
