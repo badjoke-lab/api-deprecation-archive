@@ -1,0 +1,52 @@
+{
+  "id": "apidep_entity_810108",
+  "slug": "openai-gpt-5",
+  "canonical_name": "gpt-5",
+  "aliases": [
+    "gpt-5-2025-08-07"
+  ],
+  "provider": "OpenAI",
+  "provider_id": null,
+  "category": "ai_api",
+  "record_unit": "model_api",
+  "status": "removed",
+  "deprecation_stage": "removed",
+  "deadline_status": "passed_removed",
+  "still_usable": "no",
+  "still_usable_note": "Listed under past deprecations for the standard OpenAI API; dedicated access may differ.",
+  "action_required": "migrate",
+  "impact_level": "high",
+  "production_risk": "high",
+  "freshness_status": "fresh",
+  "summary": "OpenAI lists gpt-5, gpt-5-2025-08-07 in its past API deprecations, with a shutdown date of 2026-12-11 and notice date 2026-06-11. Scope: standard OpenAI API.",
+  "current_state": "OpenAI lists gpt-5, gpt-5-2025-08-07 in its past API deprecations, with a shutdown date of 2026-12-11 and notice date 2026-06-11. Scope: standard OpenAI API.",
+  "affected_surface": [
+    "model"
+  ],
+  "affected_users": [
+    "developers",
+    "api_integrators"
+  ],
+  "official_url": "https://developers.openai.com/api/docs/deprecations.md",
+  "docs_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_url": "https://developers.openai.com/api/docs/deprecations",
+  "replacement": "gpt-6.2-sol",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": "2026-06-11",
+  "deprecated_at": "2026-06-11",
+  "sunset_at": "2026-12-11",
+  "last_supported_at": null,
+  "removal_effective_at": "2026-12-11",
+  "migration_deadline_at": "2026-12-11",
+  "first_seen_at": "2026-12-16",
+  "last_checked_at": "2026-12-16",
+  "next_check_recommended_at": null,
+  "known_unknowns": [
+    "Dedicated capacity may differ."
+  ],
+  "related_records": [],
+  "notes": "Parsed from OpenAI past deprecations model row."
+}

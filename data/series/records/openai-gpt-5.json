@@ -1,0 +1,108 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_removed",
+      "deprecation_stage": "removed",
+      "replacement": "gpt-6.2-sol",
+      "replacement_type": "official",
+      "status": "removed",
+      "still_usable": "no"
+    },
+    "status": "removed"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "gpt-5",
+          "gpt-5-2025-08-07"
+        ],
+        "confidence": "high",
+        "date": "2026-12-11",
+        "deadline": "2026-12-11",
+        "entity_id": "apidep_entity_810108",
+        "evidence_ids": [
+          "apidep_evidence_900029"
+        ],
+        "id": "apidep_event_900029",
+        "impact_level": "high",
+        "migration_path": "Evaluate migration to gpt-6.2-sol.",
+        "notes": "Official past deprecations table.",
+        "production_risk": "high",
+        "removal_date": "2026-12-11",
+        "replacement": "gpt-6.2-sol",
+        "replacement_type": "official",
+        "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+        "summary": "OpenAI lists gpt-5, gpt-5-2025-08-07 in its past API deprecations, with a shutdown date of 2026-12-11 and notice date 2026-06-11. Scope: standard OpenAI API.",
+        "title": "gpt-5 standard API shutdown",
+        "type": "api_removed",
+        "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "removal",
+        "entity_id": "apidep_entity_810108",
+        "event_id": "apidep_event_900029",
+        "id": "apidep_evidence_900029",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-16",
+        "notes": "Exact official past deprecations table row.",
+        "published_at": null,
+        "publisher": "OpenAI",
+        "quote_or_summary": "| **Dec 11, 2026**                                                                             | <a id=\"2026-06-11-gpt-5-and-o3-model-deprecations\"></a>`gpt-5`, `gpt-5-2025-08-07`                                                                                                              | `gpt-6.2-sol`                                                                                         | Jun 11, 2026 |",
+        "reliability": "high",
+        "title": "OpenAI API deprecations",
+        "type": "official_docs",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810108",
+  "identity": {
+    "aliases": [
+      "gpt-5-2025-08-07"
+    ],
+    "name": "gpt-5"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-5.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_810108",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "openai-gpt-5"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-5/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-5.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-5.json"
+  },
+  "verification": {
+    "data_revision": "5652975cf06513cbb0e79215cfe3a0b53613a90af7bb27316d63c84373bd9d69",
+    "last_verified_at": "2026-12-16"
+  }
+}

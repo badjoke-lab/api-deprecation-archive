@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900032",
+  "entity_id": "apidep_entity_810111",
+  "event_id": "apidep_event_900032",
+  "type": "official_docs",
+  "url": "https://developers.openai.com/api/docs/deprecations.md",
+  "title": "OpenAI API deprecations",
+  "publisher": "OpenAI",
+  "published_at": null,
+  "archived_url": null,
+  "quote_or_summary": "| **Dec 11, 2026**                                                                             | `gpt-5-pro`, `gpt-5-pro-2025-10-06`                                                                                                                                                                   | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API                                            | Jun 11, 2026 |",
+  "reliability": "high",
+  "claim_scope": "removal",
+  "last_checked_at": "2026-12-16",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Exact official past deprecations table row."
+}
