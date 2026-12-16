@@ -1,0 +1,32 @@
+{
+  "id": "apidep_event_900033",
+  "entity_id": "apidep_entity_810112",
+  "type": "api_removed",
+  "date": "2026-12-11",
+  "title": "o3-pro standard API shutdown",
+  "summary": "OpenAI lists o3-pro, o3-pro-2025-06-10 in its past API deprecations, with a shutdown date of 2026-12-11 and notice date 2026-06-11. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "o3-pro",
+    "o3-pro-2025-06-10"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-12-11",
+  "removal_date": "2026-12-11",
+  "replacement": null,
+  "replacement_type": "unknown",
+  "replacement_url": null,
+  "migration_path": "Consult the official migration documentation.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900033"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}
