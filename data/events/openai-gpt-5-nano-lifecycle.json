@@ -1,0 +1,32 @@
+{
+  "id": "apidep_event_900031",
+  "entity_id": "apidep_entity_810110",
+  "type": "api_removed",
+  "date": "2026-12-11",
+  "title": "gpt-5-nano standard API shutdown",
+  "summary": "OpenAI lists gpt-5-nano, gpt-5-nano-2025-08-07 in its past API deprecations, with a shutdown date of 2026-12-11 and notice date 2026-06-11. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "gpt-5-nano",
+    "gpt-5-nano-2025-08-07"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-12-11",
+  "removal_date": "2026-12-11",
+  "replacement": "gpt-6-luna",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_path": "Evaluate migration to gpt-6-luna.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900031"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}
