@@ -1,6 +1,6 @@
 {
   "canonical_only": true,
-  "data_revision": "5652975cf06513cbb0e79215cfe3a0b53613a90af7bb27316d63c84373bd9d69",
+  "data_revision": "9b80f26c3e8ea0fb097d01f9daa48fee8bc5addbd7b5a000533c0a448194de22",
   "entity": {
     "action_required": "rotate_auth",
     "affected_surface": [
