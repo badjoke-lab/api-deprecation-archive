@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "a1ab88e333865f819e7c031a5a557733d02d6aa00ca608564f3aa516421fe423",
+  "native_data_revision": "21ca6b8a9f2d32f1fceab4f3a05094aeac5da1bfc36be6c94c6b160c91cace37",
   "object_type": "record_index",
-  "record_count": 69,
+  "record_count": 72,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -467,6 +467,17 @@
       "status": "active"
     },
     {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810125",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-davinci-002/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-davinci-002.json",
+      "name": "davinci-002",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-davinci-002.json",
+      "native_record_id": "apidep_entity_810125",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-davinci-002",
+      "status": "removed"
+    },
+    {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810120",
       "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-ft-o4-mini-2025-04-16/",
       "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-ft-o4-mini-2025-04-16.json",
@@ -486,6 +497,17 @@
       "native_record_id": "apidep_entity_000040",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "openai-gpt-3-5-turbo-0125",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810126",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-3-5-turbo-1106/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-3-5-turbo-1106.json",
+      "name": "gpt-3.5-turbo-1106",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-3-5-turbo-1106.json",
+      "native_record_id": "apidep_entity_810126",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-3-5-turbo-1106",
       "status": "removed"
     },
     {
@@ -695,6 +717,17 @@
       "native_record_id": "apidep_entity_000023",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "openai-prompts-api",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810127",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-sora-2/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-sora-2.json",
+      "name": "sora-2",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-sora-2.json",
+      "native_record_id": "apidep_entity_810127",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-sora-2",
       "status": "removed"
     },
     {
