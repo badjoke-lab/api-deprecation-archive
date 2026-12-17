@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI tts-1 shutdown: migrate batch MP3 files | API Deprecation Archive</title>
+  <meta name="description" content="OpenAI tts-1 shuts down January 6, 2027. Check affected Speech models, why tts-1 is not a model-ID swap, and how to validate MP3 output and retries.">
+  <link rel="canonical" href="https://api-deprecation-archive.pages.dev/migration-review/openai-tts-1/">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="../../"><span class="brand-title">API Deprecation Archive</span><span class="brand-subtitle">Evidence-based developer lifecycle registry</span></a><nav class="site-nav" aria-label="Primary navigation"><a href="../../apis/">APIs</a><a href="../../deadlines/">Deadlines</a><a href="../">Sample review</a></nav></header>
+  <main>
+    <section class="hero compact-hero" aria-labelledby="title">
+      <p class="eyebrow">Provider evidence checked December 17, 2026</p>
+      <h1 id="title">OpenAI tts-1 shutdown: how to keep batch MP3 jobs working</h1>
+      <p class="hero-copy"><a href="https://developers.openai.com/api/docs/deprecations">OpenAI lists January 6, 2027</a> for <code>tts-1</code>, <code>tts-1-hd</code>, and <code>gpt-4o-mini-tts</code>, including the dated mini snapshots listed in its notice. This is a model shutdown notice, not a statement that every use of <code>/v1/audio/speech</code> ends on that date.</p>
+    </section>
+    <section class="panel" aria-labelledby="migration">
+      <h2 id="migration">Can I just change the model name?</h2>
+      <p>No. <a href="https://developers.openai.com/api/docs/guides/text-to-speech">OpenAI’s speech guide</a> recommends <code>gpt-realtime-2.1-mini</code> via Realtime and says it is not supported on the Speech endpoint. In a <a href="https://developers.openai.com/api/docs/guides/realtime-conversations">Realtime conversation</a>, audio arrives in chunks. Check that the response completed before converting the collected output to an MP3 and exposing it to the next step.</p>
+      <p>If you only need a file, compare that adapter with an already-approved provider that can emit MP3 directly. For example, the <a href="https://docs.cloud.google.com/text-to-speech/docs/samples/tts-quickstart">Google Cloud Text-to-Speech quickstart</a> shows the MP3 encoding option. Confirm voice, language, data policy, and pricing independently; matching a file extension does not make providers interchangeable.</p>
+    </section>
+    <section class="panel" aria-labelledby="checks">
+      <h2 id="checks">Three checks before switching a batch job</h2>
+      <ol>
+        <li><strong>Find the dependency:</strong> check workflow nodes, SDK wrappers, model aliases, and raw HTTP configurations. Search for the endpoint and model names. Do not share keys or configuration exports.</li>
+        <li><strong>Play the complete output:</strong> verify the new file decodes and plays in the same downstream player. Listen to examples with difficult names, and compare complete duration rather than checking only HTTP success.</li>
+        <li><strong>Repeat an interrupted job:</strong> interrupt one synthetic test after uploading the file, then retry the same job. Expect one playable file and one index record. Do not blindly resend a notification when its delivery is uncertain.</li>
+      </ol>
+      <p><a href="../">See a sample API migration review</a> for an example of how to turn findings into priorities and tests. The check above is general guidance, not a test of your deployment.</p>
+    </section>
+  </main>
+</body>
+</html>
+<!-- This guide covers the provider-announced model shutdown rather than the entire speech endpoint. -->
