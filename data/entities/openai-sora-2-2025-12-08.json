@@ -1,0 +1,50 @@
+{
+  "id": "apidep_entity_810130",
+  "slug": "openai-sora-2-2025-12-08",
+  "canonical_name": "sora-2-2025-12-08",
+  "aliases": [],
+  "provider": "OpenAI",
+  "provider_id": null,
+  "category": "ai_api",
+  "record_unit": "model_api",
+  "status": "removed",
+  "deprecation_stage": "removed",
+  "deadline_status": "passed_removed",
+  "still_usable": "no",
+  "still_usable_note": "Listed under past deprecations for the standard OpenAI API; dedicated access may differ.",
+  "action_required": "migrate",
+  "impact_level": "high",
+  "production_risk": "high",
+  "freshness_status": "fresh",
+  "summary": "OpenAI lists sora-2-2025-12-08 in its past API deprecations, with a shutdown date of 2026-09-24 and notice date 2026-03-24. Scope: standard OpenAI API.",
+  "current_state": "OpenAI lists sora-2-2025-12-08 in its past API deprecations, with a shutdown date of 2026-09-24 and notice date 2026-03-24. Scope: standard OpenAI API.",
+  "affected_surface": [
+    "model"
+  ],
+  "affected_users": [
+    "developers",
+    "api_integrators"
+  ],
+  "official_url": "https://developers.openai.com/api/docs/deprecations.md",
+  "docs_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_url": "https://developers.openai.com/api/docs/deprecations",
+  "replacement": null,
+  "replacement_type": "unknown",
+  "replacement_url": null,
+  "source_status": "official",
+  "confidence": "high",
+  "announced_at": "2026-03-24",
+  "deprecated_at": "2026-03-24",
+  "sunset_at": "2026-09-24",
+  "last_supported_at": null,
+  "removal_effective_at": "2026-09-24",
+  "migration_deadline_at": "2026-09-24",
+  "first_seen_at": "2026-12-17",
+  "last_checked_at": "2026-12-17",
+  "next_check_recommended_at": null,
+  "known_unknowns": [
+    "Consult the linked official document for replacement guidance and dedicated capacity."
+  ],
+  "related_records": [],
+  "notes": "Parsed from OpenAI past deprecations model row."
+}

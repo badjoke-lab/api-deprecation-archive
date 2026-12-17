@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "21ca6b8a9f2d32f1fceab4f3a05094aeac5da1bfc36be6c94c6b160c91cace37",
+  "native_data_revision": "297018a3084594379a4cf54747eeb1d9a2e8a5b2e8fd15ac9e39469f9581bbc2",
   "object_type": "record_index",
-  "record_count": 72,
+  "record_count": 75,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -728,6 +728,39 @@
       "native_record_id": "apidep_entity_810127",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "openai-sora-2",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810129",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-sora-2-2025-10-06/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-sora-2-2025-10-06.json",
+      "name": "sora-2-2025-10-06",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-sora-2-2025-10-06.json",
+      "native_record_id": "apidep_entity_810129",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-sora-2-2025-10-06",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810130",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-sora-2-2025-12-08/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-sora-2-2025-12-08.json",
+      "name": "sora-2-2025-12-08",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-sora-2-2025-12-08.json",
+      "native_record_id": "apidep_entity_810130",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-sora-2-2025-12-08",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810128",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-sora-2-pro/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-sora-2-pro.json",
+      "name": "sora-2-pro",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-sora-2-pro.json",
+      "native_record_id": "apidep_entity_810128",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-sora-2-pro",
       "status": "removed"
     },
     {
