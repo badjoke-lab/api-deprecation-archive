@@ -1,0 +1,133 @@
+{
+  "canonical_only": true,
+  "data_revision": "4a0c08054bbe13a4a752ce7e06a11e30ffa238997909dd4ebdff969d93251ee8",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "api_integrators"
+    ],
+    "aliases": [],
+    "announced_at": "2026-04-22",
+    "canonical_name": "ft-o4-mini-2025-04-16",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "OpenAI lists ft-o4-mini-2025-04-16 in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+    "deadline_status": "passed_removed",
+    "deprecated_at": "2026-04-22",
+    "deprecation_stage": "removed",
+    "docs_url": "https://developers.openai.com/api/docs/deprecations",
+    "first_seen_at": "2026-12-17",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_810120",
+    "impact_level": "high",
+    "known_unknowns": [
+      "Dedicated capacity may differ."
+    ],
+    "last_checked_at": "2026-12-17",
+    "last_supported_at": null,
+    "migration_deadline_at": "2026-10-23",
+    "migration_url": "https://developers.openai.com/api/docs/deprecations",
+    "next_check_recommended_at": null,
+    "notes": "Parsed from OpenAI past deprecations model row.",
+    "official_url": "https://developers.openai.com/api/docs/deprecations.md",
+    "production_risk": "high",
+    "provider": "OpenAI",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": "2026-10-23",
+    "replacement": "gpt-5.6-terra",
+    "replacement_type": "official",
+    "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+    "slug": "openai-ft-o4-mini-2025-04-16",
+    "source_status": "official",
+    "status": "removed",
+    "still_usable": "no",
+    "still_usable_note": "Listed under past deprecations for the standard OpenAI API; dedicated access may differ.",
+    "summary": "OpenAI lists ft-o4-mini-2025-04-16 in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+    "sunset_at": "2026-10-23"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "ft-o4-mini-2025-04-16"
+      ],
+      "confidence": "high",
+      "date": "2026-10-23",
+      "deadline": "2026-10-23",
+      "entity_id": "apidep_entity_810120",
+      "evidence_ids": [
+        "apidep_evidence_900041"
+      ],
+      "id": "apidep_event_900041",
+      "impact_level": "high",
+      "migration_path": "Evaluate migration to gpt-5.6-terra.",
+      "notes": "Official past deprecations table.",
+      "production_risk": "high",
+      "removal_date": "2026-10-23",
+      "replacement": "gpt-5.6-terra",
+      "replacement_type": "official",
+      "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+      "summary": "OpenAI lists ft-o4-mini-2025-04-16 in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+      "title": "ft-o4-mini-2025-04-16 standard API shutdown",
+      "type": "api_removed",
+      "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "removal",
+      "entity_id": "apidep_entity_810120",
+      "event_id": "apidep_event_900041",
+      "id": "apidep_evidence_900041",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-17",
+      "notes": "Exact official past deprecations table row.",
+      "published_at": null,
+      "publisher": "OpenAI",
+      "quote_or_summary": "| **Oct 23, 2026**                                                                             | `ft-o4-mini-2025-04-16`                                                                                                                                                                               | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |",
+      "reliability": "high",
+      "title": "OpenAI API deprecations",
+      "type": "official_docs",
+      "url": "https://developers.openai.com/api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_removed"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": true,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/openai-ft-o4-mini-2025-04-16.json",
+    "event_files": [
+      "data/events/openai-ft-o4-mini-2025-04-16-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/openai-ft-o4-mini-2025-04-16-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/openai-ft-o4-mini-2025-04-16/",
+    "machine": "/data/machine/records/openai-ft-o4-mini-2025-04-16.json"
+  }
+}

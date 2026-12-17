@@ -1,0 +1,108 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_removed",
+      "deprecation_stage": "removed",
+      "replacement": "gpt-5.6-terra",
+      "replacement_type": "official",
+      "status": "removed",
+      "still_usable": "no"
+    },
+    "status": "removed"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "o4-mini-2025-04-16",
+          "o4-mini"
+        ],
+        "confidence": "high",
+        "date": "2026-10-23",
+        "deadline": "2026-10-23",
+        "entity_id": "apidep_entity_810121",
+        "evidence_ids": [
+          "apidep_evidence_900042"
+        ],
+        "id": "apidep_event_900042",
+        "impact_level": "high",
+        "migration_path": "Evaluate migration to gpt-5.6-terra.",
+        "notes": "Official past deprecations table.",
+        "production_risk": "high",
+        "removal_date": "2026-10-23",
+        "replacement": "gpt-5.6-terra",
+        "replacement_type": "official",
+        "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+        "summary": "OpenAI lists o4-mini-2025-04-16, o4-mini in its past API deprecations, with a shutdown date of 2026-10-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+        "title": "o4-mini standard API shutdown",
+        "type": "api_removed",
+        "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "removal",
+        "entity_id": "apidep_entity_810121",
+        "event_id": "apidep_event_900042",
+        "id": "apidep_evidence_900042",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-17",
+        "notes": "Exact official past deprecations table row.",
+        "published_at": null,
+        "publisher": "OpenAI",
+        "quote_or_summary": "| **Oct 23, 2026**                                                                             | `o4-mini-2025-04-16`, `o4-mini`                                                                                                                                                                       | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |",
+        "reliability": "high",
+        "title": "OpenAI API deprecations",
+        "type": "official_docs",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810121",
+  "identity": {
+    "aliases": [
+      "o4-mini-2025-04-16"
+    ],
+    "name": "o4-mini"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-o4-mini.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_810121",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "openai-o4-mini"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/openai-o4-mini/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/openai-o4-mini.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-o4-mini.json"
+  },
+  "verification": {
+    "data_revision": "4a0c08054bbe13a4a752ce7e06a11e30ffa238997909dd4ebdff969d93251ee8",
+    "last_verified_at": "2026-12-17"
+  }
+}
