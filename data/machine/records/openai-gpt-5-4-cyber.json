@@ -1,0 +1,133 @@
+{
+  "canonical_only": true,
+  "data_revision": "a1ab88e333865f819e7c031a5a557733d02d6aa00ca608564f3aa516421fe423",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "api_integrators"
+    ],
+    "aliases": [],
+    "announced_at": "2026-09-11",
+    "canonical_name": "gpt-5.4-cyber",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "OpenAI lists gpt-5.4-cyber in its past API deprecations, with a shutdown date of 2026-10-01 and notice date 2026-09-11. Scope: standard OpenAI API.",
+    "deadline_status": "passed_removed",
+    "deprecated_at": "2026-09-11",
+    "deprecation_stage": "removed",
+    "docs_url": "https://developers.openai.com/api/docs/deprecations",
+    "first_seen_at": "2026-12-17",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_810122",
+    "impact_level": "high",
+    "known_unknowns": [
+      "Consult the linked official document for replacement guidance and dedicated capacity."
+    ],
+    "last_checked_at": "2026-12-17",
+    "last_supported_at": null,
+    "migration_deadline_at": "2026-10-01",
+    "migration_url": "https://developers.openai.com/api/docs/deprecations",
+    "next_check_recommended_at": null,
+    "notes": "Parsed from OpenAI past deprecations model row.",
+    "official_url": "https://developers.openai.com/api/docs/deprecations.md",
+    "production_risk": "high",
+    "provider": "OpenAI",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": "2026-10-01",
+    "replacement": null,
+    "replacement_type": "unknown",
+    "replacement_url": null,
+    "slug": "openai-gpt-5-4-cyber",
+    "source_status": "official",
+    "status": "removed",
+    "still_usable": "no",
+    "still_usable_note": "Listed under past deprecations for the standard OpenAI API; dedicated access may differ.",
+    "summary": "OpenAI lists gpt-5.4-cyber in its past API deprecations, with a shutdown date of 2026-10-01 and notice date 2026-09-11. Scope: standard OpenAI API.",
+    "sunset_at": "2026-10-01"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "gpt-5.4-cyber"
+      ],
+      "confidence": "high",
+      "date": "2026-10-01",
+      "deadline": "2026-10-01",
+      "entity_id": "apidep_entity_810122",
+      "evidence_ids": [
+        "apidep_evidence_900043"
+      ],
+      "id": "apidep_event_900043",
+      "impact_level": "high",
+      "migration_path": "Consult the official migration documentation.",
+      "notes": "Official past deprecations table.",
+      "production_risk": "high",
+      "removal_date": "2026-10-01",
+      "replacement": null,
+      "replacement_type": "unknown",
+      "replacement_url": null,
+      "summary": "OpenAI lists gpt-5.4-cyber in its past API deprecations, with a shutdown date of 2026-10-01 and notice date 2026-09-11. Scope: standard OpenAI API.",
+      "title": "gpt-5.4-cyber standard API shutdown",
+      "type": "api_removed",
+      "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "removal",
+      "entity_id": "apidep_entity_810122",
+      "event_id": "apidep_event_900043",
+      "id": "apidep_evidence_900043",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-17",
+      "notes": "Exact official past deprecations table row.",
+      "published_at": null,
+      "publisher": "OpenAI",
+      "quote_or_summary": "| **Oct 1, 2026**                                                                              | <a id=\"2026-09-11-gpt-54-cyber\"></a>`gpt-5.4-cyber`                                                                                                                                             | The most capable cyber model available to you.                                                        | Sep 11, 2026 |",
+      "reliability": "high",
+      "title": "OpenAI API deprecations",
+      "type": "official_docs",
+      "url": "https://developers.openai.com/api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_removed"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": true,
+    "replacement_recorded": false
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/openai-gpt-5-4-cyber.json",
+    "event_files": [
+      "data/events/openai-gpt-5-4-cyber-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/openai-gpt-5-4-cyber-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/openai-gpt-5-4-cyber/",
+    "machine": "/data/machine/records/openai-gpt-5-4-cyber.json"
+  }
+}

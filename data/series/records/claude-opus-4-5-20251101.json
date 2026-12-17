@@ -102,7 +102,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-opus-4-5-20251101.json"
   },
   "verification": {
-    "data_revision": "4a0c08054bbe13a4a752ce7e06a11e30ffa238997909dd4ebdff969d93251ee8",
+    "data_revision": "a1ab88e333865f819e7c031a5a557733d02d6aa00ca608564f3aa516421fe423",
     "last_verified_at": "2026-12-06"
   }
 }
