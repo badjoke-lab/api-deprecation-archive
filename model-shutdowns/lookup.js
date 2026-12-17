@@ -9,5 +9,5 @@ function render(){
   result.textContent=found.size+' listed model IDs shown.'+(missing.length?' '+missing.length+' not in this selection; check the official schedule.':'');
 }
 f.addEventListener('submit',e=>{e.preventDefault();render()});
-f.addEventListener('reset',()=>queueMicrotask(render));
+f.addEventListener('reset',()=>setTimeout(render, 0));
 f.hidden=false;render();
