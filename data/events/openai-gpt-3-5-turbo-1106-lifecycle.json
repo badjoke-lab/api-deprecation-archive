@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900047",
+  "entity_id": "apidep_entity_810126",
+  "type": "api_removed",
+  "date": "2026-09-28",
+  "title": "gpt-3.5-turbo-1106 standard API shutdown",
+  "summary": "OpenAI lists gpt-3.5-turbo-1106 in its past API deprecations, with a shutdown date of 2026-09-28 and notice date 2025-09-26. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "gpt-3.5-turbo-1106"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-09-28",
+  "removal_date": "2026-09-28",
+  "replacement": "gpt-5.6-terra",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_path": "Evaluate migration to gpt-5.6-terra.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900047"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}
