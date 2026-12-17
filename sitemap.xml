@@ -68,4 +68,5 @@
   <url><loc>https://api-deprecation-archive.pages.dev/apis/openai-gpt-image-1-mini/</loc></url>
   <url><loc>https://api-deprecation-archive.pages.dev/migration-review/</loc></url>
   <url><loc>https://api-deprecation-archive.pages.dev/migration-review/openai-tts-1/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://api-deprecation-archive.pages.dev/model-shutdowns/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
