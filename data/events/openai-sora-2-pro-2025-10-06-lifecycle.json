@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900052",
+  "entity_id": "apidep_entity_810131",
+  "type": "api_removed",
+  "date": "2026-09-24",
+  "title": "sora-2-pro-2025-10-06 standard API shutdown",
+  "summary": "OpenAI lists sora-2-pro-2025-10-06 in its past API deprecations, with a shutdown date of 2026-09-24 and notice date 2026-03-24. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "sora-2-pro-2025-10-06"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-09-24",
+  "removal_date": "2026-09-24",
+  "replacement": null,
+  "replacement_type": "unknown",
+  "replacement_url": null,
+  "migration_path": "Consult the official migration documentation.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900052"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}

@@ -1,9 +1,9 @@
 API Deprecation Archive canonical migration-history registry
 Canonical only: true
-Entities: 75
-Events: 76
-Evidence: 78
-Data revision: 297018a3084594379a4cf54747eeb1d9a2e8a5b2e8fd15ac9e39469f9581bbc2
+Entities: 78
+Events: 79
+Evidence: 81
+Data revision: b1b01f309b93f9202ff6d9cb664660a1db4e4f3f0d8394804af68f3787dc1e23
 Manifest: /data/machine/manifest.json
 Record index: /data/machine/index.json
 Per-API dossier: /data/machine/records/{slug}.json

@@ -101,7 +101,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-sonnet-4-20250514.json"
   },
   "verification": {
-    "data_revision": "297018a3084594379a4cf54747eeb1d9a2e8a5b2e8fd15ac9e39469f9581bbc2",
+    "data_revision": "b1b01f309b93f9202ff6d9cb664660a1db4e4f3f0d8394804af68f3787dc1e23",
     "last_verified_at": "2026-12-14"
   }
 }
