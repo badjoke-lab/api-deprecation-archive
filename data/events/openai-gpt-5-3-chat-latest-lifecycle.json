@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900054",
+  "entity_id": "apidep_entity_810133",
+  "type": "api_removed",
+  "date": "2026-08-10",
+  "title": "gpt-5.3-chat-latest standard API shutdown",
+  "summary": "OpenAI lists gpt-5.3-chat-latest in its past API deprecations, with a shutdown date of 2026-08-10 and notice date 2026-05-08. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "gpt-5.3-chat-latest"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-08-10",
+  "removal_date": "2026-08-10",
+  "replacement": "gpt-5.6-sol",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_path": "Evaluate migration to gpt-5.6-sol.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900054"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}
