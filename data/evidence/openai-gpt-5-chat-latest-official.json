@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900058",
+  "entity_id": "apidep_entity_810137",
+  "event_id": "apidep_event_900058",
+  "type": "official_docs",
+  "url": "https://developers.openai.com/api/docs/deprecations.md",
+  "title": "OpenAI API deprecations",
+  "publisher": "OpenAI",
+  "published_at": null,
+  "archived_url": null,
+  "quote_or_summary": "| **Jul 23, 2026**                                                                             | `gpt-5-chat-latest`                                                                                                                                                                                   | `gpt-5.6-sol`                                                                                         | Apr 22, 2026 |",
+  "reliability": "high",
+  "claim_scope": "removal",
+  "last_checked_at": "2026-12-18",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Exact official past deprecations table row."
+}
