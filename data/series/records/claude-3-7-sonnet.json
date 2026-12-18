@@ -101,7 +101,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/claude-3-7-sonnet.json"
   },
   "verification": {
-    "data_revision": "f1c2ca580de7ffa90c18e21c26ebcd4f2ac9622c06c475312e2f03016ed4082a",
+    "data_revision": "28b6c96932cdedd9bd0c55fda97e73f0af4cace427939bb693723a0136b09082",
     "last_verified_at": "2026-12-04"
   }
 }
