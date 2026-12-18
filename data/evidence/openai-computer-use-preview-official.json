@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900055",
+  "entity_id": "apidep_entity_810134",
+  "event_id": "apidep_event_900055",
+  "type": "official_docs",
+  "url": "https://developers.openai.com/api/docs/deprecations.md",
+  "title": "OpenAI API deprecations",
+  "publisher": "OpenAI",
+  "published_at": null,
+  "archived_url": null,
+  "quote_or_summary": "| **Jul 23, 2026**                                                                             | <a id=\"2026-04-22-legacy-gpt-model-snapshots-july-2026-shutdown\"></a>`computer-use-preview-2025-03-11`, `computer-use-preview`                                                                  | `gpt-5.6-terra`                                                                                       | Apr 22, 2026 |",
+  "reliability": "high",
+  "claim_scope": "removal",
+  "last_checked_at": "2026-12-18",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Exact official past deprecations table row."
+}
