@@ -1,6 +1,6 @@
 {
   "canonical_only": true,
-  "data_revision": "b1b01f309b93f9202ff6d9cb664660a1db4e4f3f0d8394804af68f3787dc1e23",
+  "data_revision": "0d9e55d8ad5baf89f7b9489db2ff73314a33d515d0693d9f233d7636b290f43b",
   "data_safety": {
     "ai_generated_facts_included": false,
     "canonical_directories_only": true,
@@ -18,14 +18,14 @@
     "version": "/version.json"
   },
   "record_counts": {
-    "entities": 78,
-    "events": 79,
-    "evidence": 81
+    "entities": 81,
+    "events": 82,
+    "evidence": 84
   },
   "record_level": {
     "enabled": true,
     "human_route_template": "/apis/{slug}/",
-    "record_count": 78,
+    "record_count": 81,
     "route_template": "/data/machine/records/{slug}.json"
   },
   "registry_type": "developer_api_migration_history",
