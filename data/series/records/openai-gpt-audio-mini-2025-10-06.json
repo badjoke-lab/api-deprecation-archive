@@ -1,0 +1,105 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_removed",
+      "deprecation_stage": "removed",
+      "replacement": "gpt-audio-1.5",
+      "replacement_type": "official",
+      "status": "removed",
+      "still_usable": "no"
+    },
+    "status": "removed"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "gpt-audio-mini-2025-10-06"
+        ],
+        "confidence": "high",
+        "date": "2026-07-23",
+        "deadline": "2026-07-23",
+        "entity_id": "apidep_entity_810143",
+        "evidence_ids": [
+          "apidep_evidence_900064"
+        ],
+        "id": "apidep_event_900064",
+        "impact_level": "high",
+        "migration_path": "Evaluate migration to gpt-audio-1.5.",
+        "notes": "Official past deprecations table.",
+        "production_risk": "high",
+        "removal_date": "2026-07-23",
+        "replacement": "gpt-audio-1.5",
+        "replacement_type": "official",
+        "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+        "summary": "OpenAI lists gpt-audio-mini-2025-10-06 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+        "title": "gpt-audio-mini-2025-10-06 standard API shutdown",
+        "type": "api_removed",
+        "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "removal",
+        "entity_id": "apidep_entity_810143",
+        "event_id": "apidep_event_900064",
+        "id": "apidep_evidence_900064",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-19",
+        "notes": "Exact official past deprecations table row.",
+        "published_at": null,
+        "publisher": "OpenAI",
+        "quote_or_summary": "| **Jul 23, 2026**                                                                             | `gpt-audio-mini-2025-10-06`                                                                                                                                                                           | `gpt-audio-1.5`                                                                                       | Apr 22, 2026 |",
+        "reliability": "high",
+        "title": "OpenAI API deprecations",
+        "type": "official_docs",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810143",
+  "identity": {
+    "aliases": [],
+    "name": "gpt-audio-mini-2025-10-06"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-audio-mini-2025-10-06.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_810143",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "openai-gpt-audio-mini-2025-10-06"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-audio-mini-2025-10-06/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-audio-mini-2025-10-06.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-audio-mini-2025-10-06.json"
+  },
+  "verification": {
+    "data_revision": "32a430a89254b92d04a0b88bf6277743a972a69de7cbe25fbeebbf9aedfd31f9",
+    "last_verified_at": "2026-12-19"
+  }
+}

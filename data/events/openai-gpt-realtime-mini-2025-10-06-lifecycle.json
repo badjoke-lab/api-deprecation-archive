@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900065",
+  "entity_id": "apidep_entity_810144",
+  "type": "api_removed",
+  "date": "2026-07-23",
+  "title": "gpt-realtime-mini-2025-10-06 standard API shutdown",
+  "summary": "OpenAI lists gpt-realtime-mini-2025-10-06 in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "gpt-realtime-mini-2025-10-06"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-07-23",
+  "removal_date": "2026-07-23",
+  "replacement": "gpt-realtime-2.1-mini",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_path": "Evaluate migration to gpt-realtime-2.1-mini.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900065"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}

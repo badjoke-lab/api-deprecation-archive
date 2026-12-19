@@ -1,6 +1,6 @@
 {
   "canonical_only": true,
-  "data_revision": "28b6c96932cdedd9bd0c55fda97e73f0af4cace427939bb693723a0136b09082",
+  "data_revision": "32a430a89254b92d04a0b88bf6277743a972a69de7cbe25fbeebbf9aedfd31f9",
   "data_safety": {
     "ai_generated_facts_included": false,
     "canonical_directories_only": true,
@@ -8,7 +8,7 @@
     "unknown_values_preserved": true,
     "unreviewed_candidates_included": false
   },
-  "last_checked_at": "2026-12-18",
+  "last_checked_at": "2026-12-19",
   "project_id": "api-deprecation-archive",
   "public_files": {
     "ai": "/ai.txt",
@@ -18,14 +18,14 @@
     "version": "/version.json"
   },
   "record_counts": {
-    "entities": 87,
-    "events": 88,
-    "evidence": 90
+    "entities": 90,
+    "events": 91,
+    "evidence": 93
   },
   "record_level": {
     "enabled": true,
     "human_route_template": "/apis/{slug}/",
-    "record_count": 87,
+    "record_count": 90,
     "route_template": "/data/machine/records/{slug}.json"
   },
   "registry_type": "developer_api_migration_history",
