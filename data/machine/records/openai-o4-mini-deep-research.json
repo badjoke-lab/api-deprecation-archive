@@ -1,0 +1,136 @@
+{
+  "canonical_only": true,
+  "data_revision": "0554825a4cf8db5aa9d2ea53ea27b73b3f7760c37767b246833c77d7d690a16c",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "api_integrators"
+    ],
+    "aliases": [
+      "o4-mini-deep-research-2025-06-26"
+    ],
+    "announced_at": "2026-04-22",
+    "canonical_name": "o4-mini-deep-research",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "OpenAI lists o4-mini-deep-research-2025-06-26, o4-mini-deep-research in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+    "deadline_status": "passed_removed",
+    "deprecated_at": "2026-04-22",
+    "deprecation_stage": "removed",
+    "docs_url": "https://developers.openai.com/api/docs/deprecations",
+    "first_seen_at": "2026-12-19",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_810146",
+    "impact_level": "high",
+    "known_unknowns": [
+      "Dedicated capacity may differ."
+    ],
+    "last_checked_at": "2026-12-19",
+    "last_supported_at": null,
+    "migration_deadline_at": "2026-07-23",
+    "migration_url": "https://developers.openai.com/api/docs/deprecations",
+    "next_check_recommended_at": null,
+    "notes": "Parsed from OpenAI past deprecations model row.",
+    "official_url": "https://developers.openai.com/api/docs/deprecations.md",
+    "production_risk": "high",
+    "provider": "OpenAI",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": "2026-07-23",
+    "replacement": "gpt-5.6-sol",
+    "replacement_type": "official",
+    "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+    "slug": "openai-o4-mini-deep-research",
+    "source_status": "official",
+    "status": "removed",
+    "still_usable": "no",
+    "still_usable_note": "Listed under past deprecations for the standard OpenAI API; dedicated access may differ.",
+    "summary": "OpenAI lists o4-mini-deep-research-2025-06-26, o4-mini-deep-research in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+    "sunset_at": "2026-07-23"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "o4-mini-deep-research-2025-06-26",
+        "o4-mini-deep-research"
+      ],
+      "confidence": "high",
+      "date": "2026-07-23",
+      "deadline": "2026-07-23",
+      "entity_id": "apidep_entity_810146",
+      "evidence_ids": [
+        "apidep_evidence_900067"
+      ],
+      "id": "apidep_event_900067",
+      "impact_level": "high",
+      "migration_path": "Evaluate migration to gpt-5.6-sol.",
+      "notes": "Official past deprecations table.",
+      "production_risk": "high",
+      "removal_date": "2026-07-23",
+      "replacement": "gpt-5.6-sol",
+      "replacement_type": "official",
+      "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+      "summary": "OpenAI lists o4-mini-deep-research-2025-06-26, o4-mini-deep-research in its past API deprecations, with a shutdown date of 2026-07-23 and notice date 2026-04-22. Scope: standard OpenAI API.",
+      "title": "o4-mini-deep-research standard API shutdown",
+      "type": "api_removed",
+      "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "removal",
+      "entity_id": "apidep_entity_810146",
+      "event_id": "apidep_event_900067",
+      "id": "apidep_evidence_900067",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-19",
+      "notes": "Exact official past deprecations table row.",
+      "published_at": null,
+      "publisher": "OpenAI",
+      "quote_or_summary": "| **Jul 23, 2026**                                                                             | `o4-mini-deep-research-2025-06-26`, `o4-mini-deep-research`                                                                                                                                           | `gpt-5.6-sol`                                                                                         | Apr 22, 2026 |",
+      "reliability": "high",
+      "title": "OpenAI API deprecations",
+      "type": "official_docs",
+      "url": "https://developers.openai.com/api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_removed"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": true,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/openai-o4-mini-deep-research.json",
+    "event_files": [
+      "data/events/openai-o4-mini-deep-research-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/openai-o4-mini-deep-research-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/openai-o4-mini-deep-research/",
+    "machine": "/data/machine/records/openai-o4-mini-deep-research.json"
+  }
+}

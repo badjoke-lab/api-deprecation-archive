@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "32a430a89254b92d04a0b88bf6277743a972a69de7cbe25fbeebbf9aedfd31f9",
+  "native_data_revision": "0554825a4cf8db5aa9d2ea53ea27b73b3f7760c37767b246833c77d7d690a16c",
   "object_type": "record_index",
-  "record_count": 90,
+  "record_count": 93,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -478,6 +478,17 @@
       "status": "active"
     },
     {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810148",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-dall-e-2/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-dall-e-2.json",
+      "name": "dall-e-2",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-dall-e-2.json",
+      "native_record_id": "apidep_entity_810148",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-dall-e-2",
+      "status": "removed"
+    },
+    {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810125",
       "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-davinci-002/",
       "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-davinci-002.json",
@@ -676,6 +687,17 @@
       "status": "removed"
     },
     {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810147",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-5-2-codex/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-5-2-codex.json",
+      "name": "gpt-5.2-codex",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-5-2-codex.json",
+      "native_record_id": "apidep_entity_810147",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-5-2-codex",
+      "status": "removed"
+    },
+    {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810133",
       "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-5-3-chat-latest/",
       "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-5-3-chat-latest.json",
@@ -860,6 +882,17 @@
       "native_record_id": "apidep_entity_810121",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "openai-o4-mini",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810146",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-o4-mini-deep-research/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-o4-mini-deep-research.json",
+      "name": "o4-mini-deep-research",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-o4-mini-deep-research.json",
+      "native_record_id": "apidep_entity_810146",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-o4-mini-deep-research",
       "status": "removed"
     },
     {

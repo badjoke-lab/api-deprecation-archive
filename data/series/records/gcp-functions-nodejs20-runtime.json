@@ -146,7 +146,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/gcp-functions-nodejs20-runtime.json"
   },
   "verification": {
-    "data_revision": "32a430a89254b92d04a0b88bf6277743a972a69de7cbe25fbeebbf9aedfd31f9",
+    "data_revision": "0554825a4cf8db5aa9d2ea53ea27b73b3f7760c37767b246833c77d7d690a16c",
     "last_verified_at": "2026-12-14"
   }
 }
