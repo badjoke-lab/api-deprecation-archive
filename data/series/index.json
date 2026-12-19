@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "28b6c96932cdedd9bd0c55fda97e73f0af4cace427939bb693723a0136b09082",
+  "native_data_revision": "32a430a89254b92d04a0b88bf6277743a972a69de7cbe25fbeebbf9aedfd31f9",
   "object_type": "record_index",
-  "record_count": 87,
+  "record_count": 90,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -753,6 +753,17 @@
       "status": "removed"
     },
     {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810143",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-audio-mini-2025-10-06/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-audio-mini-2025-10-06.json",
+      "name": "gpt-audio-mini-2025-10-06",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-audio-mini-2025-10-06.json",
+      "native_record_id": "apidep_entity_810143",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-audio-mini-2025-10-06",
+      "status": "removed"
+    },
+    {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810117",
       "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-image-1/",
       "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-image-1.json",
@@ -786,6 +797,17 @@
       "status": "removed"
     },
     {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810144",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-realtime-mini-2025-10-06/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-realtime-mini-2025-10-06.json",
+      "name": "gpt-realtime-mini-2025-10-06",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-realtime-mini-2025-10-06.json",
+      "native_record_id": "apidep_entity_810144",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-realtime-mini-2025-10-06",
+      "status": "removed"
+    },
+    {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810118",
       "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-o1-pro/",
       "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-o1-pro.json",
@@ -794,6 +816,17 @@
       "native_record_id": "apidep_entity_810118",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "openai-o1-pro",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810145",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-o3-deep-research/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-o3-deep-research.json",
+      "name": "o3-deep-research",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-o3-deep-research.json",
+      "native_record_id": "apidep_entity_810145",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-o3-deep-research",
       "status": "removed"
     },
     {
