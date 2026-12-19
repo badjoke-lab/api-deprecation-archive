@@ -23,14 +23,14 @@
   },
   "object_type": "registry_descriptor",
   "record_counts": {
-    "events": 91,
-    "evidence": 93,
+    "events": 94,
+    "evidence": 96,
     "native": {
-      "entities": 90,
-      "events": 91,
-      "evidence": 93
+      "entities": 93,
+      "events": 94,
+      "evidence": 96
     },
-    "primary_records": 90
+    "primary_records": 93
   },
   "record_types": [
     {
@@ -59,7 +59,7 @@
   },
   "series_schema_version": "1.0.0",
   "verification": {
-    "data_revision": "32a430a89254b92d04a0b88bf6277743a972a69de7cbe25fbeebbf9aedfd31f9",
+    "data_revision": "0554825a4cf8db5aa9d2ea53ea27b73b3f7760c37767b246833c77d7d690a16c",
     "last_verified_at": "2026-12-19"
   }
 }

@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900069",
+  "entity_id": "apidep_entity_810148",
+  "type": "api_removed",
+  "date": "2026-05-12",
+  "title": "dall-e-2 standard API shutdown",
+  "summary": "OpenAI lists dall-e-2 in its past API deprecations, with a shutdown date of 2026-05-12 and notice date 2025-11-14. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "dall-e-2"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2026-05-12",
+  "removal_date": "2026-05-12",
+  "replacement": null,
+  "replacement_type": "unknown",
+  "replacement_url": null,
+  "migration_path": "Consult the official migration documentation.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900069"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}
