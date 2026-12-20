@@ -1,0 +1,133 @@
+{
+  "canonical_only": true,
+  "data_revision": "5cb82c1ad044a9246a655bd21f92d35ff0f2471ca124e18b7d0ba0e49548d682",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "api_integrators"
+    ],
+    "aliases": [],
+    "announced_at": "2025-11-18",
+    "canonical_name": "chatgpt-4o-latest",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "OpenAI lists chatgpt-4o-latest in its past API deprecations, with a shutdown date of 2026-02-17 and notice date 2025-11-18. Scope: standard OpenAI API.",
+    "deadline_status": "passed_removed",
+    "deprecated_at": "2025-11-18",
+    "deprecation_stage": "removed",
+    "docs_url": "https://developers.openai.com/api/docs/deprecations",
+    "first_seen_at": "2026-12-20",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_810157",
+    "impact_level": "high",
+    "known_unknowns": [
+      "Dedicated capacity may differ."
+    ],
+    "last_checked_at": "2026-12-20",
+    "last_supported_at": null,
+    "migration_deadline_at": "2026-02-17",
+    "migration_url": "https://developers.openai.com/api/docs/deprecations",
+    "next_check_recommended_at": null,
+    "notes": "Parsed from OpenAI past deprecations model row.",
+    "official_url": "https://developers.openai.com/api/docs/deprecations.md",
+    "production_risk": "high",
+    "provider": "OpenAI",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": "2026-02-17",
+    "replacement": "gpt-5.1-chat-latest",
+    "replacement_type": "official",
+    "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+    "slug": "openai-chatgpt-4o-latest",
+    "source_status": "official",
+    "status": "removed",
+    "still_usable": "no",
+    "still_usable_note": "Listed under past deprecations for the standard OpenAI API; dedicated access may differ.",
+    "summary": "OpenAI lists chatgpt-4o-latest in its past API deprecations, with a shutdown date of 2026-02-17 and notice date 2025-11-18. Scope: standard OpenAI API.",
+    "sunset_at": "2026-02-17"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "chatgpt-4o-latest"
+      ],
+      "confidence": "high",
+      "date": "2026-02-17",
+      "deadline": "2026-02-17",
+      "entity_id": "apidep_entity_810157",
+      "evidence_ids": [
+        "apidep_evidence_900078"
+      ],
+      "id": "apidep_event_900078",
+      "impact_level": "high",
+      "migration_path": "Evaluate migration to gpt-5.1-chat-latest.",
+      "notes": "Official past deprecations table.",
+      "production_risk": "high",
+      "removal_date": "2026-02-17",
+      "replacement": "gpt-5.1-chat-latest",
+      "replacement_type": "official",
+      "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+      "summary": "OpenAI lists chatgpt-4o-latest in its past API deprecations, with a shutdown date of 2026-02-17 and notice date 2025-11-18. Scope: standard OpenAI API.",
+      "title": "chatgpt-4o-latest standard API shutdown",
+      "type": "api_removed",
+      "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "removal",
+      "entity_id": "apidep_entity_810157",
+      "event_id": "apidep_event_900078",
+      "id": "apidep_evidence_900078",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-20",
+      "notes": "Exact official past deprecations table row.",
+      "published_at": null,
+      "publisher": "OpenAI",
+      "quote_or_summary": "| **Feb 17, 2026**                                                                             | <a id=\"2025-11-18-chatgpt-4o-latest-snapshot\"></a>`chatgpt-4o-latest`                                                                                                                           | `gpt-5.1-chat-latest`                                                                                 | Nov 18, 2025 |",
+      "reliability": "high",
+      "title": "OpenAI API deprecations",
+      "type": "official_docs",
+      "url": "https://developers.openai.com/api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_removed"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": true,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/openai-chatgpt-4o-latest.json",
+    "event_files": [
+      "data/events/openai-chatgpt-4o-latest-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/openai-chatgpt-4o-latest-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/openai-chatgpt-4o-latest/",
+    "machine": "/data/machine/records/openai-chatgpt-4o-latest.json"
+  }
+}
