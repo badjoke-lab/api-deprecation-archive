@@ -1,0 +1,133 @@
+{
+  "canonical_only": true,
+  "data_revision": "45a3617e8948d7b0f75e58a3b6823948a9b911cf8ecbb0c4d570a7b9b3b9e0c0",
+  "entity": {
+    "action_required": "migrate",
+    "affected_surface": [
+      "model"
+    ],
+    "affected_users": [
+      "developers",
+      "api_integrators"
+    ],
+    "aliases": [],
+    "announced_at": "2025-04-28",
+    "canonical_name": "o1-preview",
+    "category": "ai_api",
+    "confidence": "high",
+    "current_state": "OpenAI lists o1-preview in its past API deprecations, with a shutdown date of 2025-07-28 and notice date 2025-04-28. Scope: standard OpenAI API.",
+    "deadline_status": "passed_removed",
+    "deprecated_at": "2025-04-28",
+    "deprecation_stage": "removed",
+    "docs_url": "https://developers.openai.com/api/docs/deprecations",
+    "first_seen_at": "2026-12-20",
+    "freshness_status": "fresh",
+    "id": "apidep_entity_810165",
+    "impact_level": "high",
+    "known_unknowns": [
+      "Dedicated capacity may differ."
+    ],
+    "last_checked_at": "2026-12-20",
+    "last_supported_at": null,
+    "migration_deadline_at": "2025-07-28",
+    "migration_url": "https://developers.openai.com/api/docs/deprecations",
+    "next_check_recommended_at": null,
+    "notes": "Parsed from OpenAI past deprecations model row.",
+    "official_url": "https://developers.openai.com/api/docs/deprecations.md",
+    "production_risk": "high",
+    "provider": "OpenAI",
+    "provider_id": null,
+    "record_unit": "model_api",
+    "related_records": [],
+    "removal_effective_at": "2025-07-28",
+    "replacement": "o3",
+    "replacement_type": "official",
+    "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+    "slug": "openai-o1-preview",
+    "source_status": "official",
+    "status": "removed",
+    "still_usable": "no",
+    "still_usable_note": "Listed under past deprecations for the standard OpenAI API; dedicated access may differ.",
+    "summary": "OpenAI lists o1-preview in its past API deprecations, with a shutdown date of 2025-07-28 and notice date 2025-04-28. Scope: standard OpenAI API.",
+    "sunset_at": "2025-07-28"
+  },
+  "events": [
+    {
+      "action_required": "migrate",
+      "affected_endpoints": [],
+      "affected_sdks": [],
+      "affected_surface": [
+        "model"
+      ],
+      "affected_versions": [
+        "o1-preview"
+      ],
+      "confidence": "high",
+      "date": "2025-07-28",
+      "deadline": "2025-07-28",
+      "entity_id": "apidep_entity_810165",
+      "evidence_ids": [
+        "apidep_evidence_900086"
+      ],
+      "id": "apidep_event_900086",
+      "impact_level": "high",
+      "migration_path": "Evaluate migration to o3.",
+      "notes": "Official past deprecations table.",
+      "production_risk": "high",
+      "removal_date": "2025-07-28",
+      "replacement": "o3",
+      "replacement_type": "official",
+      "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+      "summary": "OpenAI lists o1-preview in its past API deprecations, with a shutdown date of 2025-07-28 and notice date 2025-04-28. Scope: standard OpenAI API.",
+      "title": "o1-preview standard API shutdown",
+      "type": "api_removed",
+      "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+    }
+  ],
+  "evidence": [
+    {
+      "archived_url": null,
+      "claim_scope": "removal",
+      "entity_id": "apidep_entity_810165",
+      "event_id": "apidep_event_900086",
+      "id": "apidep_evidence_900086",
+      "is_official_domain": true,
+      "is_primary": true,
+      "last_checked_at": "2026-12-20",
+      "notes": "Exact official past deprecations table row.",
+      "published_at": null,
+      "publisher": "OpenAI",
+      "quote_or_summary": "| **Jul 28, 2025**                                                                             | <a id=\"2025-04-28-o1-preview-and-o1-mini\"></a>`o1-preview`                                                                                                                                      | `o3`                                                                                                  | Apr 28, 2025 |",
+      "reliability": "high",
+      "title": "OpenAI API deprecations",
+      "type": "official_docs",
+      "url": "https://developers.openai.com/api/docs/deprecations.md"
+    }
+  ],
+  "lifecycle_signals": {
+    "event_types": [
+      "api_removed"
+    ],
+    "migration_deadline_recorded": true,
+    "primary_evidence_count": 1,
+    "removal_effective_date_recorded": true,
+    "replacement_recorded": true
+  },
+  "project_id": "api-deprecation-archive",
+  "provenance": {
+    "display_manifest_used_as_authority": false,
+    "entity_file": "data/entities/openai-o1-preview.json",
+    "event_files": [
+      "data/events/openai-o1-preview-lifecycle.json"
+    ],
+    "evidence_files": [
+      "data/evidence/openai-o1-preview-official.json"
+    ]
+  },
+  "record_type": "api_lifecycle_dossier",
+  "schema_version": "1.0.0",
+  "urls": {
+    "human": "/apis/openai-o1-preview/",
+    "machine": "/data/machine/records/openai-o1-preview.json"
+  }
+}
