@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900090",
+  "entity_id": "apidep_entity_810169",
+  "type": "api_removed",
+  "date": "2023-03-23",
+  "title": "code-davinci-001 standard API shutdown",
+  "summary": "OpenAI lists code-davinci-001 in its past API deprecations, with a shutdown date of 2023-03-23 and notice date 2023-03-20. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "code-davinci-001"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2023-03-23",
+  "removal_date": "2023-03-23",
+  "replacement": "gpt-4o",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_path": "Evaluate migration to gpt-4o.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900090"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}
