@@ -1,0 +1,105 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_removed",
+      "deprecation_stage": "removed",
+      "replacement": "gpt-4.1",
+      "replacement_type": "official",
+      "status": "removed",
+      "still_usable": "no"
+    },
+    "status": "removed"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "gpt-4.5-preview"
+        ],
+        "confidence": "high",
+        "date": "2025-07-14",
+        "deadline": "2025-07-14",
+        "entity_id": "apidep_entity_810166",
+        "evidence_ids": [
+          "apidep_evidence_900087"
+        ],
+        "id": "apidep_event_900087",
+        "impact_level": "high",
+        "migration_path": "Evaluate migration to gpt-4.1.",
+        "notes": "Official past deprecations table.",
+        "production_risk": "high",
+        "removal_date": "2025-07-14",
+        "replacement": "gpt-4.1",
+        "replacement_type": "official",
+        "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+        "summary": "OpenAI lists gpt-4.5-preview in its past API deprecations, with a shutdown date of 2025-07-14 and notice date 2025-04-14. Scope: standard OpenAI API.",
+        "title": "gpt-4.5-preview standard API shutdown",
+        "type": "api_removed",
+        "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "removal",
+        "entity_id": "apidep_entity_810166",
+        "event_id": "apidep_event_900087",
+        "id": "apidep_evidence_900087",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-20",
+        "notes": "Exact official past deprecations table row.",
+        "published_at": null,
+        "publisher": "OpenAI",
+        "quote_or_summary": "| **Jul 14, 2025**                                                                             | <a id=\"2025-04-14-gpt-45-preview\"></a>`gpt-4.5-preview`                                                                                                                                         | `gpt-4.1`                                                                                             | Apr 14, 2025 |",
+        "reliability": "high",
+        "title": "OpenAI API deprecations",
+        "type": "official_docs",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810166",
+  "identity": {
+    "aliases": [],
+    "name": "gpt-4.5-preview"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-4-5-preview.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_810166",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "openai-gpt-4-5-preview"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-4-5-preview/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-4-5-preview.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-4-5-preview.json"
+  },
+  "verification": {
+    "data_revision": "45a3617e8948d7b0f75e58a3b6823948a9b911cf8ecbb0c4d570a7b9b3b9e0c0",
+    "last_verified_at": "2026-12-20"
+  }
+}

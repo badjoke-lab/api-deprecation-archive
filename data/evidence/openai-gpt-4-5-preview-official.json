@@ -1,0 +1,18 @@
+{
+  "id": "apidep_evidence_900087",
+  "entity_id": "apidep_entity_810166",
+  "event_id": "apidep_event_900087",
+  "type": "official_docs",
+  "url": "https://developers.openai.com/api/docs/deprecations.md",
+  "title": "OpenAI API deprecations",
+  "publisher": "OpenAI",
+  "published_at": null,
+  "archived_url": null,
+  "quote_or_summary": "| **Jul 14, 2025**                                                                             | <a id=\"2025-04-14-gpt-45-preview\"></a>`gpt-4.5-preview`                                                                                                                                         | `gpt-4.1`                                                                                             | Apr 14, 2025 |",
+  "reliability": "high",
+  "claim_scope": "removal",
+  "last_checked_at": "2026-12-20",
+  "is_primary": true,
+  "is_official_domain": true,
+  "notes": "Exact official past deprecations table row."
+}
