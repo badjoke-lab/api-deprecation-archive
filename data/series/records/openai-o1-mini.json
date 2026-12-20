@@ -1,0 +1,105 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_removed",
+      "deprecation_stage": "removed",
+      "replacement": "o4-mini",
+      "replacement_type": "official",
+      "status": "removed",
+      "still_usable": "no"
+    },
+    "status": "removed"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "o1-mini"
+        ],
+        "confidence": "high",
+        "date": "2025-10-27",
+        "deadline": "2025-10-27",
+        "entity_id": "apidep_entity_810162",
+        "evidence_ids": [
+          "apidep_evidence_900083"
+        ],
+        "id": "apidep_event_900083",
+        "impact_level": "high",
+        "migration_path": "Evaluate migration to o4-mini.",
+        "notes": "Official past deprecations table.",
+        "production_risk": "high",
+        "removal_date": "2025-10-27",
+        "replacement": "o4-mini",
+        "replacement_type": "official",
+        "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+        "summary": "OpenAI lists o1-mini in its past API deprecations, with a shutdown date of 2025-10-27 and notice date 2025-04-28. Scope: standard OpenAI API.",
+        "title": "o1-mini standard API shutdown",
+        "type": "api_removed",
+        "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "removal",
+        "entity_id": "apidep_entity_810162",
+        "event_id": "apidep_event_900083",
+        "id": "apidep_evidence_900083",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-20",
+        "notes": "Exact official past deprecations table row.",
+        "published_at": null,
+        "publisher": "OpenAI",
+        "quote_or_summary": "| **Oct 27, 2025**                                                                             | `o1-mini`                                                                                                                                                                                             | `o4-mini`                                                                                             | Apr 28, 2025 |",
+        "reliability": "high",
+        "title": "OpenAI API deprecations",
+        "type": "official_docs",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810162",
+  "identity": {
+    "aliases": [],
+    "name": "o1-mini"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-o1-mini.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_810162",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "openai-o1-mini"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/openai-o1-mini/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/openai-o1-mini.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-o1-mini.json"
+  },
+  "verification": {
+    "data_revision": "e82137c01a54e27c3b4ab55852aca924c2c4bf9771da785f180f97010dcbdc12",
+    "last_verified_at": "2026-12-20"
+  }
+}

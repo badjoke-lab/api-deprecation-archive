@@ -1,0 +1,31 @@
+{
+  "id": "apidep_event_900084",
+  "entity_id": "apidep_entity_810163",
+  "type": "api_removed",
+  "date": "2025-10-10",
+  "title": "gpt-4o-realtime-preview-2024-10-01 standard API shutdown",
+  "summary": "OpenAI lists gpt-4o-realtime-preview-2024-10-01 in its past API deprecations, with a shutdown date of 2025-10-10 and notice date 2025-06-10. Scope: standard OpenAI API.",
+  "affected_versions": [
+    "gpt-4o-realtime-preview-2024-10-01"
+  ],
+  "affected_endpoints": [],
+  "affected_sdks": [],
+  "affected_surface": [
+    "model"
+  ],
+  "deadline": "2025-10-10",
+  "removal_date": "2025-10-10",
+  "replacement": "gpt-realtime-1.5",
+  "replacement_type": "official",
+  "replacement_url": "https://developers.openai.com/api/docs/deprecations",
+  "migration_path": "Evaluate migration to gpt-realtime-1.5.",
+  "action_required": "migrate",
+  "user_impact": "The standard API no longer accepts requests for the affected model IDs.",
+  "impact_level": "high",
+  "production_risk": "high",
+  "evidence_ids": [
+    "apidep_evidence_900084"
+  ],
+  "confidence": "high",
+  "notes": "Official past deprecations table."
+}
