@@ -99,7 +99,7 @@
     "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-realtime-mini-2025-10-06.json"
   },
   "verification": {
-    "data_revision": "6b148ee2aaf013c1b9cffda1d76ddb2635498616236109d863eef66aa6e05501",
+    "data_revision": "5cb82c1ad044a9246a655bd21f92d35ff0f2471ca124e18b7d0ba0e49548d682",
     "last_verified_at": "2026-12-19"
   }
 }

@@ -1,8 +1,8 @@
 {
   "canonical_only": true,
-  "native_data_revision": "6b148ee2aaf013c1b9cffda1d76ddb2635498616236109d863eef66aa6e05501",
+  "native_data_revision": "5cb82c1ad044a9246a655bd21f92d35ff0f2471ca124e18b7d0ba0e49548d682",
   "object_type": "record_index",
-  "record_count": 99,
+  "record_count": 102,
   "records": [
     {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000017",
@@ -445,6 +445,17 @@
       "status": "removed"
     },
     {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810157",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-chatgpt-4o-latest/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-chatgpt-4o-latest.json",
+      "name": "chatgpt-4o-latest",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-chatgpt-4o-latest.json",
+      "native_record_id": "apidep_entity_810157",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-chatgpt-4o-latest",
+      "status": "removed"
+    },
+    {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000039",
       "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-chatgpt-image-latest/",
       "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-chatgpt-image-latest.json",
@@ -555,6 +566,17 @@
       "status": "removed"
     },
     {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810156",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-4-0314/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-4-0314.json",
+      "name": "gpt-4-0314",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-4-0314.json",
+      "native_record_id": "apidep_entity_810156",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-4-0314",
+      "status": "removed"
+    },
+    {
       "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_000041",
       "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-4-0613/",
       "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-4-0613.json",
@@ -618,6 +640,17 @@
       "native_record_id": "apidep_entity_810154",
       "native_record_type": "api_lifecycle_dossier",
       "slug": "openai-gpt-4o-audio-preview",
+      "status": "removed"
+    },
+    {
+      "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810155",
+      "human_url": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-4o-mini-audio-preview/",
+      "machine_url": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-4o-mini-audio-preview.json",
+      "name": "gpt-4o-mini-audio-preview",
+      "native_machine_url": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-4o-mini-audio-preview.json",
+      "native_record_id": "apidep_entity_810155",
+      "native_record_type": "api_lifecycle_dossier",
+      "slug": "openai-gpt-4o-mini-audio-preview",
       "status": "removed"
     },
     {

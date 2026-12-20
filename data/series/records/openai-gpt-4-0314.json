@@ -1,0 +1,105 @@
+{
+  "current_state": {
+    "native": {
+      "action_required": "migrate",
+      "deadline_status": "passed_removed",
+      "deprecation_stage": "removed",
+      "replacement": null,
+      "replacement_type": "unknown",
+      "status": "removed",
+      "still_usable": "no"
+    },
+    "status": "removed"
+  },
+  "events": {
+    "mode": "inline",
+    "records": [
+      {
+        "action_required": "migrate",
+        "affected_endpoints": [],
+        "affected_sdks": [],
+        "affected_surface": [
+          "model"
+        ],
+        "affected_versions": [
+          "gpt-4-0314"
+        ],
+        "confidence": "high",
+        "date": "2026-03-26",
+        "deadline": "2026-03-26",
+        "entity_id": "apidep_entity_810156",
+        "evidence_ids": [
+          "apidep_evidence_900077"
+        ],
+        "id": "apidep_event_900077",
+        "impact_level": "high",
+        "migration_path": "Consult the official migration documentation.",
+        "notes": "Official past deprecations table.",
+        "production_risk": "high",
+        "removal_date": "2026-03-26",
+        "replacement": null,
+        "replacement_type": "unknown",
+        "replacement_url": null,
+        "summary": "OpenAI lists gpt-4-0314 in its past API deprecations, with a shutdown date of 2026-03-26 and notice date 2025-09-26. Scope: standard OpenAI API.",
+        "title": "gpt-4-0314 standard API shutdown",
+        "type": "api_removed",
+        "user_impact": "The standard API no longer accepts requests for the affected model IDs."
+      }
+    ]
+  },
+  "evidence": {
+    "mode": "inline",
+    "records": [
+      {
+        "archived_url": null,
+        "claim_scope": "removal",
+        "entity_id": "apidep_entity_810156",
+        "event_id": "apidep_event_900077",
+        "id": "apidep_evidence_900077",
+        "is_official_domain": true,
+        "is_primary": true,
+        "last_checked_at": "2026-12-20",
+        "notes": "Exact official past deprecations table row.",
+        "published_at": null,
+        "publisher": "OpenAI",
+        "quote_or_summary": "| **Mar 26, 2026**                                                                             | <a id=\"2025-09-26-legacy-gpt-model-snapshots-march-2026-shutdown\"></a>`gpt-4-0314`                                                                                                              | `gpt-5`, or `gpt-4.1` for latency-sensitive tasks that don't require reasoning                        | Sep 26, 2025 |",
+        "reliability": "high",
+        "title": "OpenAI API deprecations",
+        "type": "official_docs",
+        "url": "https://developers.openai.com/api/docs/deprecations.md"
+      }
+    ]
+  },
+  "global_record_key": "api-deprecation-archive:api_lifecycle_dossier:apidep_entity_810156",
+  "identity": {
+    "aliases": [],
+    "name": "gpt-4-0314"
+  },
+  "object_type": "record_envelope",
+  "provenance": {
+    "adapter": {
+      "id": "series-adapter-api-deprecation-archive",
+      "version": "1.0.0"
+    },
+    "canonical_only": true,
+    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-4-0314.json"
+  },
+  "record_key": {
+    "native_record_id": "apidep_entity_810156",
+    "native_record_type": "api_lifecycle_dossier",
+    "slug": "openai-gpt-4-0314"
+  },
+  "registry_id": "api-deprecation-archive",
+  "relationships": [],
+  "series_schema_version": "1.0.0",
+  "urls": {
+    "human": "https://api-deprecation-archive.pages.dev/apis/openai-gpt-4-0314/",
+    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/openai-gpt-4-0314.json",
+    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-gpt-4-0314.json"
+  },
+  "verification": {
+    "data_revision": "5cb82c1ad044a9246a655bd21f92d35ff0f2471ca124e18b7d0ba0e49548d682",
+    "last_verified_at": "2026-12-20"
+  }
+}
