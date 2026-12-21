@@ -12,7 +12,7 @@
   <header class="site-header"><a class="brand" href="../../"><span class="brand-title">API Deprecation Archive</span><span class="brand-subtitle">Evidence-based developer lifecycle registry</span></a><nav class="site-nav" aria-label="Primary navigation"><a href="../../apis/">APIs</a><a href="../../deadlines/">Deadlines</a><a href="../">Sample review</a></nav></header>
   <main>
     <section class="hero compact-hero" aria-labelledby="title">
-      <p class="eyebrow">Provider evidence checked December 17, 2026</p>
+      <p class="eyebrow">Provider evidence checked December 21, 2026</p>
       <h1 id="title">OpenAI tts-1 shutdown: how to keep batch MP3 jobs working</h1>
       <p class="hero-copy"><a href="https://developers.openai.com/api/docs/deprecations">OpenAI lists January 6, 2027</a> for <code>tts-1</code>, <code>tts-1-hd</code>, and <code>gpt-4o-mini-tts</code>, including the dated mini snapshots listed in its notice. This is a model shutdown notice, not a statement that every use of <code>/v1/audio/speech</code> ends on that date.</p>
     </section>
@@ -28,7 +28,13 @@
         <li><strong>Play the complete output:</strong> verify the new file decodes and plays in the same downstream player. Listen to examples with difficult names, and compare complete duration rather than checking only HTTP success.</li>
         <li><strong>Repeat an interrupted job:</strong> interrupt one synthetic test after uploading the file, then retry the same job. Expect one playable file and one index record. Do not blindly resend a notification when its delivery is uncertain.</li>
       </ol>
-      <p><a href="../">See a sample API migration review</a> for an example of how to turn findings into priorities and tests. The check above is general guidance, not a test of your deployment.</p>
+      <p>For a repeatable dry run, use a synthetic job ID. After persisting a test audio file but before receiving the acknowledgement, inject a failure and retry the same ID. Require one playable artifact and one index entry; if delivery acknowledgement is ambiguous, reconcile before sending anything again. Do not rely on the retired model as your post-deadline fallback.</p>
+      <p><a href="../../model-shutdowns/">Look up the exact model IDs for free</a>. These general checks do not exercise your deployment.</p>
+    </section>
+    <section class="panel" aria-labelledby="one-workflow">
+      <h2 id="one-workflow">Free guide vs. a $149 one-workflow review</h2>
+      <p>The free guide covers the date, endpoint difference and a reusable checklist. The $149 review is scoped to one batch MP3 workflow: a dependency map from a redacted description, two options tied to your output and data constraints, a pass/fail cutover checklist, and a fallback that still works after the deadline. It does not include integration, provider charges, or a warranty of voice quality or verbatim output.</p>
+      <p><a href="../">See the sample review and scope</a>. Do not share API keys, customer audio or unredacted configuration.</p>
     </section>
   </main>
 </body>
