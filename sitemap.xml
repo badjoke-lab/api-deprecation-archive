@@ -69,4 +69,9 @@
   <url><loc>https://api-deprecation.badjoke-lab.com/migration-review/</loc></url>
   <url><loc>https://api-deprecation.badjoke-lab.com/migration-review/openai-tts-1/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://api-deprecation.badjoke-lab.com/model-shutdowns/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://api-deprecation.badjoke-lab.com/providers/firebase/</loc></url>
+  <url><loc>https://api-deprecation.badjoke-lab.com/providers/google-ai/</loc></url>
+  <url><loc>https://api-deprecation.badjoke-lab.com/providers/kubernetes/</loc></url>
+  <url><loc>https://api-deprecation.badjoke-lab.com/providers/shopify/</loc></url>
+  <url><loc>https://api-deprecation.badjoke-lab.com/providers/slack/</loc></url>
 </urlset>
