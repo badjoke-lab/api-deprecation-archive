@@ -24,7 +24,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  API_DEP_ORIGIN: https://api-deprecation-archive.pages.dev
+  API_DEP_ORIGIN: https://api-deprecation.badjoke-lab.com
   API_DEP_VERIFY_ATTEMPTS: 20
   API_DEP_VERIFY_INTERVAL_MS: 15000
 

@@ -17,9 +17,9 @@
     "includes_unreviewed_candidates": false
   },
   "native_contract": {
-    "manifest_url": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
+    "manifest_url": "https://api-deprecation.badjoke-lab.com/data/machine/manifest.json",
     "schema_version": "1.0.0",
-    "version_url": "https://api-deprecation-archive.pages.dev/version.json"
+    "version_url": "https://api-deprecation.badjoke-lab.com/version.json"
   },
   "object_type": "registry_descriptor",
   "record_counts": {
@@ -43,7 +43,7 @@
     "id": "api-deprecation-archive",
     "name": "API Deprecation Archive",
     "native_project_id": "api-deprecation-archive",
-    "origin": "https://api-deprecation-archive.pages.dev",
+    "origin": "https://api-deprecation.badjoke-lab.com",
     "repository": "https://github.com/badjoke-lab/api-deprecation-archive",
     "type": "developer_api_migration_history"
   },

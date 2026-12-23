@@ -6,7 +6,7 @@ const CHECK_ONLY = process.argv.includes('--check');
 const SERIES_SCHEMA_VERSION = '1.0.0';
 const ADAPTER_VERSION = '1.0.0';
 const REGISTRY_ID = 'api-deprecation-archive';
-const ORIGIN = 'https://api-deprecation-archive.pages.dev';
+const ORIGIN = 'https://api-deprecation.badjoke-lab.com';
 const OUTPUT_ROOT = 'data/series';
 const RECORD_ROOT = `${OUTPUT_ROOT}/records`;
 

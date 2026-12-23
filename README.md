@@ -16,7 +16,7 @@ This project is not a replacement for official provider documentation. It is a c
 
 ## Reviewing your team’s dependencies?
 
-[See the sample migration review](https://api-deprecation-archive.pages.dev/migration-review/) with its example input and output CSVs. The public archive remains free.
+[See the sample migration review](https://api-deprecation.badjoke-lab.com/migration-review/) with its example input and output CSVs. The public archive remains free.
 
 ## Release state
 
