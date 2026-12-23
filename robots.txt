@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://api-deprecation-archive.pages.dev/sitemap.xml
+Sitemap: https://api-deprecation.badjoke-lab.com/sitemap.xml

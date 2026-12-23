@@ -82,8 +82,8 @@
       "version": "1.0.0"
     },
     "canonical_only": true,
-    "native_manifest": "https://api-deprecation-archive.pages.dev/data/machine/manifest.json",
-    "native_record": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-code-davinci-edit-001.json"
+    "native_manifest": "https://api-deprecation.badjoke-lab.com/data/machine/manifest.json",
+    "native_record": "https://api-deprecation.badjoke-lab.com/data/machine/records/openai-code-davinci-edit-001.json"
   },
   "record_key": {
     "native_record_id": "apidep_entity_810168",
@@ -94,9 +94,9 @@
   "relationships": [],
   "series_schema_version": "1.0.0",
   "urls": {
-    "human": "https://api-deprecation-archive.pages.dev/apis/openai-code-davinci-edit-001/",
-    "machine": "https://api-deprecation-archive.pages.dev/data/series/records/openai-code-davinci-edit-001.json",
-    "native_machine": "https://api-deprecation-archive.pages.dev/data/machine/records/openai-code-davinci-edit-001.json"
+    "human": "https://api-deprecation.badjoke-lab.com/apis/openai-code-davinci-edit-001/",
+    "machine": "https://api-deprecation.badjoke-lab.com/data/series/records/openai-code-davinci-edit-001.json",
+    "native_machine": "https://api-deprecation.badjoke-lab.com/data/machine/records/openai-code-davinci-edit-001.json"
   },
   "verification": {
     "data_revision": "b5ec63d8839dc8950278e4773b54f4ad587522359249ac7c5e483c7891f3c9a2",
