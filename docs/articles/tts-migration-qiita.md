@@ -51,4 +51,4 @@ console.log(job("demo-job", false));
 - 認識できない配信結果は調査してから再送する。
 - 本番実行前に費用とデータ条件を承認する。
 
-[無料のMP3移行ガイド](https://api-deprecation-archive.pages.dev/migration-review/openai-tts-1/?utm_source=qiita&utm_medium=article&utm_campaign=tts-migration-20270106)にはモデル検索もあります。単純な呼び出しなら無料ガイドで十分かもしれません。複数工程を持つ定期ジョブには、1工程を対象に依存箇所、代替候補、切替判定、失敗時対応を整理する任意のUS$149（目安）の個別レビューも用意しています。導入作業やAPI費用は含まず、作業範囲・納期は見積で確認します。問い合わせは同ガイドの非公開窓口から、公開モデル名と架空の処理例だけでお願いします。
+[無料のMP3移行ガイド](https://api-deprecation.badjoke-lab.com/migration-review/openai-tts-1/?utm_source=qiita&utm_medium=article&utm_campaign=tts-migration-20270106)にはモデル検索もあります。単純な呼び出しなら無料ガイドで十分かもしれません。複数工程を持つ定期ジョブには、1工程を対象に依存箇所、代替候補、切替判定、失敗時対応を整理する任意のUS$149（目安）の個別レビューも用意しています。導入作業やAPI費用は含まず、作業範囲・納期は見積で確認します。問い合わせは同ガイドの非公開窓口から、公開モデル名と架空の処理例だけでお願いします。
