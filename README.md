@@ -16,13 +16,13 @@ This project is not a replacement for official provider documentation. It is a c
 
 ## January 2027 model shutdowns
 
-The [free model-ID lookup](https://api-deprecation-archive.pages.dev/model-shutdowns/) and [batch MP3 migration guide](https://api-deprecation-archive.pages.dev/migration-review/openai-tts-1/) explain why the January 6 text-to-speech cutoff is not just a model-ID replacement. For teams that need a structured cutover plan, the guide explains the optional indicative US$149 one-workflow review and its limits.
+The [free model-ID lookup](https://api-deprecation.badjoke-lab.com/model-shutdowns/) and [batch MP3 migration guide](https://api-deprecation.badjoke-lab.com/migration-review/openai-tts-1/) explain why the January 6 text-to-speech cutoff is not just a model-ID replacement. For teams that need a structured cutover plan, the guide explains the optional indicative US$149 one-workflow review and its limits.
 
 [GitHub maintainer checklist](docs/articles/tts-migration-github.md) · [Qiita article manuscript](docs/articles/tts-migration-qiita.md) · [DEV article manuscript](docs/articles/tts-migration-dev.md)
 
 ## Reviewing your team’s dependencies?
 
-[See the sample migration review](https://api-deprecation-archive.pages.dev/migration-review/) with its example input and output CSVs. The public archive remains free.
+[See the sample migration review](https://api-deprecation.badjoke-lab.com/migration-review/) with its example input and output CSVs. The public archive remains free.
 
 ## Release state
 
